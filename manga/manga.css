@@ -30,7 +30,10 @@ footer{text-align:center;color:var(--muted);padding:20px 10px 32px;letter-spacin
 /* The manga remains the foreground; Nox's art frames only this section. */
 body{position:relative;isolation:isolate}
 body::before{content:"";position:fixed;inset:66px 0 0;z-index:-1;pointer-events:none;background:#100b10 url('./akaihana-dragon-lossless.webp') center center / contain no-repeat}
-body:has(#reader:not([hidden]))::before{opacity:1}
+/* Only the reading view dims the background; the cover retains the full original glow. */
+body::before{filter:brightness(1);transition:filter .28s ease}
+body:has(#reader:not([hidden]))::before{filter:brightness(.86)}
+@media(prefers-reduced-motion:reduce){body::before{transition:none}}
 .masthead{background:#100b10e8}
 .chapter{min-height:clamp(470px,65svh,650px);border-color:#63413585;background:transparent;justify-items:center;text-align:center}
 .cover-art{background:none}
