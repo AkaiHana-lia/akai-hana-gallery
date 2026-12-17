@@ -74,3 +74,42 @@ footer{text-align:center;color:var(--muted);padding:20px 10px 32px;letter-spacin
  .speech-group{padding-inline:10px}
 }
 @media(prefers-reduced-motion:reduce){body::before,.reading-progress span{transition:none}}
+
+/* Edition cover: an expansive, cinematic entrance; reader layout stays intact. */
+body:has(#cover:not([hidden])){min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+body:has(#cover:not([hidden])) #contenido{flex:1;display:grid;align-items:center}
+body:has(#cover:not([hidden])) footer{padding:18px 12px 22px}
+#cover .cover-portrait{border:1px solid #d5ab73;border-radius:6px;box-shadow:0 0 0 4px #160c12,0 0 0 5px #b58b5480,0 22px 65px #000b}
+#cover .intro{padding-block:8px;text-shadow:0 2px 16px #0f080c}
+#cover .eyebrow{font-size:.77rem;letter-spacing:.18em;color:#e5bc86;margin-bottom:16px}
+#cover h1{color:#ffe7b5;letter-spacing:-.035em;font-weight:400;line-height:1.04;margin-bottom:18px}
+#cover h1 span{font-size:.77em;font-style:italic;letter-spacing:-.03em;color:#e7bc85}
+#cover h1::after{content:"";display:block;width:76px;height:1px;background:linear-gradient(90deg,#f1d2a0,#98704d66);margin-top:22px}
+#cover .intro h2{color:#eac18a;font-size:clamp(1.35rem,2vw,2.1rem);line-height:1.25;margin:0 0 20px}
+#cover .lead{max-width:35ch;color:#fff4e8;font-size:clamp(1.08rem,1.3vw,1.3rem);line-height:1.7;margin-bottom:0}
+#cover .meta{font-size:.78rem;letter-spacing:.1em;margin:24px 0;color:#e8cdb5}
+#cover .intro .primary{min-height:54px;padding:13px 28px;color:#291912;background:linear-gradient(115deg,#f7d8a2,#d7a268);border:1px solid #fcdfae;font-size:1.05rem;box-shadow:0 5px 24px #d59b4620;transition:box-shadow .2s ease,filter .2s ease}
+#cover .intro .primary:hover{filter:brightness(1.08);box-shadow:0 6px 24px #dcad6550}
+@media(min-width:1000px){
+ body:has(#cover:not([hidden]))::before{background-color:transparent}
+ body:has(#cover:not([hidden]))::after{content:"";position:fixed;inset:66px -22px -22px;z-index:-2;pointer-events:none;background:#100b10 url('./akaihana-dragon-lossless.webp') center / cover no-repeat;filter:blur(24px) brightness(.42)}
+ body:has(#cover:not([hidden])) #contenido{width:100%;max-width:none;padding:26px max(5.5vw,calc((100vw - 1740px)/2 + 34px)) 34px}
+ #cover.chapter{width:min(67vw,1180px);max-width:100%;margin:0;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:center;gap:clamp(26px,3vw,60px);padding:16px 0}
+ #cover .cover-portrait{width:100%;max-width:520px;justify-self:start}
+ #cover h1{font-size:clamp(2.8rem,4.35vw,6.15rem);white-space:nowrap;line-height:1.05}
+}
+@media(min-width:701px) and (max-width:999px){
+ #cover.chapter{width:min(100%,760px);gap:25px}
+ #cover h1{font-size:clamp(2.5rem,5.1vw,3.8rem);white-space:nowrap}
+}
+@media(max-width:700px){
+ body:has(#cover:not([hidden])) #contenido{padding:18px 12px 8px;align-items:start}
+ #cover.chapter{width:min(100%,460px);padding:4px 5px 20px;gap:24px}
+ #cover .cover-portrait{width:min(100%,420px)}
+ #cover h1{font-size:clamp(2.45rem,11vw,3.65rem);margin-bottom:14px;white-space:nowrap}
+ #cover h1::after{margin:17px auto 0;background:linear-gradient(90deg,#98704d66,#f1d2a0,#98704d66)}
+ #cover .eyebrow{font-size:.7rem;letter-spacing:.12em;margin-bottom:10px}
+ #cover .lead{font-size:1.05rem}
+ #cover .intro .primary{min-width:min(100%,220px)}
+}
+@media(prefers-reduced-motion:reduce){#cover .intro .primary{transition:none}}
