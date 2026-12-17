@@ -48,13 +48,20 @@ body:has(#reader:not([hidden]))::before{opacity:1}
 /* Let the title blend into the artwork without a visible frame on wide screens. */
 @media(min-width:701px){.chapter{border-color:transparent}}
 
-/* Keep the reading column left of the dragon on wide screens; mobile stays full width. */
+/* A compact, unobstructed reading column with room for the original background art. */
 @media (min-width:1000px){
- .reader-head,.sheet,.reader-actions,#page-error{margin-inline-start:max(0px,calc((100% - 660px)/2 - clamp(56px,8vw,130px)));margin-inline-end:auto}
+ #reader{--reader-width:clamp(440px,36vw,540px)}
+ .reader-head,.sheet,.reader-actions,#page-error{
+  width:min(100%,var(--reader-width));
+  margin-inline-start:max(0px,calc((100% - var(--reader-width))/2 - clamp(70px,8vw,140px)));
+  margin-inline-end:auto
+ }
  .intro{justify-self:start;margin-inline-start:max(0px,calc((100% - 560px)/2 - clamp(56px,8vw,130px)))}
+ .sheet{box-shadow:0 10px 32px #0007}
 }
+/* Retain native aspect ratio and original image files at every screen size. */
+.sheet img{display:block;width:100%;height:auto;max-width:100%;image-rendering:auto}
 @media (max-width:700px){
- main{padding-inline:clamp(6px,2vw,12px)}
+ main{padding-inline:clamp(6px,2vw,10px)}
  .reader-head,.sheet,.reader-actions,#page-error{margin-inline:auto;width:100%}
- .sheet img{display:block;width:100%;height:auto}
 }
