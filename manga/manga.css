@@ -29,17 +29,14 @@ footer{text-align:center;color:var(--muted);padding:20px 10px 32px;letter-spacin
 
 /* The manga remains the foreground; Nox's art frames only this section. */
 body{position:relative;isolation:isolate}
-body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,#100b103b,#100b1040 62%,#100b10bb),url('./akaihana-dragon-bg.webp') center top / cover no-repeat}
-body:has(#reader:not([hidden]))::before{opacity:.72}
+body::before{content:"";position:fixed;inset:66px 0 0;z-index:-1;pointer-events:none;background:#100b10 url('./akaihana-dragon-lossless.webp') center center / contain no-repeat}
+body:has(#reader:not([hidden]))::before{opacity:1}
 .masthead{background:#100b10e8}
 .chapter{min-height:clamp(470px,65svh,650px);border-color:#63413585;background:transparent;justify-items:center;text-align:center}
 .cover-art{background:none}
 .intro{width:min(560px,100%);padding:clamp(20px,4vw,48px);background:radial-gradient(ellipse at center,#120b10ee 15%,#120b1099 55%,transparent 76%)}
 .eyebrow{justify-content:center}
 .lead{margin-inline:auto}
-@media(min-width:701px) and (max-aspect-ratio:3/2){
- body::before{background-size:100% 100%,100% auto}
-}
 @media(max-width:700px){
  body::before{display:none}
  .chapter{min-height:0;border-color:var(--rule);background:#1b1015}
