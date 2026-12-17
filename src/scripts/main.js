@@ -1741,6 +1741,8 @@ function revealOnScroll() {
 
 function renderPage() {
   applyStaticTranslations();
+  const mangaLink = document.querySelector("[data-manga-link]");
+  if (mangaLink) mangaLink.href = `./manga/?lang=${locale}`;
   renderHeroValues();
   renderCustomDesignTags();
   renderFilters();
