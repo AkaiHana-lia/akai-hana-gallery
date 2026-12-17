@@ -26,3 +26,27 @@ h1,h2{font-family:Georgia,serif;font-weight:400}.intro h1{font-size:clamp(3rem,8
 .reader-actions{position:sticky;bottom:0;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;padding:10px 4px max(10px,env(safe-area-inset-bottom));background:#100b10f5;z-index:1}.reader-actions button:first-child{justify-self:start}.reader-actions button:last-child{justify-self:end}#counter{font-size:.8rem;color:var(--gold);font-variant-numeric:tabular-nums}
 footer{text-align:center;color:var(--muted);padding:20px 10px 32px;letter-spacing:.13em;font-size:.72rem}footer span{padding:0 8px;color:var(--gold)}
 @media(max-width:700px){.masthead{flex-wrap:wrap}.masthead nav{order:3;justify-content:flex-start;gap:2px 13px;width:100%}.chapter{min-height:590px;align-items:end}.cover-art{background:linear-gradient(0deg,#160d14 6%,#160d14f5 25%,#160d14b0 46%,#160d1400 74%),url('./cover.webp') center 21% / cover no-repeat}.intro{width:100%;padding:25px}.reader-actions .pill{padding-inline:11px}}
+
+/* The manga remains the foreground; Nox's art frames only this section. */
+body{position:relative;isolation:isolate}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,#100b103b,#100b1040 62%,#100b10bb),url('./nox-fondo.webp') center top / cover no-repeat}
+body:has(#reader:not([hidden]))::before{opacity:.42}
+.masthead{background:#100b10e8}
+.chapter{min-height:clamp(470px,65svh,650px);border-color:#63413585;background:transparent;justify-items:center;text-align:center}
+.cover-art{background:none}
+.intro{width:min(560px,100%);padding:clamp(20px,4vw,48px);background:radial-gradient(ellipse at center,#120b10ee 15%,#120b1099 55%,transparent 76%)}
+.eyebrow{justify-content:center}
+.lead{margin-inline:auto}
+@media(min-width:701px) and (max-aspect-ratio:3/2){
+ body::before{background-size:100% 100%,100% auto}
+}
+@media(max-width:700px){
+ body::before{display:none}
+ .chapter{min-height:0;border-color:var(--rule);background:#1b1015}
+ .cover-art{height:clamp(118px,35vw,220px);background:linear-gradient(0deg,#1b1015,transparent 58%),url('./nox-dragon.webp') center / cover no-repeat}
+ .intro{padding:clamp(110px,29vw,190px) 17px 26px;background:none}
+ .reader-head,.sheet,.reader-actions,#page-error{width:min(100%,660px)}
+}
+
+/* Let the title blend into the artwork without a visible frame on wide screens. */
+@media(min-width:701px){.chapter{border-color:transparent}}
