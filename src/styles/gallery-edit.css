@@ -317,3 +317,35 @@
     .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="brand-design"] { transition: none; }
   }
 }
+
+.lightbox__figure--tattoo-comparison { padding: clamp(10px, 1.4vw, 22px); }
+.tattoo-comparison { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(10px, 1.4vw, 20px); width: 100%; }
+.tattoo-comparison__tile { min-width: 0; text-align: center; }
+.tattoo-comparison__label { display: block; color: var(--gold); margin-bottom: 8px; font-size: .9rem; }
+.lightbox__figure .tattoo-comparison img { display: block; width: 100%; height: auto; max-height: 67svh; object-fit: contain; }
+.lightbox__figure .tattoo-comparison .tattoo-comparison__original { clip-path: inset(0 0 2% 0); }
+@media (max-width: 520px) {
+  .tattoo-comparison { gap: 7px; }
+  .tattoo-comparison__label { font-size: .72rem; }
+}
+
+.tattoo-comparison__image {
+  position: relative;
+  width: min(100%, 28svh);
+  aspect-ratio: 686 / 1536;
+  overflow: hidden;
+  margin-inline: auto;
+  background: #070605;
+}
+.lightbox__figure .tattoo-comparison__image img {
+  width: 100%; height: 100%; max-height: none; object-fit: cover;
+}
+.lightbox__figure .tattoo-comparison__image--proposal img {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 149%;
+  max-width: none;
+  height: 100%;
+  object-fit: fill;
+}

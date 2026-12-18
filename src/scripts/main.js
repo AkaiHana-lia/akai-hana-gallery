@@ -1483,6 +1483,37 @@ function renderLightbox(item) {
     lightboxPlaceholder.setAttribute("aria-label", item.image?.alt || item.title);
   }
 
+  const comparisonFigure = lightboxImage?.closest(".lightbox__figure");
+  comparisonFigure?.querySelector("[data-tattoo-comparison]")?.remove();
+  comparisonFigure?.classList.toggle("lightbox__figure--tattoo-comparison", item.id === "TD-003");
+  if (item.id === "TD-003" && comparisonFigure) {
+    const es = locale === "es";
+    const comparison = createElement("div", {
+      className: "tattoo-comparison", attributes: { "data-tattoo-comparison": "" }
+    });
+    const panels = [
+      { label: es ? "Lo que llevo" : "My existing tattoo",
+        src: "./assets/images/gallery/cloud-tattoo-before.jpg",
+        alt: es ? "Foto real del tatuaje de Cloud que lleva Lia en el brazo." : "Photo of Lia’s existing Cloud tattoo." },
+      { label: es ? "Propuesta de ampliación" : "Proposed extension",
+        src: item.image.src, alt: es ? "Montaje con Bahamut y un chocobo añadidos alrededor de Cloud." : "Mock-up with Bahamut and a chocobo added around Cloud." }
+    ];
+    for (const [index, panel] of panels.entries()) {
+      const tile = createElement("div", { className: "tattoo-comparison__tile" });
+      const frame = createElement("div", {
+        className: index === 0 ? "tattoo-comparison__image" : "tattoo-comparison__image tattoo-comparison__image--proposal"
+      });
+      frame.append(createElement("img", {
+        className: index === 0 ? "tattoo-comparison__original" : "",
+        attributes: { src: panel.src, alt: panel.alt, decoding: "async" }
+      }));
+      tile.append(createElement("span", { className: "tattoo-comparison__label", text: panel.label }), frame);
+      comparison.append(tile);
+    }
+    comparisonFigure.append(comparison);
+    lightboxImage.hidden = true;
+  }
+
   lightboxTitle.textContent = item.title;
   if (lightboxStyle) lightboxStyle.textContent = interpolate(dictionary.patterns.projectStyle, { style: item.style });
   lightboxDescription.textContent = item.shortDescription;
