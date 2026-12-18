@@ -443,6 +443,9 @@ function renderGallery() {
     const categoryLabel = getCategoryLabel(item.categoryId);
     const category = item.category || categoryLabel;
     const displayTitle = item.isCover ? categoryLabel : item.title;
+    const isFitnessCover = item.isCover && item.categoryId === "akaihana-fitness";
+    const fitnessCta = locale === "es" ? "Ver la app en acción" : "See the app in action";
+    const cardCta = isFitnessCover ? fitnessCta : item.isCover ? dictionary.gallery.openCategory : dictionary.actions.viewProject;
     const family = item.familyId ? getCustomCreationFamily(item.familyId) : null;
     const familyOrder = family ? getCustomCreationFamilies().findIndex((entry) => entry.id === family.id) : -1;
     const isFamilyCover = Boolean(family && family.coverItemId === item.id);
@@ -465,7 +468,7 @@ function renderGallery() {
       className: "art-card__media project-card__media",
       attributes: {
         type: "button",
-        "aria-label": interpolate(dictionary.accessibility.openHighRes, { title: item.title })
+        "aria-label": isFitnessCover ? fitnessCta : interpolate(dictionary.accessibility.openHighRes, { title: item.title })
       }
     });
     const openItem = () => {
@@ -482,7 +485,7 @@ function renderGallery() {
     const overlayContent = createElement("div", { className: "art-card__overlay-content" });
     const overlayCta = createElement("span", {
       className: "art-card__overlay-cta gallery-project-only",
-      text: item.isCover ? dictionary.gallery.openCategory : dictionary.actions.viewProject
+      text: cardCta
     });
 
     overlayContent.append(
@@ -523,7 +526,7 @@ function renderGallery() {
     const footer = createElement("div", { className: "art-card__footer gallery-project-only" });
     const viewButton = createElement("button", {
       className: "button button--collection project-card__button",
-      text: item.isCover ? dictionary.gallery.openCategory : dictionary.actions.viewProject,
+      text: cardCta,
       attributes: {
         type: "button",
         "data-project-open": item.id
