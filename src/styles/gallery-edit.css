@@ -139,6 +139,181 @@
   }
   .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="brand-design"] .project-card__image {
     object-fit: cover;
-    object-position: center 45%;
+    object-position: center 48%;
+  }
+}
+
+/* Four projects on desktop; reduce columns evenly on smaller screens. */
+.gallery-section .gallery-grid[data-active-category="personalised-art"] {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(12px, 2vw, 26px);
+}
+@media (min-width: 1000px) {
+  .gallery-section .gallery-grid[data-active-category="personalised-art"] {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media (max-width: 520px) {
+  .gallery-section .gallery-grid[data-active-category="personalised-art"] {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Only the opened portfolio collections overlap the fade at the foot of the artwork. */
+@media (min-width: 1000px) {
+  .gallery-section:has(.gallery-grid:is([data-active-category="personalised-art"], [data-active-category="brand-design"])) .gallery-content {
+    position: relative;
+    margin-top: clamp(-218px, -20svh, -142px);
+    padding-top: 0;
+  }
+  .gallery-section:has(.gallery-grid:is([data-active-category="personalised-art"], [data-active-category="brand-design"])) .gallery-category-header {
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    gap: clamp(16px, 2.4vw, 36px);
+  }
+  .gallery-section .gallery-grid:is([data-active-category="personalised-art"], [data-active-category="brand-design"]) .art-card__figure {
+    aspect-ratio: 16 / 10;
+  }
+  .gallery-section .gallery-grid:is([data-active-category="personalised-art"], [data-active-category="brand-design"]) .art-card__body {
+    min-height: 0;
+    gap: 7px;
+    padding: clamp(12px, 1.4vw, 19px);
+  }
+}
+
+.gallery-section .gallery-collection-note {
+  width: min(1320px, 100%);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 20px;
+  margin: 16px auto 0;
+  color: rgba(248, 242, 231, .75);
+}
+.gallery-section .gallery-collection-note p { margin: 0; }
+.gallery-section .gallery-collection-note .gallery-symbols-link { white-space: normal; text-align: left; }
+@media (min-width: 1000px) {
+  .gallery-section:has(.gallery-grid:is([data-active-category="personalised-art"], [data-active-category="brand-design"])) .gallery-page-hero {
+    min-height: clamp(415px, 49svh, 600px);
+    align-items: start;
+    padding-top: clamp(82px, 11svh, 130px);
+  }
+  .gallery-section:has(.gallery-grid:is([data-active-category="personalised-art"], [data-active-category="brand-design"])) .gallery-content {
+    margin-top: clamp(-165px, -16svh, -120px);
+  }
+  .gallery-section:has(.gallery-grid:is([data-active-category="personalised-art"], [data-active-category="brand-design"])) .gallery-category-header {
+    align-items: center;
+    margin-top: 0;
+  }
+  .gallery-section:has(.gallery-grid:is([data-active-category="personalised-art"], [data-active-category="brand-design"])) .gallery-category-header__copy {
+    display: block;
+  }
+  .gallery-section:has(.gallery-grid:is([data-active-category="personalised-art"], [data-active-category="brand-design"])) .gallery-category-header h3 {
+    font-size: clamp(1.6rem, 3vw, 2.45rem);
+  }
+  .gallery-section .gallery-grid:is([data-active-category="personalised-art"], [data-active-category="brand-design"]) .art-card__figure {
+    aspect-ratio: auto;
+    height: clamp(120px, 21svh, 220px);
+  }
+}
+
+/* Use more of the dark left side on large screens, without moving the artwork. */
+@media (min-width: 1700px) {
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) {
+    --gallery-wide-left: clamp(110px, 11vw, 290px);
+  }
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-page-hero {
+    padding-top: clamp(78px, 11svh, 125px);
+  }
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-page-hero__inner {
+    width: 100%;
+    margin-inline: 0;
+    padding-left: calc(var(--gallery-wide-left) - 28px);
+  }
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-content {
+    left: var(--gallery-wide-left);
+    width: min(39vw, 990px);
+    top: clamp(235px, 34svh, 330px);
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card__figure,
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="akaihana-fitness"] .art-card__figure {
+    height: clamp(245px, 14vw, 360px);
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card__body h3,
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="akaihana-fitness"] .art-card__body h3 {
+    font-size: clamp(.85rem, 1.07vw, 1.25rem);
+  }
+}
+
+/* Let the two main collections lead; the smaller Brand card sits over the water. */
+@media (min-width: 1200px) and (min-height: 710px) {
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) {
+    --gallery-feature-left: max(28px, calc((100% - 1320px) / 2));
+    --gallery-feature-top: clamp(270px, 41svh, 380px);
+  }
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-content {
+    left: var(--gallery-feature-left);
+    top: var(--gallery-feature-top);
+    width: min(45vw, 760px);
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] {
+    position: relative;
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card__figure,
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="akaihana-fitness"] .art-card__figure {
+    height: clamp(185px, min(27svh, 18vw), 370px);
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="brand-design"] {
+    position: absolute;
+    top: calc(67svh - var(--gallery-feature-top));
+    right: calc(var(--gallery-feature-left) + 100% - 95vw);
+    width: clamp(108px, min(7.5vw, 14svh), 170px);
+    margin: 0;
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="brand-design"] .art-card__figure {
+    height: auto;
+    aspect-ratio: 1;
+  }
+}
+@media (min-width: 1700px) and (min-height: 710px) {
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) {
+    --gallery-feature-left: var(--gallery-wide-left);
+    --gallery-feature-top: clamp(235px, 31svh, 330px);
+  }
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-content {
+    width: min(37vw, 850px);
+  }
+}
+
+@media (min-width: 1200px) and (min-height: 710px) {
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="brand-design"] .art-card__body { min-height: 0; padding: 10px 7px; }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="brand-design"] .art-card__body h3 { font-size: clamp(.7rem, .76vw, 1rem); }
+}
+
+/* Small Brand entry: focus the existing photo on the signature box. */
+@media (min-width: 1200px) and (min-height: 710px) {
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="brand-design"] .art-card__figure { overflow: hidden; }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="brand-design"] .project-card__image {
+    object-position: center top;
+    transform: scale(2.05);
+    transform-origin: 45% 0%;
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="brand-design"] .project-card__style { display: none; }
+}
+
+@media (min-width: 1200px) and (min-height: 710px) {
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="brand-design"] {
+    border-color: rgba(224, 172, 92, .48);
+    box-shadow: 0 0 13px rgba(212, 159, 73, .13);
+    transition: border-color .2s ease, box-shadow .2s ease;
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="brand-design"]:is(:hover, :focus-within) {
+    border-color: rgba(248, 198, 113, .84);
+    box-shadow: 0 0 18px rgba(212, 159, 73, .24);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="brand-design"] { transition: none; }
   }
 }

@@ -1321,10 +1321,20 @@ function setFilter(categoryId) {
   }
 }
 
+function isCompactCollection(categoryId) {
+  return categoryId === "personalised-art" || categoryId === "brand-design";
+}
+
 function openGalleryCategory(categoryId) {
   activeGalleryFamily = null;
   setFilter(categoryId);
-  mountPoints.galleryCategoryHeader?.scrollIntoView({ behavior: "smooth", block: "start" });
+  const target = isCompactCollection(categoryId) && window.matchMedia("(min-width: 1000px)").matches
+    ? document.querySelector(".gallery-page-hero")
+    : mountPoints.galleryCategoryHeader;
+  target?.scrollIntoView({ behavior: "smooth", block: "start" });
+  if (isCompactCollection(categoryId)) {
+    mountPoints.galleryCategoryHeader?.querySelector("button")?.focus({ preventScroll: true });
+  }
 }
 
 function openGalleryFamily(familyId) {
@@ -1337,6 +1347,7 @@ function openGalleryFamily(familyId) {
 function renderGalleryCategoryHeader(categoryId) {
   const header = mountPoints.galleryCategoryHeader;
   if (!header) return;
+  mountPoints.galleryGrid?.parentElement?.querySelector("[data-gallery-collection-note]")?.remove();
 
   if (categoryId === "all") {
     header.hidden = true;
@@ -1404,6 +1415,17 @@ function renderGalleryCategoryHeader(categoryId) {
       mountPoints.galleryCategoryHeader?.querySelector("button")?.focus({ preventScroll: true });
     });
     copy.append(symbols);
+  }
+  if (isCompactCollection(categoryId) && mountPoints.galleryGrid) {
+    const note = createElement("div", {
+      className: "gallery-collection-note",
+      attributes: { "data-gallery-collection-note": "" }
+    });
+    const description = copy.querySelector("p");
+    const symbolsLink = copy.querySelector(".gallery-symbols-link");
+    if (description?.textContent.trim()) note.append(description);
+    if (symbolsLink) note.append(symbolsLink);
+    if (note.childNodes.length) mountPoints.galleryGrid.after(note);
   }
   header.replaceChildren(backButton, copy);
   header.hidden = false;
