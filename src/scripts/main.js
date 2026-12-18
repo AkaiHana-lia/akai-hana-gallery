@@ -1303,6 +1303,18 @@ function setFilter(categoryId) {
   const countTemplate = visibleCount === 1 ? dictionary.gallery.countOne : dictionary.gallery.countMany;
   if (galleryCount && countTemplate) galleryCount.textContent = interpolate(countTemplate, { count: visibleCount });
   renderGalleryCategoryHeader(categoryId);
+  const isFitness = categoryId === "akaihana-fitness";
+  const showcase = document.querySelector("[data-fitness-showcase]");
+  if (showcase) {
+    showcase.hidden = !isFitness;
+    if (!isFitness) showcase.querySelector("video")?.pause();
+    if (mountPoints.galleryGrid) mountPoints.galleryGrid.hidden = isFitness;
+    if (galleryCount) galleryCount.hidden = isFitness || (Array.isArray(dictionary.gallery.featuredIds) && dictionary.gallery.featuredIds.length > 0);
+    document.querySelectorAll(".gallery-section .gallery-notice, .gallery-section .gallery-tagline, .gallery-section .gallery-cta").forEach(element => {
+      element.setAttribute("data-fitness-hidden", "");
+      element.hidden = isFitness;
+    });
+  }
 }
 
 function openGalleryCategory(categoryId) {

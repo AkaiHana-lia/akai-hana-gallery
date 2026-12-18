@@ -1,0 +1,32 @@
+
+/* AKAIHANA FITNESS: isolated gallery showcase. */
+.gallery-section [data-fitness-showcase][hidden], .gallery-section .gallery-grid[hidden], .gallery-section [data-fitness-hidden][hidden]{display:none!important}
+.gallery-section .art-card[data-category="akaihana-fitness"] .project-card__image{object-fit:contain!important;background:#020202}
+.fitness-showcase{--fitness-red:#ff646b;--fitness-gold:#f1c682;--fitness-text:#fff5e7;max-width:1320px;margin:0 auto 48px;color:var(--fitness-text);font-family:inherit}
+.fitness-showcase h3,.fitness-showcase h4,.fitness-showcase p,.fitness-showcase figure{margin:0}
+.fitness-hero{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,88px);align-items:center;padding:clamp(24px,5vw,72px);background:radial-gradient(ellipse at 2% 20%,rgba(144,21,28,.32),transparent 58%),linear-gradient(145deg,#160d12,#08070a 82%);border:1px solid rgba(255,100,107,.55);box-shadow:0 12px 70px rgba(134,20,24,.23);border-radius:24px}
+.fitness-hero__copy{display:grid;gap:18px;align-content:center;min-width:0}
+.fitness-emblem{display:block;width:clamp(150px,21vw,290px);height:auto;max-width:100%;margin-bottom:6px;mix-blend-mode:screen;border-radius:10px}
+.fitness-kicker{color:var(--fitness-gold);font-size:.72rem!important;letter-spacing:.18em;font-weight:700}
+.fitness-showcase h3{color:var(--fitness-text);font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(30px,4.6vw,67px);line-height:1.02;letter-spacing:-.03em}
+.fitness-lead{font-size:clamp(17px,2vw,24px)!important;line-height:1.4;color:var(--fitness-gold);font-weight:600}
+.fitness-description,.fitness-showcase .fitness-feature-grid p,.fitness-screens>p{color:#d1c5cb;font-size:1rem;line-height:1.65}
+.fitness-reel{justify-self:center;max-width:340px;width:100%;text-align:center}
+.fitness-reel video{display:block;width:100%;height:auto;aspect-ratio:512/910;object-fit:contain;background:#060509;border:1px solid rgba(241,198,130,.48);border-radius:20px;box-shadow:0 16px 55px rgba(0,0,0,.7)}
+.fitness-reel figcaption{color:var(--fitness-gold);font-size:.78rem;margin-top:12px}
+.fitness-features,.fitness-screens{margin-top:clamp(32px,5vw,68px)}
+.fitness-features h3,.fitness-screens h3{font-size:clamp(28px,3.8vw,48px);margin-bottom:22px}
+.fitness-feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.fitness-feature-grid article{min-width:0;padding:24px;border:1px solid rgba(255,100,107,.26);background:linear-gradient(150deg,#1d1216,#110e13);border-radius:14px}
+.fitness-feature-grid h4{font-size:1.14rem;color:var(--fitness-gold);font-weight:600;line-height:1.25;margin-bottom:9px}
+.fitness-feature-grid p{font-size:.94rem!important}
+.fitness-screens>p{margin-top:-10px;margin-bottom:20px}
+.fitness-screen-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;align-items:start}
+.fitness-screen-grid figure{min-width:0;display:grid;gap:12px}
+.fitness-screen-grid a{display:block;border:1px solid rgba(241,198,130,.45);border-radius:18px;overflow:hidden;background:#100e12;box-shadow:0 12px 34px rgba(0,0,0,.32);transition:border-color .2s,transform .2s}
+.fitness-screen-grid a:hover,.fitness-screen-grid a:focus-visible{border-color:var(--fitness-red);transform:translateY(-3px)}
+.fitness-screen-grid img{display:block;width:100%;height:auto}
+.fitness-screen-grid figcaption{font-size:.85rem;color:#d1c5cb;line-height:1.4;padding:0 3px}
+.fitness-footnote{margin-top:32px;padding:20px 0 0;border-top:1px solid rgba(241,198,130,.25);font-size:.82rem;line-height:1.5;color:#c3b9c1;display:grid;gap:.65em}
+@media(max-width:850px){.fitness-hero{grid-template-columns:1fr;padding:26px;gap:28px}.fitness-reel{max-width:320px}.fitness-feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.fitness-screen-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
+@media(max-width:480px){.fitness-hero{padding:21px;border-radius:18px}.fitness-hero__copy{gap:14px}.fitness-feature-grid{grid-template-columns:1fr}.fitness-feature-grid article{padding:19px}.fitness-screen-grid{grid-template-columns:repeat(4,minmax(236px,76%));overflow-x:auto;scroll-snap-type:x mandatory;padding:0 0 13px}.fitness-screen-grid figure{scroll-snap-align:start}.fitness-screens{overflow:hidden}.fitness-reel{max-width:290px}}

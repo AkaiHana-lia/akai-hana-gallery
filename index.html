@@ -14,6 +14,7 @@
     <link rel="icon" href="./assets/logo/akai-hana-mark.svg" type="image/svg+xml" />
     <link rel="preload" as="image" href="./assets/images/hero-akai-hana-gallery.png" />
     <link rel="stylesheet" href="./src/styles/styles.css?v=pop-culture-pagination-29-08" />
+    <link rel="stylesheet" href="./src/styles/fitness-showcase.css?v=fitness-20261218" />
     <link rel="manifest" href="./site.webmanifest" />
 
     <meta property="og:type" content="website" />
@@ -127,6 +128,45 @@
           <p class="gallery-count" data-gallery-count aria-live="polite"></p>
           <div class="gallery-category-header" data-gallery-category-header hidden></div>
           <div class="gallery-grid" data-gallery-grid></div>
+          <section class="fitness-showcase" data-fitness-showcase hidden aria-labelledby="fitness-headline">
+  <div class="fitness-hero">
+    <div class="fitness-hero__copy">
+      <img class="fitness-emblem" src="./assets/fitness/cover.webp" width="874" height="875" alt="AKAI HANA FITNESS" loading="lazy" decoding="async">
+      <p class="fitness-kicker" data-i18n="fitness.status"></p>
+      <h3 id="fitness-headline" data-i18n="fitness.tagline"></h3>
+      <p class="fitness-lead" data-i18n="fitness.lead"></p>
+      <p class="fitness-description" data-i18n="fitness.sublead"></p>
+    </div>
+    <figure class="fitness-reel">
+      <video controls playsinline preload="none" poster="./assets/fitness/cover.webp" width="512" height="910" data-i18n-attr="aria-label:fitness.video">
+        <source src="./assets/fitness/reel.mp4" type="video/mp4">
+      </video>
+      <figcaption data-i18n="fitness.video"></figcaption>
+    </figure>
+  </div>
+  <div class="fitness-features">
+    <h3 data-i18n="fitness.featuresTitle"></h3>
+    <div class="fitness-feature-grid">
+      <article><h4 data-i18n="fitness.f1"></h4><p data-i18n="fitness.d1"></p></article>
+      <article><h4 data-i18n="fitness.f2"></h4><p data-i18n="fitness.d2"></p></article>
+      <article><h4 data-i18n="fitness.f3"></h4><p data-i18n="fitness.d3"></p></article>
+      <article><h4 data-i18n="fitness.f4"></h4><p data-i18n="fitness.d4"></p></article>
+      <article><h4 data-i18n="fitness.f5"></h4><p data-i18n="fitness.d5"></p></article>
+      <article><h4 data-i18n="fitness.f6"></h4><p data-i18n="fitness.d6"></p></article>
+    </div>
+  </div>
+  <div class="fitness-screens">
+    <h3 data-i18n="fitness.screensTitle"></h3>
+    <p data-i18n="fitness.screensCopy"></p>
+    <div class="fitness-screen-grid">
+      <figure><a href="./assets/fitness/home.webp" target="_blank" rel="noopener noreferrer"><img src="./assets/fitness/home.webp" alt="" data-i18n-attr="alt:fitness.homeAlt" loading="lazy" decoding="async"></a><figcaption data-i18n="fitness.homeCaption"></figcaption></figure>
+      <figure><a href="./assets/fitness/train.webp" target="_blank" rel="noopener noreferrer"><img src="./assets/fitness/train.webp" alt="" data-i18n-attr="alt:fitness.trainAlt" loading="lazy" decoding="async"></a><figcaption data-i18n="fitness.trainCaption"></figcaption></figure>
+      <figure><a href="./assets/fitness/hydration.webp" target="_blank" rel="noopener noreferrer"><img src="./assets/fitness/hydration.webp" alt="" data-i18n-attr="alt:fitness.hydrationAlt" loading="lazy" decoding="async"></a><figcaption data-i18n="fitness.hydrationCaption"></figcaption></figure>
+      <figure><a href="./assets/fitness/progress.webp" target="_blank" rel="noopener noreferrer"><img src="./assets/fitness/progress.webp" alt="" data-i18n-attr="alt:fitness.progressAlt" loading="lazy" decoding="async"></a><figcaption data-i18n="fitness.progressCaption"></figcaption></figure>
+    </div>
+  </div>
+  <footer class="fitness-footnote"><p data-i18n="fitness.note"></p><p data-i18n="fitness.independent"></p></footer>
+</section>
           <p class="gallery-tagline reveal" data-i18n="gallery.tagline"></p>
           <div class="gallery-cta reveal">
             <a class="button button--ghost" href="#custom-design-form" data-i18n="gallery.fullCollectionCta"></a>
@@ -339,10 +379,10 @@
     <script src="./src/i18n/locales-stories-10.js?v=tattoo-cover-29-08" defer></script>
     <script src="./src/i18n/locales-stories-12.js?v=hebi-sakura-29-08" defer></script>
     <script src="./src/i18n/locales-stories-14.js?v=raijin-fujin-04-09" defer></script>
-    <script src="./src/i18n/gallery-restructure.js?v=anime-images-04-09-2" defer></script>
+    <script src="./src/i18n/gallery-restructure.js?v=fitness-20261218" defer></script>
     <script src="./src/data/pop-culture.js?v=pop-tengu-yatagarasu-04-09" defer></script>
     <script src="./src/scripts/analytics.js?v=posthog-eu-01" defer></script>
-    <script src="./src/scripts/main.js?v=manga-reader-1" defer></script>
+    <script src="./src/scripts/main.js?v=fitness-20261218" defer></script>
   </body>
 </html>
 

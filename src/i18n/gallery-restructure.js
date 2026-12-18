@@ -304,6 +304,85 @@
       { id: "memory-art", label: text.memoryLabel, description: text.memoryDescription, coverItemId: "CC-002" }
     ];
 
+    // Replace the public Custom Creations collection without deleting archived assets.
+    const fitnessCopy = {
+  "es": {
+    "lead": "Una aplicación de entrenamiento personalizada para Fitness Park Torrelavega – Plaza Mayor.",
+    "tagline": "Entrena a tu ritmo.",
+    "sublead": "Diseñada para que llegues al gimnasio con tu rutina preparada, registres cada ejercicio y conozcas tu progreso. Desde el calentamiento hasta la recuperación, todo en un mismo lugar.",
+    "status": "PROYECTO EN FASE DE PRUEBAS",
+    "video": "Vídeo de presentación · 25 s",
+    "screensTitle": "Una app que se adapta a ti.",
+    "screensCopy": "Explora las pantallas de la versión en pruebas.",
+    "note": "Las capturas y el vídeo muestran la interfaz y registros de demostración. La aplicación todavía no está disponible al público.",
+    "independent": "Proyecto independiente de AKAIHANA STUDIO. No es la aplicación oficial de Fitness Park ni cuenta con afiliación oficial a la cadena.",
+    "featuresTitle": "Mucho más que registrar series",
+    "f1": "Tu gimnasio, organizado",
+    "d1": "Explora las máquinas por plantas y grupos musculares, planifica tu semana y añade cualquier ejercicio personalizado, incluso peso libre, yoga o calistenia.",
+    "f2": "Cada repetición cuenta",
+    "d2": "Registra cargas, series, repeticiones y notas en cualquier ejercicio. Controla el tiempo de entrenamiento y los descansos.",
+    "f3": "Hidratación y nutrición",
+    "d3": "Anota el agua que bebes, sigue tu objetivo personal de hidratación y registra tus comidas y sus calorías.",
+    "f4": "Conoce tu evolución",
+    "d4": "Guarda pesajes, medidas y datos de composición corporal, visualiza las zonas musculares trabajadas y consulta tu historial.",
+    "f5": "Recuperación y bienestar",
+    "d5": "Integra movilidad, estiramientos, yoga, cardio y sesiones de recuperación en tu diario.",
+    "f6": "Constancia a tu ritmo",
+    "d6": "Revisa tus progresos, organiza tus próximas sesiones y celebra tus logros.",
+    "homeCaption": "Inicio · Tu entrenamiento, en un solo lugar",
+    "trainCaption": "Mi entreno · Rutina, entrenador y recuperación",
+    "hydrationCaption": "Hidratación · Tu objetivo y progreso diario",
+    "progressCaption": "Progreso · Biometría y músculos trabajados",
+    "homeAlt": "Pantalla de inicio de AKAIHANA FITNESS",
+    "trainAlt": "Pantalla de sesión y recuperación con rutina semanal",
+    "hydrationAlt": "Pantalla de registro de agua y progreso frente al objetivo",
+    "progressAlt": "Pantalla de progreso, peso, medidas y mapa muscular"
+  },
+  "en": {
+    "lead": "A personalised training app for Fitness Park Torrelavega – Plaza Mayor.",
+    "tagline": "Train at your own pace.",
+    "sublead": "Built to help you arrive at the gym with your routine ready, log every exercise and understand your progress. From warm-up to recovery, all in one place.",
+    "status": "PROJECT IN PRIVATE TESTING",
+    "video": "Introducing the app · 25 s",
+    "screensTitle": "An app that adapts to you.",
+    "screensCopy": "Explore screens from the current test version.",
+    "note": "Screenshots and video show the interface and demonstration records. The app is not yet available to the public.",
+    "independent": "An independent project by AKAIHANA STUDIO. It is not the official Fitness Park app and is not officially affiliated with the chain.",
+    "featuresTitle": "Much more than logging sets",
+    "f1": "Your gym, organised",
+    "d1": "Browse machines by floor and muscle group, plan your week and add custom exercises, including free weights, yoga and calisthenics.",
+    "f2": "Every rep counts",
+    "d2": "Record loads, sets, reps and notes for any exercise. Track workout time and rest periods.",
+    "f3": "Hydration and nutrition",
+    "d3": "Log the water you drink, track your personal hydration goal, and record your meals and their calories.",
+    "f4": "Understand your progress",
+    "d4": "Log weight, measurements and body composition, see the muscles worked and review your training history.",
+    "f5": "Recovery and well-being",
+    "d5": "Include mobility, stretching, yoga, cardio and recovery sessions in your training diary.",
+    "f6": "Consistency at your own pace",
+    "d6": "Review your progress, plan your next sessions and celebrate your achievements.",
+    "homeCaption": "Home · Your training in one place",
+    "trainCaption": "Workout · Routine, trainer and recovery",
+    "hydrationCaption": "Hydration · Your daily goal and progress",
+    "progressCaption": "Progress · Body metrics and muscles worked",
+    "homeAlt": "AKAIHANA FITNESS home screen",
+    "trainAlt": "Workout and recovery screen with the weekly routine",
+    "hydrationAlt": "Water tracking screen showing progress toward the goal",
+    "progressAlt": "Progress screen showing body metrics and muscle map"
+  }
+};
+    dictionary.fitness = fitnessCopy[locale];
+    dictionary.categories = dictionary.categories.map(category => category.id === "custom-creations"
+      ? {id:"akaihana-fitness", label:"AKAIHANA FITNESS"} : category);
+    gallery.items = gallery.items.filter(item => item.categoryId !== "custom-creations" && item.categoryId !== "akaihana-fitness");
+    gallery.items.push({
+      id:"AF-000",title:"AKAIHANA FITNESS",categoryId:"akaihana-fitness",category:"AKAIHANA FITNESS",isCover:true,
+      style:locale === "es" ? "App de entrenamiento personalizada" : "Personalised training app",
+      shortDescription:dictionary.fitness.lead,description:dictionary.fitness.sublead,
+      tags:["Fitness","Training","AKAIHANA"],
+      image:{src:"./assets/fitness/cover.webp",width:874,height:875,alt:"AKAI HANA FITNESS"}
+    });
+
     return dictionary;
   }
 
