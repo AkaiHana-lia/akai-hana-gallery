@@ -498,9 +498,547 @@
     ]
   }
 ];
+  const chapterThree = [
+  {
+    "title": {
+      "es": "Una presencia entre las sombras",
+      "en": "A Presence in the Shadows"
+    },
+    "panels": [
+      {
+        "y": 0,
+        "end": 487,
+        "alt": {
+          "es": "La mujer plateada abandona el balcón de la ciudad.",
+          "en": "The silver-haired woman leaves the balcony overlooking the city."
+        },
+        "before": [
+          {
+            "es": "La mujer de cabello plateado se apartó del balcón. Por primera vez en mucho tiempo, descendió hacia las calles iluminadas de la ciudad.",
+            "en": "The silver-haired woman stepped away from the balcony. For the first time in a long while, she descended towards the illuminated streets of the city."
+          }
+        ],
+        "after": []
+      },
+      {
+        "y": 491,
+        "end": 986,
+        "alt": {
+          "es": "Akai y Nox caminan juntos por las calles iluminadas.",
+          "en": "Akai and Nox walk together through the illuminated streets."
+        },
+        "before": [
+          {
+            "es": "Ajena a aquella presencia, Akai caminaba junto a Nox. Tenía demasiadas preguntas y muy pocas respuestas.",
+            "en": "Unaware of that presence, Akai walked beside Nox. She had far too many questions and far too few answers."
+          }
+        ],
+        "after": [
+          {
+            "es": "Bueno, misterioso señor del dragón… ¿De dónde vienes exactamente?",
+            "en": "Well, mysterious dragon man… Where exactly do you come from?",
+            "who": "akai"
+          }
+        ]
+      },
+      {
+        "y": 990,
+        "end": 1536,
+        "alt": {
+          "es": "Akai y Nox conversan con sonrisas cómplices.",
+          "en": "Akai and Nox exchange knowing smiles as they talk."
+        },
+        "before": [],
+        "after": [
+          {
+            "es": "¿Esto es una conversación o un interrogatorio?",
+            "en": "Is this a conversation or an interrogation?",
+            "who": "nox"
+          },
+          {
+            "es": "Depende de tus respuestas.",
+            "en": "That depends on your answers.",
+            "who": "akai"
+          },
+          {
+            "es": "Nox esbozó una sonrisa.",
+            "en": "Nox smiled faintly."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": {
+      "es": "La llamada de Nox",
+      "en": "Nox's Calling"
+    },
+    "panels": [
+      {
+        "y": 0,
+        "end": 455,
+        "alt": {
+          "es": "Akai escucha a Nox en un pabellón.",
+          "en": "Akai listens to Nox in a pavilion."
+        },
+        "before": [
+          {
+            "es": "La sonrisa de Nox se desvaneció lentamente.",
+            "en": "Nox's smile slowly faded."
+          }
+        ],
+        "after": [
+          {
+            "es": "Venía de un valle al norte. Viajaba solo cuando el dragón de mi pecho comenzó a arder.",
+            "en": "I came from a valley to the north. I was travelling alone when the dragon on my chest began to burn.",
+            "who": "nox"
+          },
+          {
+            "es": "¿Te dolía?",
+            "en": "Did it hurt?",
+            "who": "akai"
+          },
+          {
+            "es": "No. Era una sensación difícil de explicar. Como si algo me llamara desde muy lejos.",
+            "en": "No. It was a feeling I couldn't quite explain. As though something were calling me from far away.",
+            "who": "nox"
+          }
+        ]
+      },
+      {
+        "y": 459,
+        "end": 1023,
+        "alt": {
+          "es": "Nox recuerda un portal dorado en el bosque nevado.",
+          "en": "Nox recalls a golden portal in a snowy forest."
+        },
+        "before": [
+          {
+            "es": "Recordó aquella luz dorada que había aparecido entre los árboles. Algo dentro de él le impulsó a atravesarla.",
+            "en": "He remembered the golden light that had appeared among the trees. Something within him urged him to step through it."
+          }
+        ],
+        "after": []
+      },
+      {
+        "y": 1027,
+        "end": 1536,
+        "alt": {
+          "es": "Nox y Akai se miran a los ojos.",
+          "en": "Nox and Akai look into each other’s eyes."
+        },
+        "before": [
+          {
+            "es": "¿Y cuándo desapareció esa sensación?",
+            "en": "And when did that feeling disappear?",
+            "who": "akai"
+          }
+        ],
+        "after": [
+          {
+            "es": "Nox la miró a los ojos.",
+            "en": "Nox looked into her eyes."
+          },
+          {
+            "es": "Cuando te encontré.",
+            "en": "When I found you.",
+            "who": "nox"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": {
+      "es": "Lo que no sabemos explicar",
+      "en": "What We Cannot Explain"
+    },
+    "panels": [
+      {
+        "y": 0,
+        "end": 495,
+        "alt": {
+          "es": "Akai conversa con Nox en el pabellón.",
+          "en": "Akai talks with Nox in the pavilion."
+        },
+        "before": [
+          {
+            "es": "Akai permaneció en silencio unos instantes. No esperaba aquella respuesta.",
+            "en": "Akai remained silent for a moment. She hadn't expected that answer."
+          }
+        ],
+        "after": [
+          {
+            "es": "Desde pequeña he podido sentir la energía de las personas. Pero contigo es diferente.",
+            "en": "Ever since I was a child, I've been able to sense people's energy. But with you, it's different.",
+            "who": "akai"
+          },
+          {
+            "es": "¿Y qué te ha contado mi alma?",
+            "en": "And what has my soul told you?",
+            "who": "nox"
+          },
+          {
+            "es": "Que tienes un ego considerable.",
+            "en": "That you have quite an ego.",
+            "who": "akai"
+          },
+          {
+            "es": "Qué don tan extraordinario.",
+            "en": "What an extraordinary gift.",
+            "who": "nox"
+          }
+        ]
+      },
+      {
+        "y": 498,
+        "end": 1031,
+        "alt": {
+          "es": "Akai ríe mientras Nox sonríe.",
+          "en": "Akai laughs while Nox smiles."
+        },
+        "before": [
+          {
+            "es": "Akai soltó una carcajada.",
+            "en": "Akai burst out laughing."
+          }
+        ],
+        "after": [
+          {
+            "es": "Continuaron caminando hasta un puente donde cientos de faroles se reflejaban en el agua.",
+            "en": "They walked on until they reached a bridge where hundreds of lanterns shimmered in the water."
+          }
+        ]
+      },
+      {
+        "y": 1035,
+        "end": 1536,
+        "alt": {
+          "es": "Los dos atraviesan el puente de faroles.",
+          "en": "The two walk across the lantern-lit bridge."
+        },
+        "before": [],
+        "after": [
+          {
+            "es": "Nox… ¿Por qué este lugar nos resulta tan familiar si nunca hemos estado aquí?",
+            "en": "Nox… Why does this place feel so familiar when we've never been here before?",
+            "who": "akai"
+          },
+          {
+            "es": "No lo sé. Es como echar de menos algo que no recuerdo haber vivido.",
+            "en": "I don't know. It's like missing something I can't remember experiencing.",
+            "who": "nox"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": {
+      "es": "La memoria que permanece",
+      "en": "What Memory Leaves Behind"
+    },
+    "panels": [
+      {
+        "y": 0,
+        "end": 468,
+        "alt": {
+          "es": "Nox levanta el pie sobre una tabla suelta sin mirar abajo; Akai la observa.",
+          "en": "Nox steps over a loose plank without looking down; Akai notices it."
+        },
+        "before": [
+          {
+            "es": "Continuaron cruzando el puente.",
+            "en": "They continued across the bridge."
+          }
+        ],
+        "after": []
+      },
+      {
+        "y": 474,
+        "end": 730,
+        "alt": {
+          "es": "Akai observa con atención en silencio.",
+          "en": "Akai watches attentively in silence."
+        },
+        "before": [],
+        "after": []
+      },
+      {
+        "y": 736,
+        "end": 1094,
+        "alt": {
+          "es": "La mujer plateada hace una reverencia al otro lado del puente.",
+          "en": "The silver-haired woman bows at the far end of the bridge."
+        },
+        "before": [
+          {
+            "es": "Al llegar al otro extremo del puente, una mujer de cabello plateado les esperaba. Hizo una leve reverencia.",
+            "en": "At the far end of the bridge, a silver-haired woman awaited them. She bowed slightly."
+          }
+        ],
+        "after": [
+          {
+            "es": "Akai. Nox.",
+            "en": "Akai. Nox.",
+            "who": "silver"
+          }
+        ]
+      },
+      {
+        "y": 1100,
+        "end": 1536,
+        "alt": {
+          "es": "La mujer plateada se dirige a Akai y Nox.",
+          "en": "The silver-haired woman addresses Akai and Nox."
+        },
+        "before": [
+          {
+            "es": "Akai se detuvo.",
+            "en": "Akai stopped."
+          }
+        ],
+        "after": [
+          {
+            "es": "¿Nos conocemos?",
+            "en": "Do we know each other?",
+            "who": "akai"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": {
+      "es": "Una ciudad sin voces",
+      "en": "A City Without Voices"
+    },
+    "panels": [
+      {
+        "y": 0,
+        "end": 517,
+        "alt": {
+          "es": "La mujer plateada baja la mirada, junto a Akai y Nox.",
+          "en": "The silver-haired woman lowers her gaze beside Akai and Nox."
+        },
+        "before": [],
+        "after": [
+          {
+            "es": "Yo sí os conozco. Pero ignoro por qué no me recordáis.",
+            "en": "I do know you. But I don't know why you cannot remember me.",
+            "who": "silver"
+          },
+          {
+            "es": "Entonces estamos en desventaja.",
+            "en": "Then we're at a disadvantage.",
+            "who": "nox"
+          },
+          {
+            "es": "Akai percibió una profunda tristeza en aquella mujer.",
+            "en": "Akai sensed a profound sadness within the woman."
+          },
+          {
+            "es": "Acompañadme.",
+            "en": "Come with me.",
+            "who": "silver"
+          }
+        ]
+      },
+      {
+        "y": 522,
+        "end": 997,
+        "alt": {
+          "es": "Los tres recorren una calle de tiendas cerradas.",
+          "en": "The three walk down a street of shuttered shops."
+        },
+        "before": [
+          {
+            "es": "Los condujo por un antiguo mercado. Los faroles iluminaban los puestos desiertos.",
+            "en": "She led them through an ancient marketplace. Lanterns illuminated the deserted stalls."
+          }
+        ],
+        "after": []
+      },
+      {
+        "y": 1001,
+        "end": 1536,
+        "alt": {
+          "es": "Los tres contemplan un mercado iluminado y desierto.",
+          "en": "The three look across an illuminated, deserted marketplace."
+        },
+        "before": [],
+        "after": [
+          {
+            "es": "¿Dónde está todo el mundo?",
+            "en": "Where is everyone?",
+            "who": "akai"
+          },
+          {
+            "es": "Las luces han vuelto. Las voces, todavía no.",
+            "en": "The lights have returned. The voices have not.",
+            "who": "silver"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": {
+      "es": "El primer sonido",
+      "en": "The First Sound"
+    },
+    "panels": [
+      {
+        "y": 0,
+        "end": 434,
+        "alt": {
+          "es": "Una antigua campana resplandece sobre la ciudad.",
+          "en": "An ancient bell glows above the city."
+        },
+        "before": [
+          {
+            "es": "Una campana resonó en la distancia.",
+            "en": "A bell echoed in the distance."
+          }
+        ],
+        "after": []
+      },
+      {
+        "y": 438,
+        "end": 912,
+        "alt": {
+          "es": "La mujer plateada reacciona sorprendida mientras Akai y Nox la observan.",
+          "en": "The silver-haired woman reacts in surprise while Akai and Nox watch her."
+        },
+        "before": [
+          {
+            "es": "La mujer plateada se quedó inmóvil.",
+            "en": "The silver-haired woman froze."
+          }
+        ],
+        "after": [
+          {
+            "es": "Por tu cara, diría que eso no estaba previsto.",
+            "en": "Judging by your expression, I'd say that wasn't expected.",
+            "who": "nox"
+          },
+          {
+            "es": "El santuario interior… Es imposible.",
+            "en": "The inner sanctuary… It's impossible.",
+            "who": "silver"
+          }
+        ]
+      },
+      {
+        "y": 917,
+        "end": 1536,
+        "alt": {
+          "es": "Akai cierra los ojos ante las puertas del santuario.",
+          "en": "Akai closes her eyes before the sanctuary doors."
+        },
+        "before": [
+          {
+            "es": "Los tres se dirigieron hacia el santuario.",
+            "en": "The three of them made their way towards the sanctuary."
+          }
+        ],
+        "after": [
+          {
+            "es": "Akai cerró los ojos un instante. Entre toda aquella energía, había percibido algo diferente.",
+            "en": "Akai closed her eyes for a moment. Amid all that energy, she had sensed something different."
+          },
+          {
+            "es": "Nox… Hay alguien ahí.",
+            "en": "Nox… There's someone in there.",
+            "who": "akai"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": {
+      "es": "Los desconocidos",
+      "en": "The Strangers"
+    },
+    "panels": [
+      {
+        "y": 0,
+        "end": 493,
+        "alt": {
+          "es": "Dos hermanos descansan sobre las losas del santuario.",
+          "en": "Two siblings lie asleep on the sanctuary’s stone floor."
+        },
+        "before": [
+          {
+            "es": "En el interior del santuario, dos jóvenes comenzaron a despertar.",
+            "en": "Inside the sanctuary, two young figures began to awaken."
+          }
+        ],
+        "after": []
+      },
+      {
+        "y": 498,
+        "end": 992,
+        "alt": {
+          "es": "El muchacho despierta a su hermana con cuidado.",
+          "en": "The boy gently wakes his sister."
+        },
+        "before": [
+          {
+            "es": "El muchacho abrió los ojos y, al ver a la niña junto a él, se apresuró a despertarla.",
+            "en": "The boy opened his eyes and, seeing the girl beside him, hurried to wake her."
+          }
+        ],
+        "after": [
+          {
+            "es": "¿Estás bien?",
+            "en": "Are you all right?",
+            "who": "boy"
+          },
+          {
+            "es": "Creo que sí… ¿Dónde estamos?",
+            "en": "I think so… Where are we?",
+            "who": "girl"
+          },
+          {
+            "es": "Buscó en su memoria alguna explicación. No encontró ninguna.",
+            "en": "He searched his memory for an explanation. He found none."
+          },
+          {
+            "es": "No lo sé.",
+            "en": "I don't know.",
+            "who": "boy"
+          }
+        ]
+      },
+      {
+        "y": 997,
+        "end": 1536,
+        "alt": {
+          "es": "Los hermanos se cogen de la mano y miran hacia las puertas iluminadas.",
+          "en": "The siblings hold hands and look towards the illuminated doors."
+        },
+        "before": [
+          {
+            "es": "Entonces escucharon unos pasos al otro lado de las puertas.",
+            "en": "Then they heard footsteps on the other side of the doors."
+          }
+        ],
+        "after": [
+          {
+            "es": "La niña le apretó la mano dos veces. Sin mirarla, él le devolvió los dos apretones.",
+            "en": "The girl squeezed his hand twice. Without looking at her, he squeezed hers twice in return."
+          }
+        ]
+      }
+    ]
+  }
+];
   const chapters = {
     1:{title:B('El despertar','The Awakening'),heading:B('Capítulo 1 · El despertar','Chapter 1 · The Awakening'),lead:B('La montaña vuelve a llamar a Akai. Esta vez, la voz no viene de un sueño.','The mountain calls to Akai again. This time, the voice is not from a dream.'),meta:B('7 páginas · 22 viñetas · ES / EN','7 pages · 22 panels · ES / EN'),cover:'./chapter1/cover.webp',alt:B('Akai, guerrera de pétalos carmesí','Akai, warrior of crimson petals'),pages:chapterOne},
-    2:{title:B('El eco de los olvidados','Echoes of the Forgotten'),heading:B('Capítulo 2 · El eco de los olvidados','Chapter 2 · Echoes of the Forgotten'),lead:B('En las profundidades de la ciudad perdida, Akai y Nox descubren que sus poderes guardan una conexión que trasciende sus recuerdos.','In the depths of the lost city, Akai and Nox discover a connection between their powers that reaches beyond their memories.'),meta:B('7 páginas · 21 viñetas · ES / EN','7 pages · 21 panels · ES / EN'),cover:'./chapter2/cover.webp',alt:B('Akai y Nox ante la ciudad olvidada','Akai and Nox before the forgotten city'),pages:chapterTwo}
+    2:{title:B('El eco de los olvidados','Echoes of the Forgotten'),heading:B('Capítulo 2 · El eco de los olvidados','Chapter 2 · Echoes of the Forgotten'),lead:B('En las profundidades de la ciudad perdida, Akai y Nox descubren que sus poderes guardan una conexión que trasciende sus recuerdos.','In the depths of the lost city, Akai and Nox discover a connection between their powers that reaches beyond their memories.'),meta:B('7 páginas · 21 viñetas · ES / EN','7 pages · 21 panels · ES / EN'),cover:'./chapter2/cover.webp',alt:B('Akai y Nox ante la ciudad olvidada','Akai and Nox before the forgotten city'),pages:chapterTwo},
+    3:{title:B('Entre dos almas','Between Two Souls'),heading:B('Capítulo 3 · Entre dos almas','Chapter 3 · Between Two Souls'),lead:B("En una ciudad que parece recordarlos, Akai y Nox intentan comprender qué los une. Una presencia misteriosa rompe el silencio.","In a city that seems to remember them, Akai and Nox seek to understand what connects them. A mysterious presence breaks the silence."),meta:B('7 páginas · 22 viñetas · ES / EN','7 pages · 22 panels · ES / EN'),cover:'./chapter3/cover.webp',alt:B('Akai y Nox conversan ante la ciudad iluminada','Akai and Nox converse before the illuminated city'),pages:chapterThree}
   };
   const cover = document.querySelector('#cover');
   const reader = document.querySelector('#reader');
@@ -511,9 +1049,9 @@
   const status = document.querySelector('#status');
   const pageError = document.querySelector('#page-error');
   const loaded = new Map();
-  const labels={akai:B('Akai','Akai'),nox:B('Nox','Nox'),stranger:B('Desconocido','Stranger'),voice:B('Voz desconocida','Unknown voice')};
+  const labels={akai:B('Akai','Akai'),nox:B('Nox','Nox'),stranger:B('Desconocido','Stranger'),voice:B('Voz desconocida','Unknown voice'),silver:B('Mujer plateada','Silver-haired woman'),boy:B('Muchacho','Boy'),girl:B('Niña','Girl')};
   let locale = new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'es';
-  const latestChapter=2;
+  const latestChapter=3;
   let previousRoute, chapter=latestChapter, pages=chapters[chapter].pages;
   const full = (c,n) => './chapter'+c+'/'+n+'.webp';
   const hashFor=(c,p)=>p?(c===1?'#pagina-'+p:'#capitulo-'+c+'-pagina-'+p):'#portada-'+c;

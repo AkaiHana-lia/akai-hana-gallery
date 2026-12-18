@@ -134,3 +134,14 @@ body:has(#cover:not([hidden])) footer{padding:18px 12px 22px}
 .reader-head h1{line-height:1.2;overflow-wrap:break-word}
 @media(max-width:700px){.chapter-picker{margin:22px auto 0;max-width:420px;gap:8px;text-align:left}.chapter-choice{gap:7px;padding:6px}.chapter-choice img{width:40px;height:56px}.chapter-choice strong{font-size:.95rem}.reader-head{grid-template-columns:1fr 1fr;gap:6px;padding:2px 4px 13px}.reader-head .back{grid-column:1;grid-row:1}.reader-head .goto{grid-column:2;grid-row:1}.reader-head h1{grid-column:1/-1;grid-row:2;font-size:1.4rem;margin:5px 0 0}.goto select{max-width:130px}}
 @media(max-width:360px){.chapter-choice img{width:34px;height:47px}.chapter-choice strong{font-size:.86rem}.chapter-choice small{font-size:.61rem}}
+
+/* Three illustrated chapters, equally sized on every screen. */
+.chapter-picker{grid-template-columns:repeat(3,minmax(0,1fr))}
+.chapter-choice{flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;gap:7px;padding:9px 5px}
+.chapter-choice img{width:53px;height:71px}
+.chapter-choice span{width:100%;padding:0 2px 3px}
+.chapter-choice strong{font-size:clamp(.87rem,1.15vw,1.05rem)}
+.speech.silver{align-self:center;background:#e0e0e8;color:#29232f;border-color:#aaa5c6;border-radius:12px}
+.speech.boy{align-self:flex-end;background:#1f3034;color:#fff4df;border-color:#917e60;border-radius:13px 13px 3px 13px}
+.speech.girl{background:#f9e3dc;color:#42262b;border-color:#bc8b89}
+@media(max-width:360px){.chapter-choice strong{font-size:.83rem}.chapter-choice img{width:42px;height:56px}}
