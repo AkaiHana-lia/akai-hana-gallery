@@ -349,3 +349,93 @@
   height: 100%;
   object-fit: fill;
 }
+
+/* Gallery entrance: let the new panorama frame the two primary collections. */
+.gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-page-hero {
+  background: linear-gradient(0deg,#030303 0%,transparent 25%) center / 100% 100% no-repeat,
+    url("../../assets/images/gallery-luna-roja.webp") center top / max(100%, 1120px) auto no-repeat, #030303;
+}
+.gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-page-hero__inner {
+  width: 100%; margin-inline: 0; padding: 0;
+}
+.gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-page-hero__copy {
+  width: min(100%, 380px); max-width: none; margin-inline: auto; justify-items: center;
+  text-align: center; gap: 8px;
+}
+.gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-page-hero__copy h2 {
+  font-size: clamp(2.15rem, 3.5vw, 4.1rem);
+}
+.gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-page-hero__copy h2::after { margin: 12px auto 0; }
+@media (min-width: 1000px) {
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-page-hero {
+    min-height: max(580px, calc(100svh - 12px), 39vw);
+    padding-top: clamp(90px, 11svh, 150px);
+  }
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-page-hero__copy {
+    transform: translateX(3.5vw);
+  }
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-content {
+    top: clamp(218px, max(17vw, 29svh), 395px);
+    left: 53.5%; transform: translateX(-50%); width: min(36vw, 840px);
+    overflow: visible;
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] {
+    position: relative; grid-template-columns: minmax(0,1.08fr) minmax(0,1fr);
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card__figure,
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="akaihana-fitness"] .art-card__figure {
+    height: clamp(128px, min(22svh, 13vw), 300px);
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="brand-design"] {
+    position: absolute; top: clamp(124px, 10.1vw, 235px); left: -20vw; right: auto;
+    width: clamp(70px, 5.7vw, 106px); margin: 0;
+    border-color: rgba(224, 172, 92, .48); box-shadow: 0 0 13px rgba(212,159,73,.13);
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="brand-design"] .art-card__figure {
+    height: auto; aspect-ratio: 1;
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="brand-design"] .art-card__body {
+    min-height: 0; padding: 8px 6px;
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="brand-design"] .art-card__body h3 {
+    font-size: clamp(.65rem,.8vw,.9rem);
+  }
+}
+@media (max-width: 999px) {
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-page-hero {
+    background-size: 100% 100%, 100% auto; background-position: center, center var(--header-height);
+    padding-top: calc(var(--header-height) + 32vw + 16px); min-height: 0; padding-bottom: 12px; align-items: end;
+  }
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-content { padding-top: 12px; }
+}
+
+/* A compact logo box; the gold name is intentionally brighter than the frame. */
+.gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="brand-design"] .art-card__body h3 {
+  color: #ffda7c;
+  text-shadow: 0 0 7px rgba(255, 186, 55, .4);
+  font-weight: 700;
+}
+@media (min-width: 1000px) {
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="brand-design"] {
+    border-color: rgba(245, 188, 81, .72);
+    box-shadow: 0 0 13px rgba(226, 160, 45, .26);
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="brand-design"] .art-card__body {
+    background: #100a05;
+  }
+}
+
+/* The two primary cards share a warm gold neon frame. */
+.gallery-section .gallery-grid[data-active-category="all"] .art-card:is([data-category="akaihana-fitness"],[data-category="personalised-art"]) {
+  border-color: #dca852;
+  box-shadow: 0 0 0 1px rgba(255,197,91,.25), 0 0 19px rgba(231,159,47,.35);
+}
+.gallery-section .gallery-grid[data-active-category="all"] .art-card:is([data-category="akaihana-fitness"],[data-category="personalised-art"]):is(:hover,:focus-within) {
+  border-color: #ffce70;
+  box-shadow: 0 0 0 1px rgba(255,206,112,.5), 0 0 22px rgba(231,159,47,.52);
+}
+.gallery-section .gallery-grid[data-active-category="all"] .art-card:is([data-category="akaihana-fitness"],[data-category="personalised-art"]) .art-card__body h3 {
+  color: #ffda7c;
+  text-shadow: 0 0 9px rgba(255,180,51,.42);
+  font-weight: 700;
+}
