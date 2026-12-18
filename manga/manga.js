@@ -4,7 +4,7 @@
   const panel = (y,end,alt,before=[],after=[]) => ({y,end,alt,before,after});
   // Coordinates describe the original unaltered page art; the reader presents each
   // panel at native aspect ratio with accessible, independently translated text.
-  const pages = [
+  const chapterOne = [
     {title:B('La llamada de la montaña','The Call of the Mountain'),panels:[
       panel(0,336,B('Montaña, santuario y bosque de arces bajo la luna.','A mountain shrine and maple forest beneath the moon.'),[B('Aquella noche, la montaña volvió a llamarla. Desde niña, Akai había escuchado aquella voz en sueños, pero nunca había conseguido comprender sus palabras.','That night, the mountain called to her once more. Ever since childhood, Akai had heard that voice in her dreams, yet she had never understood its words.')]),
       panel(347,1058,B('Akai mira hacia el santuario desde los escalones.','Akai looks up at the shrine from the stairs.'),[B('Esta vez, el susurro no nacía de su memoria. Venía de algún lugar más allá de los árboles.','This time, the whisper did not come from her memories. It came from somewhere beyond the trees.')]),
@@ -42,6 +42,466 @@
       panel(1028,1536,B('Akai y Nox miran sorprendidos hacia las puertas iluminadas.','Akai and Nox look in surprise towards the illuminated gates.'),[],[say('voice','Akai…','Akai…'),say('akai','¿Has oído eso?','Did you hear that?'),say('nox','Sí.','Yes.'),B('No era un sueño. Algo, en las profundidades, conocía su nombre.','It was no dream. Something in the depths knew her name.')])
     ]}
   ];
+  const chapterTwo = [
+  {
+    "title": {
+      "es": "El descenso",
+      "en": "The Descent"
+    },
+    "panels": [
+      {
+        "y": 0,
+        "end": 420,
+        "alt": {
+          "es": "Las aguas se apartan y revelan una escalera antigua.",
+          "en": "The waters part to reveal an ancient staircase."
+        },
+        "before": [
+          {
+            "es": "Aquella voz no volvió a pronunciar su nombre. Sin embargo, las aguas comenzaron a apartarse, dejando al descubierto una escalera que descendía hacia la ciudad perdida.",
+            "en": "The voice did not call her name again. Yet the waters began to part, revealing a stairway descending towards the lost city."
+          }
+        ],
+        "after": []
+      },
+      {
+        "y": 425,
+        "end": 1026,
+        "alt": {
+          "es": "Akai y Nox contemplan las ruinas desde la escalinata.",
+          "en": "Akai and Nox look at the ruins from the steps."
+        },
+        "before": [],
+        "after": [
+          {
+            "es": "No sabemos qué nos espera ahí abajo.",
+            "en": "We don't know what awaits us down there.",
+            "who": "nox"
+          },
+          {
+            "es": "Llevo toda mi vida soñando con este lugar. No pienso dar media vuelta ahora.",
+            "en": "I've dreamed of this place my whole life. I'm not turning back now.",
+            "who": "akai"
+          }
+        ]
+      },
+      {
+        "y": 1030,
+        "end": 1536,
+        "alt": {
+          "es": "Los dos descienden hacia la ciudad.",
+          "en": "The two descend into the city."
+        },
+        "before": [],
+        "after": [
+          {
+            "es": "Sin volver la vista atrás, Akai dio el primer paso. Nox la siguió.",
+            "en": "Without looking back, Akai took the first step. Nox followed her."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": {
+      "es": "Los recuerdos del agua",
+      "en": "Memories in the Water"
+    },
+    "panels": [
+      {
+        "y": 0,
+        "end": 589,
+        "alt": {
+          "es": "La ciudad perdida se extiende bajo la luz dorada.",
+          "en": "The lost city stretches out beneath golden light."
+        },
+        "before": [
+          {
+            "es": "Las calles permanecían desiertas. Sin embargo, Akai podía escuchar el murmullo de una ciudad que parecía seguir respirando.",
+            "en": "The streets lay deserted. Yet Akai could hear the murmur of a city that seemed to still be breathing."
+          }
+        ],
+        "after": []
+      },
+      {
+        "y": 594,
+        "end": 963,
+        "alt": {
+          "es": "Akai señala el reflejo del agua.",
+          "en": "Akai points to the reflection in the water."
+        },
+        "before": [
+          {
+            "es": "Nox… Mira el agua.",
+            "en": "Nox… Look at the water.",
+            "who": "akai"
+          }
+        ],
+        "after": [
+          {
+            "es": "En su reflejo aparecían personas que no estaban allí.",
+            "en": "In its reflection appeared people who were not there."
+          }
+        ]
+      },
+      {
+        "y": 967,
+        "end": 1536,
+        "alt": {
+          "es": "Los reflejos muestran a los antiguos habitantes.",
+          "en": "The reflections reveal the former inhabitants."
+        },
+        "before": [],
+        "after": [
+          {
+            "es": "Quizá este lugar esté recordando a quienes lo habitaron.",
+            "en": "Perhaps this place is remembering those who once lived here.",
+            "who": "nox"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": {
+      "es": "La advertencia",
+      "en": "The Warning"
+    },
+    "panels": [
+      {
+        "y": 0,
+        "end": 257,
+        "alt": {
+          "es": "El agua se agita entre las ruinas.",
+          "en": "The water churns among the ruins."
+        },
+        "before": [
+          {
+            "es": "Los reflejos desaparecieron de golpe. Los faroles comenzaron a apagarse y el agua se agitó con una fuerza imposible.",
+            "en": "The reflections vanished in an instant. The lanterns began to go out, and the water churned with an impossible force."
+          }
+        ],
+        "after": []
+      },
+      {
+        "y": 262,
+        "end": 758,
+        "alt": {
+          "es": "Una ola se acerca a los protagonistas.",
+          "en": "A wave approaches the two protagonists."
+        },
+        "before": [],
+        "after": [
+          {
+            "es": "¡Akai, cuidado!",
+            "en": "Akai, look out!",
+            "who": "nox"
+          }
+        ]
+      },
+      {
+        "y": 765,
+        "end": 1536,
+        "alt": {
+          "es": "Nox forma una barrera dorada contra el agua.",
+          "en": "Nox forms a golden barrier against the water."
+        },
+        "before": [
+          {
+            "es": "Una barrera de luz dorada surgió ante ellos, deteniendo la enorme ola.",
+            "en": "A barrier of golden light sprang up before them, stopping the enormous wave."
+          }
+        ],
+        "after": [
+          {
+            "es": "¿También tú puedes hacer eso?",
+            "en": "You can do that too?",
+            "who": "akai"
+          },
+          {
+            "es": "Ya tendremos tiempo de hablar. Ahora no.",
+            "en": "There'll be time to talk. Not now.",
+            "who": "nox"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": {
+      "es": "Dos fuerzas",
+      "en": "Two Forces"
+    },
+    "panels": [
+      {
+        "y": 0,
+        "end": 383,
+        "alt": {
+          "es": "Un bloque de piedra obstruye el canal.",
+          "en": "A stone slab blocks the canal."
+        },
+        "before": [
+          {
+            "es": "La barrera de Nox resistía, pero el agua seguía acumulándose contra ella. Akai descubrió un enorme bloque de piedra que obstruía el canal.",
+            "en": "Nox's barrier held, but the water kept building against it. Akai spotted a huge slab of stone blocking the canal."
+          }
+        ],
+        "after": []
+      },
+      {
+        "y": 388,
+        "end": 1128,
+        "alt": {
+          "es": "Akai eleva la piedra mediante su sello de peonías.",
+          "en": "Akai raises the slab using her peony seal."
+        },
+        "before": [
+          {
+            "es": "¡Aguanta un poco más!",
+            "en": "Hold on a little longer!",
+            "who": "akai"
+          }
+        ],
+        "after": [
+          {
+            "es": "Las peonías de su brazo resplandecieron. La piedra comenzó a elevarse lentamente y la corriente recuperó su curso.",
+            "en": "The peonies on her arm began to glow. The stone slowly rose, and the water returned to its course."
+          }
+        ]
+      },
+      {
+        "y": 1133,
+        "end": 1536,
+        "alt": {
+          "es": "El agua vuelve a fluir por el canal.",
+          "en": "The water flows through the canal again."
+        },
+        "before": [],
+        "after": [
+          {
+            "es": "Nada mal, espadachina.",
+            "en": "Not bad, swordswoman.",
+            "who": "nox"
+          },
+          {
+            "es": "Tú tampoco lo haces mal.",
+            "en": "You're not so bad yourself.",
+            "who": "akai"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": {
+      "es": "La resonancia",
+      "en": "Resonance"
+    },
+    "panels": [
+      {
+        "y": 0,
+        "end": 465,
+        "alt": {
+          "es": "Akai y Nox llegan a un jardín cubierto de musgo.",
+          "en": "Akai and Nox arrive in a moss-covered garden."
+        },
+        "before": [
+          {
+            "es": "La corriente, ya en calma, los condujo hasta un antiguo jardín oculto entre las ruinas.",
+            "en": "The current, now calm, led them to an ancient garden hidden among the ruins."
+          }
+        ],
+        "after": []
+      },
+      {
+        "y": 468,
+        "end": 961,
+        "alt": {
+          "es": "Los sellos de ambos resplandecen.",
+          "en": "Both of their seals glow."
+        },
+        "before": [],
+        "after": [
+          {
+            "es": "Cuando usaste tu poder, sentí que el mío crecía. Nunca me había ocurrido.",
+            "en": "When you used your power, I felt mine grow stronger. That's never happened to me before.",
+            "who": "nox"
+          },
+          {
+            "es": "Yo también lo sentí. Desde que apareciste, algo está despertando en mí.",
+            "en": "I felt it too. Ever since you appeared, something has been awakening within me.",
+            "who": "akai"
+          }
+        ]
+      },
+      {
+        "y": 965,
+        "end": 1536,
+        "alt": {
+          "es": "Un altar muestra los símbolos del dragón y la peonía.",
+          "en": "An altar bears the symbols of the dragon and the peony."
+        },
+        "before": [
+          {
+            "es": "Ante ellos descansaba una piedra con dos símbolos: una peonía y un dragón. Al acercarse juntos, ambos comenzaron a brillar.",
+            "en": "Before them lay a stone bearing two symbols: a peony and a dragon. As they approached together, both began to glow."
+          }
+        ],
+        "after": [
+          {
+            "es": "Esto no puede ser una coincidencia.",
+            "en": "This can't be a coincidence.",
+            "who": "nox"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": {
+      "es": "Una memoria compartida",
+      "en": "A Shared Memory"
+    },
+    "panels": [
+      {
+        "y": 0,
+        "end": 379,
+        "alt": {
+          "es": "Las puertas se abren al interior del santuario.",
+          "en": "The doors open into the sanctuary."
+        },
+        "before": [
+          {
+            "es": "Las puertas del santuario se abrieron. En su interior, una antigua piedra palpitaba como un corazón.",
+            "en": "The sanctuary doors opened. Inside, an ancient stone pulsed like a heartbeat."
+          }
+        ],
+        "after": []
+      },
+      {
+        "y": 384,
+        "end": 941,
+        "alt": {
+          "es": "Akai toca la piedra mientras sus sellos se iluminan.",
+          "en": "Akai touches the stone as their seals light up."
+        },
+        "before": [
+          {
+            "es": "Siento que me llama.",
+            "en": "I feel it calling to me.",
+            "who": "akai"
+          }
+        ],
+        "after": [
+          {
+            "es": "Al tocarla, la luna creciente de su hombro se iluminó. El dragón del pecho de Nox respondió al instante.",
+            "en": "As she touched it, the crescent moon on her shoulder lit up. The dragon on Nox's chest responded instantly."
+          }
+        ]
+      },
+      {
+        "y": 945,
+        "end": 1536,
+        "alt": {
+          "es": "Una visión muestra una ciudad ancestral, una mujer y un dragón negro.",
+          "en": "A vision reveals an ancient city, a woman and a black dragon."
+        },
+        "before": [
+          {
+            "es": "Durante un breve instante, ambos contemplaron la misma visión: una ciudad llena de vida, una misteriosa mujer con el rostro de Akai y un inmenso dragón negro.",
+            "en": "For a fleeting moment, they both witnessed the same vision: a thriving city, a mysterious woman with Akai's face, and an immense black dragon."
+          }
+        ],
+        "after": [
+          {
+            "es": "Espera… ¿Tú también has visto eso?",
+            "en": "Wait… Did you see that too?",
+            "who": "nox"
+          },
+          {
+            "es": "Sí. Pero no era uno de mis recuerdos.",
+            "en": "Yes. But it wasn't one of my memories.",
+            "who": "akai"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": {
+      "es": "El despertar de la ciudad",
+      "en": "The Awakening of the City"
+    },
+    "panels": [
+      {
+        "y": 0,
+        "end": 473,
+        "alt": {
+          "es": "Akai aparta la mano del relicario.",
+          "en": "Akai withdraws her hand from the relic."
+        },
+        "before": [
+          {
+            "es": "La visión se desvaneció. Cuando Akai retiró su mano de la piedra, un estremecimiento recorrió los cimientos del santuario.",
+            "en": "The vision faded. As Akai withdrew her hand from the stone, a tremor rippled through the sanctuary's foundations."
+          }
+        ],
+        "after": []
+      },
+      {
+        "y": 477,
+        "end": 1064,
+        "alt": {
+          "es": "La ciudad olvidada se ilumina ante ambos.",
+          "en": "The forgotten city lights up before them."
+        },
+        "before": [
+          {
+            "es": "Desde su terraza, contemplaron cómo miles de luces doradas devolvían la vida a la ciudad olvidada.",
+            "en": "From its terrace, they watched thousands of golden lights bring the forgotten city back to life."
+          }
+        ],
+        "after": [
+          {
+            "es": "¿Qué hemos hecho?",
+            "en": "What have we done?",
+            "who": "akai"
+          },
+          {
+            "es": "Creo que hemos despertado algo más que un recuerdo.",
+            "en": "I think we've awakened more than a memory.",
+            "who": "nox"
+          }
+        ]
+      },
+      {
+        "y": 1068,
+        "end": 1536,
+        "alt": {
+          "es": "Una figura de cabello plateado observa el santuario desde lejos.",
+          "en": "A silver-haired figure watches the sanctuary from afar."
+        },
+        "before": [
+          {
+            "es": "Entre las sombras, alguien llevaba tiempo esperando su llegada.",
+            "en": "In the shadows, someone had long been awaiting their arrival."
+          }
+        ],
+        "after": [
+          {
+            "es": "Al fin habéis vuelto…",
+            "en": "At last, you have returned…",
+            "who": "voice"
+          }
+        ]
+      }
+    ]
+  }
+];
+  const chapters = {
+    1:{title:B('El despertar','The Awakening'),heading:B('Capítulo 1 · El despertar','Chapter 1 · The Awakening'),lead:B('La montaña vuelve a llamar a Akai. Esta vez, la voz no viene de un sueño.','The mountain calls to Akai again. This time, the voice is not from a dream.'),meta:B('7 páginas · 22 viñetas · ES / EN','7 pages · 22 panels · ES / EN'),cover:'./chapter1/cover.webp',alt:B('Akai, guerrera de pétalos carmesí','Akai, warrior of crimson petals'),pages:chapterOne},
+    2:{title:B('El eco de los olvidados','Echoes of the Forgotten'),heading:B('Capítulo 2 · El eco de los olvidados','Chapter 2 · Echoes of the Forgotten'),lead:B('En las profundidades de la ciudad perdida, Akai y Nox descubren que sus poderes guardan una conexión que trasciende sus recuerdos.','In the depths of the lost city, Akai and Nox discover a connection between their powers that reaches beyond their memories.'),meta:B('7 páginas · 21 viñetas · ES / EN','7 pages · 21 panels · ES / EN'),cover:'./chapter2/cover.webp',alt:B('Akai y Nox ante la ciudad olvidada','Akai and Nox before the forgotten city'),pages:chapterTwo}
+  };
   const cover = document.querySelector('#cover');
   const reader = document.querySelector('#reader');
   const sheet = document.querySelector('#sheet');
@@ -53,12 +513,21 @@
   const loaded = new Map();
   const labels={akai:B('Akai','Akai'),nox:B('Nox','Nox'),stranger:B('Desconocido','Stranger'),voice:B('Voz desconocida','Unknown voice')};
   let locale = new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'es';
-  let previousPage;
-  const full = n => './chapter1/' + n + '.webp';
-  const pageFromHash = () => {
-    const m=/^#pagina-(\d+)$/.exec(location.hash);
-    const n=m?Number(m[1]):0;return Number.isInteger(n)&&n>=1&&n<=pages.length?n:0;
-  };
+  const latestChapter=2;
+  let previousRoute, chapter=latestChapter, pages=chapters[chapter].pages;
+  const full = (c,n) => './chapter'+c+'/'+n+'.webp';
+  const hashFor=(c,p)=>p?(c===1?'#pagina-'+p:'#capitulo-'+c+'-pagina-'+p):'#portada-'+c;
+  function readRoute(){
+    const h=location.hash;
+    const old=/^#pagina-(\d+)$/.exec(h);
+    const modern=/^#capitulo-(\d+)-pagina-(\d+)$/.exec(h);
+    const entrance=/^#portada-(\d+)$/.exec(h);
+    const c=old?1:modern?Number(modern[1]):entrance?Number(entrance[1]):latestChapter;
+    const ch=chapters[c]?c:latestChapter;
+    const n=old?Number(old[1]):modern?Number(modern[2]):0;
+    return {c:ch,p:Number.isInteger(n)&&n>=1&&n<=chapters[ch].pages.length?n:0};
+  }
+  const pageFromHash=()=>readRoute().p;
   function localized(node,item){node.dataset.es=item.es;node.dataset.en=item.en;node.textContent=item[locale];return node}
   function renderText(container,items){
     let narr=null,speech=null;
@@ -77,7 +546,7 @@
       }
     }
   }
-  function buildPage(p){
+  function buildPage(c,p){
     pageError.hidden=true;
     const frag=document.createDocumentFragment();
     const item=pages[p-1];
@@ -90,47 +559,69 @@
       const height=data.end-data.y;
       art.style.aspectRatio='1024 / '+height;
       const image=document.createElement('img');image.width=1024;image.height=1536;
-      image.src=full(p);image.style.top=(-data.y/height*100)+'%';
+      image.src=full(c,p);image.style.top=(-data.y/height*100)+'%';
       image.dataset.altEs=data.alt.es;image.dataset.altEn=data.alt.en;image.alt=data.alt[locale];
-      image.addEventListener('error',()=>{if(pageFromHash()===p)pageError.hidden=false});
+      image.addEventListener('error',()=>{if(readRoute().c===c&&pageFromHash()===p)pageError.hidden=false});
       art.append(image);section.append(art);
       renderText(section,data.after);frag.append(section);
     }
     if(p===pages.length){
       const ending=document.createElement('div');ending.className='chapter-end';
-      const title=document.createElement('div');localized(title,B('✦  FIN DEL CAPÍTULO 1  ✦','✦  END OF CHAPTER 1  ✦'));
+      const title=document.createElement('div');localized(title,B('✦  FIN DEL CAPÍTULO '+c+'  ✦','✦  END OF CHAPTER '+c+'  ✦'));
       const sub=document.createElement('small');localized(sub,B('Continuará…','To be continued…'));
       ending.append(title,sub);frag.append(ending);
     }
     sheet.replaceChildren(frag);
-    if(p<pages.length&&!loaded.has(p+1)){const preload=new Image();preload.src=full(p+1);loaded.set(p+1,preload)}
+    const target=p<pages.length?[c,p+1]:chapters[c+1]?[c+1,1]:null;
+    if(target){const path=full(...target);if(!loaded.has(path)){const preload=new Image();preload.src=path;loaded.set(path,preload)}}
   }
-  function go(p){const hash=p>=1&&p<=pages.length?'#pagina-'+p:'#portada';if(location.hash!==hash)location.hash=hash}
+  function go(c,p){const hash=hashFor(c,p);if(location.hash!==hash)location.hash=hash}
+  function move(delta){
+    const {c,p}=readRoute();
+    if(!p)return;
+    const length=chapters[c].pages.length;
+    if(delta>0&&p===length){if(chapters[c+1])go(c+1,1);else go(c,0);}
+    else if(delta<0&&p===1){if(chapters[c-1])go(c-1,chapters[c-1].pages.length);}
+    else go(c,p+delta);
+  }
   function render(){
-    const p=pageFromHash(),en=locale==='en',pageLabel=en?'Page':'Página';
+    const {c,p}=readRoute(),en=locale==='en',pageLabel=en?'Page':'Página',route=c+':'+p;
+    chapter=c;const active=chapters[c];pages=active.pages;
     cover.hidden=Boolean(p);reader.hidden=!p;
-    if(p && p!==previousPage) buildPage(p);
+    if(p&&route!==previousRoute)buildPage(c,p);
     document.documentElement.lang=locale;
+    const coverImage=document.querySelector('#cover-art');
+    if(coverImage.getAttribute('src')!==active.cover)coverImage.src=active.cover;
+    coverImage.alt=active.alt[locale];
+    localized(document.querySelector('#cover-heading'),active.heading);
+    localized(document.querySelector('#cover-lead'),active.lead);
+    localized(document.querySelector('#cover-meta'),active.meta);
+    const read=document.querySelector('#read-chapter');
+    localized(read,B('Leer capítulo '+c,'Read chapter '+c));read.href=hashFor(c,1);
+    document.querySelectorAll('[data-chapter-select]').forEach(a=>{const selected=Number(a.dataset.chapterSelect)===c; a.setAttribute('aria-current',selected?'true':'false');});
     document.querySelectorAll('[data-es][data-en]').forEach(el=>{el.textContent=el.dataset[locale]});
-    document.querySelectorAll('[data-alt-es][data-alt-en]').forEach(el=>{el.alt=locale==='en'?el.dataset.altEn:el.dataset.altEs});
+    document.querySelectorAll('[data-alt-es][data-alt-en]').forEach(el=>{el.alt=en?el.dataset.altEn:el.dataset.altEs});
     document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===locale)));
     document.querySelectorAll('[data-gallery]').forEach(a=>{const base=document.body.dataset.live==='true'?'../':'https://akai-hana-gallery.pages.dev/';a.href=base+'?lang='+locale+'#'+a.dataset.gallery});
     document.querySelector('#manga-link').href='./?lang='+locale;
+    document.querySelector('#reader-back').href=hashFor(c,0);
+    localized(document.querySelector('#reader-title'),active.title);
     if(p){
       document.querySelector('#counter').textContent=p+' / '+pages.length;
       document.querySelector('#progress').style.width=(p/pages.length*100)+'%';
-      status.textContent=pageLabel+' '+p+(en?' of ':' de ')+pages.length+' · '+pages[p-1].title[locale];
+      status.textContent=active.heading[locale]+' · '+pageLabel+' '+p+(en?' of ':' de ')+pages.length+' · '+pages[p-1].title[locale];
       sheet.setAttribute('aria-label',pages[p-1].title[locale]);
       jump.replaceChildren(...pages.map((_,i)=>{const option=document.createElement('option');option.value=i+1;option.textContent=pageLabel+' '+(i+1);return option}));
-      jump.value=p;prev.disabled=p===1;
-      next.textContent=p===pages.length?(en?'Cover →':'Portada →'):(en?'Next →':'Siguiente →');
+      jump.value=p;prev.disabled=p===1&&!chapters[c-1];
+      prev.textContent=p===1&&chapters[c-1]?(en?'← Ch. '+(c-1):'← Cap. '+(c-1)):(en?'← Previous':'← Anterior');
+      next.textContent=p===pages.length?(chapters[c+1]?(en?'Ch. '+(c+1)+' →':'Cap. '+(c+1)+' →'):(en?'Cover →':'Portada →')):(en?'Next →':'Siguiente →');
     }
-    if(p!==previousPage){if(previousPage!==undefined||p)window.scrollTo(0,0);if(p&&previousPage!==undefined)document.querySelector('#reader-title').focus({preventScroll:true});previousPage=p}
+    if(route!==previousRoute){if(previousRoute!==undefined||p)window.scrollTo(0,0);if(p&&previousRoute!==undefined)document.querySelector('#reader-title').focus({preventScroll:true});previousRoute=route}
   }
   document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{locale=b.dataset.lang;const url=new URL(location.href);url.searchParams.set('lang',locale);history.replaceState(null,'',url);render()}));
-  jump.addEventListener('change',()=>go(Number(jump.value)));
-  prev.addEventListener('click',()=>go(pageFromHash()-1));next.addEventListener('click',()=>go(pageFromHash()+1));
+  jump.addEventListener('change',()=>go(chapter,Number(jump.value)));
+  prev.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
   window.addEventListener('hashchange',render);
-  document.addEventListener('keydown',e=>{const p=pageFromHash();if(!p||e.altKey||e.ctrlKey||e.metaKey||e.target.closest?.('select,input,textarea,button'))return;if(e.key==='ArrowLeft'&&p>1){e.preventDefault();go(p-1)}if(e.key==='ArrowRight'&&p<pages.length){e.preventDefault();go(p+1)}});
+  document.addEventListener('keydown',e=>{const p=pageFromHash();if(!p||e.altKey||e.ctrlKey||e.metaKey||e.target.closest?.('select,input,textarea,button,a'))return;if(e.key==='ArrowLeft'&&!prev.disabled){e.preventDefault();move(-1)}if(e.key==='ArrowRight'){e.preventDefault();move(1)}});
   render();
 })();
