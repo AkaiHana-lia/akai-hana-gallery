@@ -332,8 +332,8 @@ function renderFilters() {
   if (!mountPoints.filterBar || !galleryCount || !Array.isArray(dictionary.categories)) return;
   clear(mountPoints.filterBar);
   const isFeaturedShowcase = Array.isArray(dictionary.gallery.featuredIds) && dictionary.gallery.featuredIds.length > 0;
-  mountPoints.filterBar.hidden = isFeaturedShowcase;
-  galleryCount.hidden = isFeaturedShowcase;
+  mountPoints.filterBar.hidden = isFeaturedShowcase || dictionary.gallery.hideDuplicateFilters;
+  galleryCount.hidden = isFeaturedShowcase || dictionary.gallery.hideDuplicateFilters;
 
   dictionary.categories.forEach((category) => {
     const button = createElement("button", {
@@ -455,6 +455,7 @@ function renderGallery() {
         "data-art-card": "",
         "data-category": item.categoryId,
         "data-cover": item.isCover ? "true" : "false",
+        "data-overview-hidden": item.overviewHidden ? "true" : "false",
         "data-project-id": item.id,
         "data-layout": item.layout || "standard",
         "data-family": item.familyId || "",
@@ -468,7 +469,7 @@ function renderGallery() {
       className: "art-card__media project-card__media",
       attributes: {
         type: "button",
-        "aria-label": isFitnessCover ? fitnessCta : interpolate(dictionary.accessibility.openHighRes, { title: item.title })
+        "aria-label": item.isCover ? `${cardCta}: ${displayTitle}` : interpolate(dictionary.accessibility.openHighRes, { title: item.title })
       }
     });
     const openItem = () => {
@@ -1282,7 +1283,7 @@ function setFilter(categoryId) {
   cards.forEach((card) => {
     let isVisible;
     if (categoryId === "all") {
-      isVisible = card.dataset.cover === "true";
+      isVisible = card.dataset.cover === "true" && card.dataset.overviewHidden !== "true";
     } else if (categoryId === "custom-creations") {
       isVisible = activeGalleryFamily
         ? card.dataset.category === categoryId && card.dataset.family === activeGalleryFamily
@@ -1312,7 +1313,7 @@ function setFilter(categoryId) {
     showcase.hidden = !isFitness;
     if (!isFitness) showcase.querySelector("video")?.pause();
     if (mountPoints.galleryGrid) mountPoints.galleryGrid.hidden = isFitness;
-    if (galleryCount) galleryCount.hidden = isFitness || (Array.isArray(dictionary.gallery.featuredIds) && dictionary.gallery.featuredIds.length > 0);
+    if (galleryCount) galleryCount.hidden = isFitness || dictionary.gallery.hideDuplicateFilters || (Array.isArray(dictionary.gallery.featuredIds) && dictionary.gallery.featuredIds.length > 0);
     document.querySelectorAll(".gallery-section .gallery-notice, .gallery-section .gallery-tagline, .gallery-section .gallery-cta").forEach(element => {
       element.setAttribute("data-fitness-hidden", "");
       element.hidden = isFitness;
@@ -1354,7 +1355,9 @@ function renderGalleryCategoryHeader(categoryId) {
     className: "gallery-category-header__back",
     text: family
       ? dictionary.gallery.customCreations?.back
-      : dictionary.gallery.backToOverview,
+      : categoryId === "world-symbols"
+        ? (locale === "es" ? "Volver a Personalizaciones" : "Back to Personalised Art")
+        : dictionary.gallery.backToOverview,
     attributes: { type: "button" }
   });
   backButton.addEventListener("click", () => {
@@ -1362,9 +1365,13 @@ function renderGalleryCategoryHeader(categoryId) {
       activeGalleryFamily = null;
       setFilter("custom-creations");
       mountPoints.galleryCategoryHeader?.scrollIntoView({ behavior: "smooth", block: "start" });
+    } else if (categoryId === "world-symbols") {
+      openGalleryCategory("personalised-art");
+      mountPoints.galleryCategoryHeader?.querySelector("button")?.focus({ preventScroll: true });
     } else {
       setFilter("all");
-      mountPoints.filterBar?.scrollIntoView({ behavior: "smooth", block: "center" });
+      document.querySelector(".gallery-page-hero")?.scrollIntoView({ behavior: "smooth", block: "start" });
+      mountPoints.galleryGrid?.querySelector('[data-cover="true"]:not([hidden]) button')?.focus({ preventScroll: true });
     }
   });
 
@@ -1386,6 +1393,18 @@ function renderGalleryCategoryHeader(categoryId) {
     })
   );
 
+  if (categoryId === "personalised-art") {
+    const symbols = createElement("button", {
+      className: "button button--collection gallery-symbols-link",
+      text: locale === "es" ? "World Symbols · Explora su significado" : "World Symbols · Explore their meanings",
+      attributes: { type: "button" }
+    });
+    symbols.addEventListener("click", () => {
+      openGalleryCategory("world-symbols");
+      mountPoints.galleryCategoryHeader?.querySelector("button")?.focus({ preventScroll: true });
+    });
+    copy.append(symbols);
+  }
   header.replaceChildren(backButton, copy);
   header.hidden = false;
 }

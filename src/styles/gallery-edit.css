@@ -1,0 +1,144 @@
+/* The gallery has a full-width Fitness feature and two equal collections. */
+.gallery-section .gallery-page-hero { min-height: clamp(460px, 58vw, 710px); }
+.gallery-section .gallery-page-hero__inner { width: min(1320px, 100%); }
+.gallery-section .gallery-page-hero__copy { max-width: 22rem; }
+.gallery-section .gallery-page-hero__accent,
+.gallery-section .gallery-studio-note,
+.gallery-section .gallery-notice,
+.gallery-section .filter-bar[hidden],
+.gallery-section .gallery-count[hidden] { display: none !important; }
+.gallery-section .gallery-content { width: min(1320px, 100%); padding-top: clamp(24px, 4vw, 54px); }
+.gallery-section .gallery-grid { scroll-margin-top: calc(var(--header-height) + 18px); }
+.gallery-section .gallery-grid[data-active-category="all"] {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(16px, 2.6vw, 34px);
+}
+.gallery-section .gallery-grid[data-active-category="all"] .art-card { width: 100%; }
+.gallery-section .gallery-grid[data-active-category="all"] .art-card__figure { aspect-ratio: 4 / 3; }
+.gallery-section .gallery-grid[data-active-category="all"] .art-card__body {
+  min-height: 100px;
+  padding: clamp(14px, 2vw, 24px);
+}
+.gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="personalised-art"] .project-card__image {
+  object-fit: cover; object-position: center 47%;
+}
+.gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="akaihana-fitness"] {
+  grid-column: 1 / -1;
+  max-width: none;
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  border-color: rgba(215, 164, 87, .5);
+  background: linear-gradient(110deg, #130706, #24100e 52%, #100706);
+}
+.gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="akaihana-fitness"] .art-card__figure {
+  aspect-ratio: 2 / 1;
+  background: #070404;
+}
+.gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="akaihana-fitness"] .art-card__body {
+  border-top: 0;
+  border-left: 1px solid rgba(215, 164, 87, .24);
+  padding: clamp(22px, 4vw, 60px);
+  text-align: left;
+  background: transparent;
+}
+.gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="akaihana-fitness"] .art-card__body h3 {
+  font-size: clamp(1.45rem, 3.2vw, 3rem);
+}
+.gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="akaihana-fitness"] .art-card__footer {
+  display: flex;
+  justify-content: flex-start;
+  order: 4;
+  margin-top: 10px;
+}
+.gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="akaihana-fitness"] .project-tags { display: none; }
+.gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="akaihana-fitness"] .project-card__style {
+  font-size: clamp(.85rem, 1.4vw, 1.05rem);
+}
+.gallery-section .art-card[data-project-id="BD-LOGO"] .project-card__image { object-fit: contain; padding: 18px; }
+@media (max-width: 680px) {
+  .gallery-section .gallery-page-hero {
+    min-height: clamp(380px, 110vw, 540px);
+    background-position: 66% center;
+    align-items: end;
+    padding-bottom: 26px;
+  }
+  .gallery-section .gallery-page-hero__copy { width: fit-content; max-width: 100%; }
+  .gallery-section .gallery-grid[data-active-category="all"] { grid-template-columns: 1fr; }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="akaihana-fitness"] {
+    grid-template-columns: 1fr;
+    max-width: 460px;
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="akaihana-fitness"] .art-card__body {
+    border-left: 0;
+    border-top: 1px solid rgba(215, 164, 87, .24);
+  }
+}
+
+.gallery-section .gallery-category-header .gallery-symbols-link { width: fit-content; max-width: 100%; margin-top: 6px; white-space: normal; text-align: left; }
+
+/* On desktop, the artwork and the three entrances share the first screen. */
+@media (min-width: 1000px) {
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) {
+    position: relative;
+    min-height: 0;
+    padding-bottom: 0;
+  }
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-page-hero {
+    min-height: max(580px, calc(100svh - 12px));
+    align-items: start;
+    padding-top: clamp(94px, 16svh, 150px);
+    background-position: center, center, center, center 43%;
+  }
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-page-hero__copy {
+    max-width: 26rem;
+  }
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-page-hero__copy h2 {
+    font-size: clamp(2.4rem, 3.8vw, 3.75rem);
+  }
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-content {
+    position: absolute;
+    top: clamp(270px, 43svh, 380px);
+    left: max(28px, calc((100% - 1320px) / 2));
+    width: min(49vw, 700px);
+    padding: 0;
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] {
+    grid-template-columns: minmax(0, 1.18fr) repeat(2, minmax(0, 1fr));
+    gap: clamp(9px, 1.3vw, 17px);
+    align-items: stretch;
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="akaihana-fitness"] {
+    grid-column: auto;
+    display: flex;
+    flex-direction: column;
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card__figure,
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="akaihana-fitness"] .art-card__figure {
+    aspect-ratio: auto;
+    height: clamp(104px, 15svh, 144px);
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card__body,
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="akaihana-fitness"] .art-card__body {
+    min-height: 72px;
+    flex: 1;
+    padding: 10px 8px;
+    border-left: 0;
+    border-top: 1px solid rgba(215, 164, 87, .28);
+    text-align: center;
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card__body h3,
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="akaihana-fitness"] .art-card__body h3 {
+    font-size: clamp(.62rem, 1.14vw, .98rem);
+    letter-spacing: .075em;
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="akaihana-fitness"] .project-card__style {
+    font-size: .7rem;
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="akaihana-fitness"] .art-card__footer {
+    display: none;
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="brand-design"] .project-card__image {
+    object-fit: cover;
+    object-position: center 45%;
+  }
+}

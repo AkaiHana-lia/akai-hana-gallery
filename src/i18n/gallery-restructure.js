@@ -383,6 +383,74 @@
       image:{src:"./assets/fitness/cover.webp",width:874,height:875,alt:"AKAI HANA FITNESS"}
     });
 
+    // A compact, curated front page. Archived artwork remains in the source files.
+    const es = locale === "es";
+    const customLabel = es ? "Personalizaciones" : "Personalised Art";
+    const customDescription = es
+      ? "Conviértete en un personaje, recupera una foto antigua o imagina cómo ampliar un tatuaje que ya llevas."
+      : "Become a character, restore an old photo, or imagine how to extend a tattoo you already wear.";
+    dictionary.categories = [
+      { id: "akaihana-fitness", label: "AKAIHANA FITNESS" },
+      { id: "personalised-art", label: customLabel },
+      { id: "brand-design", label: "Brand Design" },
+      { id: "world-symbols", label: text.worldLabel }
+    ];
+    const examples = ["TD-003", "IL-002", "IL-001", "WP-001"];
+    const personalCoverArt = gallery.items.find(item => item.id === "WP-000");
+    const brand = gallery.items.find(item => item.id === "TD-006");
+    if (brand) {
+      brand.style = es ? "Logotipos, identidad visual y ropa personalizada" : "Logos, visual identity and custom apparel";
+      brand.shortDescription = es
+        ? "Del logo original de AKAIHANA a conceptos de ropa para el gimnasio."
+        : "From the original AKAIHANA logo to gym apparel concepts.";
+    }
+    const personalCover = {
+      id: "PE-000", title: customLabel, category: customLabel, categoryId: "personalised-art", isCover: true,
+      style: es ? "Personajes, recuerdos y arte a medida" : "Characters, memories and bespoke artwork",
+      shortDescription: customDescription, description: customDescription,
+      tags: [], image: { ...personalCoverArt.image }
+    };
+    const brandLogo = {
+      id: "BD-LOGO", title: es ? "El logo de AKAIHANA" : "The AKAIHANA Logo",
+      category: "Brand Design", categoryId: "brand-design",
+      style: es ? "Identidad visual propia" : "Original visual identity",
+      shortDescription: es ? "La flor roja, el círculo dorado y el sello que identifican al estudio." : "The red flower, gold circle and seal that identify the studio.",
+      description: es ? "El logotipo original de AKAIHANA Studio, diseñado por Lia." : "The original AKAIHANA Studio logo, designed by Lia.",
+      tags: ["AKAIHANA"],
+      image: { src: "./assets/logo/akai-hana-logo.svg", alt: "AKAIHANA Studio", width: 900, height: 520 }
+    };
+    const personalProjects = examples.map(id => gallery.items.find(item => item.id === id)).filter(Boolean).map(item => {
+      const project = { ...item, category: customLabel, categoryId: "personalised-art", isCover: false };
+      if (item.id === "TD-003") {
+        project.style = es ? "Propuesta para ampliar un tatuaje existente" : "Concept for extending an existing tattoo";
+        project.shortDescription = es
+          ? "Cloud ya está tatuado. El chocobo, Bahamut y el fondo son una propuesta de ampliación."
+          : "Cloud is already tattooed. The chocobo, Bahamut and background are proposed additions.";
+        project.description = es
+          ? "Lia imaginó cómo ampliar su tatuaje de Cloud sin perder el diseño que ya lleva. La imagen muestra un montaje, no la ampliación ejecutada."
+          : "Lia imagined how to extend her Cloud tattoo without losing the design she already wears. The image is a mock-up, not a finished tattoo.";
+        project.includes = project.shortDescription;
+        project.uses = es ? "Referencia visual para conversar con un tatuador." : "A visual reference to discuss with a tattoo artist.";
+        project.examples = es ? "Simulación de la ampliación." : "Mock-up of the proposed extension.";
+      }
+      return project;
+    });
+    const fitness = gallery.items.find(item => item.id === "AF-000");
+    gallery.items = [
+      fitness, personalCover, brand, { ...worldCover, overviewHidden: true },
+      ...personalProjects, brandLogo,
+      ...gallery.items.filter(item => item.categoryId === "brand-design" && item.id !== "BD-003" && item.id !== "TD-006"),
+      ...worldProjects
+    ].filter(Boolean);
+    gallery.hideDuplicateFilters = true;
+    gallery.eyebrow = "AKAIHANA STUDIO";
+    gallery.body = es
+      ? "Proyectos propios y diseño a medida."
+      : "Original projects and bespoke design.";
+    gallery.accent = "";
+    gallery.studioNote = { ...gallery.studioNote, title: "", body: "", disclaimer: "" };
+    gallery.notice = { ...gallery.notice, title: "", body: "" };
+
     return dictionary;
   }
 
