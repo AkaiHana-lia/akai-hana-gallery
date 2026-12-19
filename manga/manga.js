@@ -1086,7 +1086,17 @@
   const loaded = new Map();
   const labels={akai:B('Akai','Akai'),nox:B('Nox','Nox'),stranger:B('Desconocido','Stranger'),voice:B('Voz desconocida','Unknown voice'),silver:B('Mujer plateada','Silver-haired woman'),boy:B('Muchacho','Boy'),girl:B('Niña','Girl'),ren:B('Ren','Ren'),yui:B('Yui','Yui'),noxQuiet:B('Nox (en voz baja)','Nox (quietly)')};
   let locale = new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'es';
-  const latestChapter=4;
+  const chapterIds=Object.keys(chapters).map(Number).sort((a,b)=>a-b);
+  const latestChapter=chapterIds.at(-1), stamp='akaihana:ultima-portada';
+  let last=latestChapter;
+  try {const saved=Number(localStorage.getItem(stamp));if(chapters[saved])last=saved;} catch {}
+  const picker=document.querySelector('.chapter-picker');
+  chapterIds.forEach(n=>{
+    const a=document.createElement('a');a.className='chapter-choice';a.dataset.chapterSelect=String(n);a.href='#portada-'+n;
+    const im=document.createElement('img');im.src=chapters[n].cover;im.alt='';im.width=100;im.height=150;im.decoding='async';
+    const b=document.createElement('span');b.className='chapter-number';b.textContent=String(n).padStart(2,'0');b.setAttribute('aria-hidden','true');
+    a.append(im,b);picker.append(a);
+  });
   let previousRoute, chapter=latestChapter, pages=chapters[chapter].pages;
   const full = (c,n) => './chapter'+c+'/'+n+'.webp';
   const hashFor=(c,p)=>p?(c===1?'#pagina-'+p:'#capitulo-'+c+'-pagina-'+p):'#portada-'+c;
@@ -1095,7 +1105,7 @@
     const old=/^#pagina-(\d+)$/.exec(h);
     const modern=/^#capitulo-(\d+)-pagina-(\d+)$/.exec(h);
     const entrance=/^#portada-(\d+)$/.exec(h);
-    const c=old?1:modern?Number(modern[1]):entrance?Number(entrance[1]):latestChapter;
+    const c=old?1:modern?Number(modern[1]):entrance?Number(entrance[1]):last;
     const ch=chapters[c]?c:latestChapter;
     const n=old?Number(old[1]):modern?Number(modern[2]):0;
     return {c:ch,p:Number.isInteger(n)&&n>=1&&n<=chapters[ch].pages.length?n:0};
@@ -1160,6 +1170,8 @@
   function render(){
     const {c,p}=readRoute(),en=locale==='en',pageLabel=en?'Page':'Página',route=c+':'+p;
     chapter=c;const active=chapters[c];pages=active.pages;
+    last=c;try {localStorage.setItem(stamp,String(c));} catch {}
+    picker.setAttribute('aria-label',en?'Chapters':'Capítulos');
     cover.hidden=Boolean(p);reader.hidden=!p;
     if(p&&route!==previousRoute)buildPage(c,p);
     document.documentElement.lang=locale;
@@ -1171,7 +1183,7 @@
     localized(document.querySelector('#cover-meta'),active.meta);
     const read=document.querySelector('#read-chapter');
     localized(read,B('Leer capítulo '+c,'Read chapter '+c));read.href=hashFor(c,1);
-    document.querySelectorAll('[data-chapter-select]').forEach(a=>{const selected=Number(a.dataset.chapterSelect)===c; a.setAttribute('aria-current',selected?'true':'false');});
+    document.querySelectorAll('[data-chapter-select]').forEach(a=>{const selected=Number(a.dataset.chapterSelect)===c; a.setAttribute('aria-current',selected?'true':'false'); const n=Number(a.dataset.chapterSelect);a.setAttribute('aria-label',(en?'Chapter ':'Capítulo ')+n+': '+chapters[n].title[locale]);});
     document.querySelectorAll('[data-es][data-en]').forEach(el=>{el.textContent=el.dataset[locale]});
     document.querySelectorAll('[data-alt-es][data-alt-en]').forEach(el=>{el.alt=en?el.dataset.altEn:el.dataset.altEs});
     document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===locale)));
@@ -1198,3 +1210,4 @@
   document.addEventListener('keydown',e=>{const p=pageFromHash();if(!p||e.altKey||e.ctrlKey||e.metaKey||e.target.closest?.('select,input,textarea,button,a'))return;if(e.key==='ArrowLeft'&&!prev.disabled){e.preventDefault();move(-1)}if(e.key==='ArrowRight'){e.preventDefault();move(1)}});
   render();
 })();
+

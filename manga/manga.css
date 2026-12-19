@@ -150,3 +150,45 @@ body:has(#cover:not([hidden])) footer{padding:18px 12px 22px}
 .chapter-picker{grid-template-columns:repeat(2,minmax(0,1fr))}
 /* The fourth cover is a tall original: show every pixel, not a crop. */
 #cover .cover-portrait img[src="./chapter4/cover.webp"]{aspect-ratio:2/3;object-fit:contain}
+
+
+/* Portada editorial e índice numerado. El fondo de escritorio y el lector no cambian. */
+#cover.chapter{
+  --portrait:clamp(265px,25vw,400px);
+  --rail:clamp(104px,8.375vw,134px);
+  --rail-gap:clamp(35px,4.4375vw,71px);
+  --portrait-height:calc(var(--portrait) * 1.4525);
+  position:relative;display:grid;grid-template-columns:1fr;grid-template-areas:"art" "caption";
+  width:var(--portrait);max-width:100%;padding:0;margin-inline:auto;gap:14px;align-items:start;
+}
+#cover[hidden]{display:none}
+#cover .cover-portrait{grid-area:art;width:100%;max-width:none;justify-self:center;align-self:start;margin:0;background:#110d11}
+#cover .cover-portrait img,#cover .cover-portrait img[src="./chapter4/cover.webp"]{aspect-ratio:400/581;object-fit:contain;display:block;width:100%;height:auto}
+#cover .intro{grid-area:caption;text-align:center;padding:11px 6px 6px;border-radius:12px;background:#100b10a6}
+#cover .intro .eyebrow,#cover .intro .meta,#cover .intro .lead{display:none}
+#cover h1{margin:0 0 12px;font:700 .77rem/1.4 system-ui,sans-serif;letter-spacing:.13em;text-transform:uppercase;white-space:normal}
+#cover h1 span{font:inherit;color:inherit}
+#cover h1::after{display:none}
+#cover .intro h2{margin:0 0 16px;font-size:clamp(1.25rem,2.1vw,1.9rem);color:#fff0d6;line-height:1.2}
+#cover .intro .primary{min-width:0;min-height:44px;padding:10px 24px;font-size:.95rem}
+#cover .chapter-picker{position:absolute;inset:auto;top:0;right:calc(100% + var(--rail-gap));width:var(--rail);max-width:none;height:var(--portrait-height);box-sizing:border-box;margin:0;padding:clamp(9px,1vw,16px) clamp(8px,.875vw,14px);border:1px solid #aa80527d;border-radius:13px;background:#100b10aa;display:flex;flex-direction:column;align-items:stretch;gap:14px;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+#cover .chapter-choice{position:relative;display:block;flex:0 0 auto;width:100%;aspect-ratio:100/126;min-width:0;padding:0;border-radius:7px;overflow:hidden;border:1px solid #be996659;background:#251822;outline-offset:-3px}
+#cover .chapter-choice[aria-current="true"]{border:2px solid #f1c48b;box-shadow:none}
+#cover .chapter-choice:hover,#cover .chapter-choice:focus-visible{outline:2px solid #f3cf96}
+#cover .chapter-choice img{display:block;width:100%;height:100%;object-fit:cover;border:0;border-radius:0}
+#cover .chapter-choice .chapter-number{position:absolute;width:auto;left:4px;top:4px;padding:3px 5px;border:1px solid #be965e;border-radius:4px;background:#21151cee;color:#ffe7c0;font:700 .68rem/1.05 Georgia,serif}
+@media(min-width:1000px){body:has(#cover:not([hidden])) #contenido{padding-top:27px;padding-bottom:24px;align-items:start}}
+@media(max-width:700px){
+ body:has(#cover:not([hidden])) #contenido{padding:16px 14px 14px}
+ body:has(#cover:not([hidden]))::before{display:block;opacity:.34;background-position:center 68px;background-size:auto 78svh}
+ #cover.chapter{width:min(100%,395px);grid-template-areas:"art" "caption" "episodes";gap:12px}
+ #cover .cover-portrait{width:min(80%,275px)}
+ #cover .intro{padding:7px 4px 4px;background:transparent}
+ #cover h1{margin-bottom:7px}
+ #cover .intro h2{margin-bottom:11px;font-size:clamp(1.25rem,5.4vw,1.55rem)}
+ #cover .chapter-picker{grid-area:episodes;position:static;width:min(100%,370px);height:auto;margin:5px auto 0;padding:9px;display:flex;flex-direction:row;gap:8px;overscroll-behavior-x:contain}
+ #cover .chapter-choice{width:calc((100% - 24px)/4);min-width:54px;aspect-ratio:68/92}
+}
+#cover .chapter-picker{flex-wrap:nowrap;justify-content:flex-start;overflow-x:hidden}
+@media(min-width:701px){#cover .chapter-choice{height:calc((100% - 42px)/4);aspect-ratio:auto}}
+@media(max-width:700px){#cover .chapter-picker{overflow-x:auto}}
