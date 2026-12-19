@@ -1035,10 +1035,45 @@
     ]
   }
 ];
+  const chapterFour = [
+    {title:B('El guardián oculto','The Hidden Guardian'),panels:[
+      panel(0,294,B('Ren y Yui se sujetan de la mano ante la puerta cerrada.','Ren and Yui hold hands before the closed door.')),
+      panel(298,709,B('Akai lleva la mano a su espada; Nox y la Plateada se ponen en alerta.','Akai reaches for her sword; Nox and the silver-haired woman become alert.'),[B('Un gruñido profundo resonó al otro lado de las puertas. Akai llevó instintivamente la mano a la empuñadura de su katana. Nox se puso en alerta.','A deep growl echoed from beyond the doors. Akai instinctively reached for the hilt of her katana. Nox became alert.')]),
+      panel(711,1083,B('Las puertas se abren y descubren a los dos niños.','The doors open, revealing the two children.'),[],[B('Al abrir las puertas, encontraron algo que ninguno de los dos esperaba. Dos niños.','When the doors opened, they found something neither of them had expected. Two children.')]),
+      panel(1086,1536,B('Kuno se interpone entre los niños y los desconocidos.','Kuno steps between the children and the strangers.'),[B('Antes de que pudieran acercarse, una enorme figura surgió de la oscuridad y se interpuso entre ellos.','Before they could approach, an enormous figure emerged from the darkness, placing itself between them.')])
+    ]},
+    {title:B('Un protector fiel','A Faithful Protector'),panels:[
+      panel(0,517,B('Akai y Nox se acercan a los niños mientras Kuno vigila a la mujer plateada.','Akai and Nox approach the children while Kuno watches the silver-haired woman.'),[B('Akai y Nox se acercaron despacio a los niños, procurando no asustarlos. El huargo seguía gruñendo, pero su atención estaba puesta en la mujer de cabello plateado.','Akai and Nox slowly approached the children, careful not to frighten them. The direwolf was still growling, but his attention was fixed on the silver-haired woman.')]),
+      panel(521,951,B('Yui acaricia a Kuno junto a Ren.','Yui strokes Kuno beside Ren.'),[],[say('yui','No le hagáis daño. Solo nos protege','Don’t hurt him. He’s just protecting us.')]),
+      panel(955,1536,B('Akai y Kuno intercambian una mirada en silencio.','Akai and Kuno exchange a silent look.'))
+    ]},
+    {title:B('Dos nombres','Two Names'),panels:[
+      panel(0,557,B('Akai se arrodilla para hablar con los niños a su altura.','Akai kneels to speak to the children at their eye level.'),[B('Akai se arrodilló frente a los pequeños. Ren permaneció junto a su hermana, todavía desconfiado.','Akai knelt before the children. Ren stayed beside his sister, still wary.')],[say('akai','Tranquilos. No vamos a haceros daño.','It’s all right. We’re not going to hurt you.'),say('akai','¿Cómo os llamáis?','What are your names?')]),
+      panel(560,1044,B('Yui presenta a su hermano Ren.','Yui introduces her brother Ren.'),[],[say('yui','Yo soy Yui. Él es mi hermano, Ren.','I’m Yui. He’s my brother, Ren.')]),
+      panel(1047,1536,B('Nox advierte la reacción de la mujer plateada.','Nox notices the silver-haired woman’s reaction.'))
+    ]},
+    {title:B('Un nombre olvidado','A Forgotten Name'),panels:[
+      panel(0,945,B('Akai habla con los niños mientras Nox se aparta con la Plateada.','Akai speaks to the children while Nox steps aside with the silver-haired woman.'),[],[say('akai','Ren, ¿hay alguien más con vosotros?','Ren, is anyone else here with you?'),say('ren','Solo Kuno.','Just Kuno.')]),
+      panel(948,1536,B('Nox observa a la Plateada mientras Kuno permanece atento.','Nox watches the silver-haired woman as Kuno remains vigilant.'),[],[say('noxQuiet','Has reaccionado al oír su nombre. ¿Lo conoces?','You reacted when you heard his name. Do you know him?'),say('silver','Hacía mucho tiempo que no oía ese nombre aquí.','It’s been a long time since I heard that name here.')])
+    ]},
+    {title:B('Una mano tendida','An Outstretched Hand'),panels:[
+      panel(0,1536,B('Yui toma la mano de Akai. Ren y Kuno permanecen junto a ellas.','Yui takes Akai’s hand. Ren and Kuno remain beside them.'))
+    ]},
+    {title:B('Uno de los nuestros','One of Us'),panels:[
+      panel(0,397,B('Akai se incorpora sin soltar a Yui.','Akai stands without letting go of Yui’s hand.'),[],[say('akai','Venid con nosotros. Aquí no podéis quedaros solos','Come with us. You can’t stay here alone.')]),
+      panel(400,704,B('Ren pide que Kuno pueda acompañarlos y Nox lo acepta.','Ren asks if Kuno can join them, and Nox agrees.'),[],[say('ren','¿Kuno también puede venir?','Can Kuno come too?'),say('nox','Por supuesto. Él también es de los nuestros','Of course. He’s one of us too.')]),
+      panel(707,1536,B('El grupo se dirige a la puerta de piedra entreabierta.','The group heads towards the ajar stone door.'),[say('silver','Seguidme. Hay algo que debéis ver','Follow me. There’s something you need to see.')])
+    ]},
+    {title:B('El secreto de la piedra','The Secret in the Stone'),panels:[
+      panel(0,384,B('Kuno guía al grupo hacia la cámara.','Kuno leads the group towards the chamber.'),[B('Kuno se adelantó a todos. Avanzó sin vacilar, como si supiera exactamente adónde iba.','Kuno walked ahead of them all. He moved forward without hesitation, as though he knew exactly where he was going.')]),
+      panel(389,1536,B('Un enorme relieve antiguo del dragón y el huargo domina la cámara.','An enormous ancient relief of the dragon and direwolf dominates the chamber.'))
+    ]}
+  ];
   const chapters = {
     1:{title:B('El despertar','The Awakening'),heading:B('Capítulo 1 · El despertar','Chapter 1 · The Awakening'),lead:B('La montaña vuelve a llamar a Akai. Esta vez, la voz no viene de un sueño.','The mountain calls to Akai again. This time, the voice is not from a dream.'),meta:B('7 páginas · 22 viñetas · ES / EN','7 pages · 22 panels · ES / EN'),cover:'./chapter1/cover.webp',alt:B('Akai, guerrera de pétalos carmesí','Akai, warrior of crimson petals'),pages:chapterOne},
     2:{title:B('El eco de los olvidados','Echoes of the Forgotten'),heading:B('Capítulo 2 · El eco de los olvidados','Chapter 2 · Echoes of the Forgotten'),lead:B('En las profundidades de la ciudad perdida, Akai y Nox descubren que sus poderes guardan una conexión que trasciende sus recuerdos.','In the depths of the lost city, Akai and Nox discover a connection between their powers that reaches beyond their memories.'),meta:B('7 páginas · 21 viñetas · ES / EN','7 pages · 21 panels · ES / EN'),cover:'./chapter2/cover.webp',alt:B('Akai y Nox ante la ciudad olvidada','Akai and Nox before the forgotten city'),pages:chapterTwo},
-    3:{title:B('Entre dos almas','Between Two Souls'),heading:B('Capítulo 3 · Entre dos almas','Chapter 3 · Between Two Souls'),lead:B("En una ciudad que parece recordarlos, Akai y Nox intentan comprender qué los une. Una presencia misteriosa rompe el silencio.","In a city that seems to remember them, Akai and Nox seek to understand what connects them. A mysterious presence breaks the silence."),meta:B('7 páginas · 22 viñetas · ES / EN','7 pages · 22 panels · ES / EN'),cover:'./chapter3/cover.webp',alt:B('Akai y Nox conversan ante la ciudad iluminada','Akai and Nox converse before the illuminated city'),pages:chapterThree}
+    3:{title:B('Entre dos almas','Between Two Souls'),heading:B('Capítulo 3 · Entre dos almas','Chapter 3 · Between Two Souls'),lead:B("En una ciudad que parece recordarlos, Akai y Nox intentan comprender qué los une. Una presencia misteriosa rompe el silencio.","In a city that seems to remember them, Akai and Nox seek to understand what connects them. A mysterious presence breaks the silence."),meta:B('7 páginas · 22 viñetas · ES / EN','7 pages · 22 panels · ES / EN'),cover:'./chapter3/cover.webp',alt:B('Akai y Nox conversan ante la ciudad iluminada','Akai and Nox converse before the illuminated city'),pages:chapterThree},
+    4:{title:B('El guardián de los secretos','The Guardian of Secrets'),heading:B('Capítulo 4 · El guardián de los secretos','Chapter 4 · The Guardian of Secrets'),lead:B('Tras las puertas del santuario, el silencio guarda un secreto que ni Akai ni Nox podían imaginar.','Beyond the sanctuary doors, silence holds a secret neither Akai nor Nox could have imagined.'),meta:B('7 páginas · 18 viñetas · ES / EN','7 pages · 18 panels · ES / EN'),cover:'./chapter4/cover.webp',alt:B('La mujer plateada ante el santuario','The silver-haired woman before the sanctuary'),pages:chapterFour}
   };
   const cover = document.querySelector('#cover');
   const reader = document.querySelector('#reader');
@@ -1049,9 +1084,9 @@
   const status = document.querySelector('#status');
   const pageError = document.querySelector('#page-error');
   const loaded = new Map();
-  const labels={akai:B('Akai','Akai'),nox:B('Nox','Nox'),stranger:B('Desconocido','Stranger'),voice:B('Voz desconocida','Unknown voice'),silver:B('Mujer plateada','Silver-haired woman'),boy:B('Muchacho','Boy'),girl:B('Niña','Girl')};
+  const labels={akai:B('Akai','Akai'),nox:B('Nox','Nox'),stranger:B('Desconocido','Stranger'),voice:B('Voz desconocida','Unknown voice'),silver:B('Mujer plateada','Silver-haired woman'),boy:B('Muchacho','Boy'),girl:B('Niña','Girl'),ren:B('Ren','Ren'),yui:B('Yui','Yui'),noxQuiet:B('Nox (en voz baja)','Nox (quietly)')};
   let locale = new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'es';
-  const latestChapter=3;
+  const latestChapter=4;
   let previousRoute, chapter=latestChapter, pages=chapters[chapter].pages;
   const full = (c,n) => './chapter'+c+'/'+n+'.webp';
   const hashFor=(c,p)=>p?(c===1?'#pagina-'+p:'#capitulo-'+c+'-pagina-'+p):'#portada-'+c;
@@ -1074,7 +1109,7 @@
         narr=null;
         if(!speech){speech=document.createElement('div');speech.className='speech-group';container.append(speech)}
         const bubble=document.createElement('div');
-        bubble.className='speech '+(item.who==='stranger'?'nox':item.who);
+        bubble.className='speech '+(['stranger','noxQuiet'].includes(item.who)?'nox':item.who==='ren'?'boy':item.who==='yui'?'girl':item.who);
         const label=document.createElement('span');label.className='speaker';localized(label,labels[item.who]);
         const text=document.createElement('p');localized(text,item);bubble.append(label,text);speech.append(bubble);
       }else{

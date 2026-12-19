@@ -145,3 +145,8 @@ body:has(#cover:not([hidden])) footer{padding:18px 12px 22px}
 .speech.boy{align-self:flex-end;background:#1f3034;color:#fff4df;border-color:#917e60;border-radius:13px 13px 3px 13px}
 .speech.girl{background:#f9e3dc;color:#42262b;border-color:#bc8b89}
 @media(max-width:360px){.chapter-choice strong{font-size:.83rem}.chapter-choice img{width:42px;height:56px}}
+
+/* Four-chapter catalogue: readable in two rows on mobile. */
+.chapter-picker{grid-template-columns:repeat(2,minmax(0,1fr))}
+/* The fourth cover is a tall original: show every pixel, not a crop. */
+#cover .cover-portrait img[src="./chapter4/cover.webp"]{aspect-ratio:2/3;object-fit:contain}
