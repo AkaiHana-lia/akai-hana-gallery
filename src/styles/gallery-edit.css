@@ -384,10 +384,10 @@
   }
   .gallery-section .gallery-grid[data-active-category="all"] .art-card__figure,
   .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="akaihana-fitness"] .art-card__figure {
-    height: clamp(128px, min(22svh, 13vw), 300px);
+    height: clamp(160px, min(32svh, 19vw), 420px);
   }
   .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="brand-design"] {
-    position: absolute; top: clamp(124px, 10.1vw, 235px); left: -20vw; right: auto;
+    position: absolute; top: auto; bottom: 0; left: -20vw; right: auto;
     width: clamp(70px, 5.7vw, 106px); margin: 0;
     border-color: rgba(224, 172, 92, .48); box-shadow: 0 0 13px rgba(212,159,73,.13);
   }
@@ -438,4 +438,255 @@
   color: #ffda7c;
   text-shadow: 0 0 9px rgba(255,180,51,.42);
   font-weight: 700;
+}
+
+/* Stronger proportions and a shared baseline on desktop. */
+@media (min-width: 1000px) {
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-content { width: min(36vw, 910px); }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card:is([data-category="akaihana-fitness"],[data-category="personalised-art"]) .art-card__body {
+    min-height: clamp(74px, 5vw, 112px);
+    padding: 10px 8px;
+    justify-content: center;
+    background: linear-gradient(180deg,#211306,#100906);
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card:is([data-category="akaihana-fitness"],[data-category="personalised-art"]) .art-card__body h3 {
+    font-size: clamp(.73rem, 1.14vw, 1.5rem);
+    letter-spacing: .035em;
+    text-shadow: 0 0 6px rgba(255,180,51,.26);
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card:is([data-category="akaihana-fitness"],[data-category="personalised-art"]) .project-card__style {
+    font-size: clamp(.69rem, .82vw, 1rem);
+  }
+}
+
+/* Match the fade to the artwork height rather than the viewport height. */
+.gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-page-hero {
+  background-image: linear-gradient(to bottom,transparent 71%,rgba(3,3,3,.26) 84%,#030303 100%),
+    url("../../assets/images/gallery-luna-roja.webp");
+  background-position: center top, center top;
+  background-size: max(100%,1120px) max(42.85vw,480px), max(100%,1120px) auto;
+  background-repeat: no-repeat;
+}
+@media (min-width: 1000px) {
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-page-hero {
+    min-height: max(660px, 42.85vw, 76svh);
+  }
+}
+@media (max-width: 999px) {
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-page-hero {
+    background-position: center var(--header-height), center var(--header-height);
+    background-size: 100% 42.85vw,100% auto;
+  }
+}
+
+/* Keep the panorama intact and extend its water and shadows to the fold. */
+@media (min-width: 1000px) {
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-page-hero {
+    --luna-art-height: max(42.85vw, 480px);
+    --luna-screen-height: max(660px, 100svh);
+    position: relative; isolation: isolate;
+    min-height: var(--luna-screen-height);
+    background-image: url("../../assets/images/gallery-luna-roja.webp");
+    background-position: center top;
+    background-size: max(100%,1120px) auto;
+  }
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-page-hero::after {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    top: calc(var(--luna-art-height) - 1px);
+    height: max(0px, calc(var(--luna-screen-height) - var(--luna-art-height) + 1px));
+    z-index: -1;
+    pointer-events: none;
+    background:
+      linear-gradient(to bottom,#030303 0%,rgba(3,3,3,.82) 52%,rgba(3,3,3,.15) 89%,transparent 100%) center / 100% 100% no-repeat,
+      url("../../assets/images/gallery-luna-roja.webp") center bottom / max(100%,1120px) auto no-repeat,
+      #030303;
+    transform: scaleY(-1);
+  }
+}
+
+/* Group the three entrances without giving Brand Design the same visual weight. */
+@media (min-width: 1000px) {
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-content {
+    left: 52.5%;
+    width: min(43vw, 1060px);
+  }
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-page-hero__copy {
+    transform: translateX(2.5vw);
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] {
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr) clamp(72px, 6vw, 138px);
+    align-items: end;
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="brand-design"] {
+    position: relative; inset: auto; width: 100%; align-self: end;
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-category="brand-design"] .art-card__body {
+    padding-block: 12px;
+  }
+}
+
+/* Left-hand portfolio diptych; Fitness takes the gold ring by itself. */
+@media (min-width: 1000px) {
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-content {
+    inset: 0; width: auto; margin: 0; transform: none; pointer-events: none;
+    --main-fitness-top: clamp(204px, 22svh, 322px);
+    --main-fitness-height: clamp(195px, min(27svh,19vw), 380px);
+    --left-portfolio-top: clamp(300px, 45svh, 650px);
+    --left-portfolio-height: clamp(170px, min(36svh,21vw), 501px);
+  }
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-page-hero__copy {
+    transform: translateX(-1.5vw);
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] {
+    position: absolute; inset: 0; display: block;
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-cover="true"]:is([data-category="akaihana-fitness"],[data-category="personalised-art"],[data-category="brand-design"]) {
+    position: absolute; inset: auto; margin: 0; pointer-events: auto;
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="akaihana-fitness"] {
+    top: var(--main-fitness-top); left: 48.5%; transform: translateX(-50%);
+    width: clamp(235px, 23vw, 510px); border-color: #e7b66b;
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="akaihana-fitness"] .art-card__figure {
+    height: var(--main-fitness-height);
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="akaihana-fitness"] .project-card__image {
+    object-fit: contain; background: #070404;
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-cover="true"]:is([data-category="personalised-art"],[data-category="brand-design"]) {
+    top: var(--left-portfolio-top); width: 16.3vw;
+    border-color: rgba(224, 172, 92,.68);
+    box-shadow: 0 0 15px rgba(212,159,73,.18);
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="personalised-art"] { left: 1.65%; }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="brand-design"] { left: 18.9%; }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-cover="true"]:is([data-category="personalised-art"],[data-category="brand-design"]) .art-card__figure {
+    height: var(--left-portfolio-height); aspect-ratio: auto;
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="brand-design"] .project-card__image {
+    object-position: center 45%; transform: none;
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-cover="true"]:is([data-category="personalised-art"],[data-category="brand-design"]) .art-card__body {
+    min-height: clamp(65px, 6svh, 88px); padding: 9px 5px;
+    background: linear-gradient(180deg,#211306,#100906);
+    justify-content: center;
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-cover="true"]:is([data-category="personalised-art"],[data-category="brand-design"]) .art-card__body h3 {
+    font-size: clamp(.65rem, .98vw, 1.28rem); letter-spacing: .02em;
+  }
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-tagline {
+    position: absolute; left: 48.5%; transform: translateX(-50%);
+    top: calc(var(--main-fitness-top) + var(--main-fitness-height) + clamp(90px,9svh,129px));
+    width: min(32vw, 520px); margin: 0; text-align: center;
+  }
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-cta a { pointer-events: auto; }
+}
+
+/* Fitness gets its own double gold frame and a small studio seal. */
+.gallery-section .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="akaihana-fitness"] {
+  outline: 1px solid rgba(255,220,150,.52);
+  outline-offset: 4px;
+  border-color: #ffdb86;
+  box-shadow: 0 0 27px rgba(238,171,56,.48), 0 16px 48px rgba(0,0,0,.60);
+}
+.gallery-section .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="akaihana-fitness"] .art-card__body {
+  background: linear-gradient(110deg,#301905,#170c07 49%,#301905);
+}
+.gallery-section .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="akaihana-fitness"] .art-card__body h3 {
+  color: #ffe6a3;
+  text-shadow: 0 0 11px rgba(255,195,73,.55);
+}
+@media (min-width: 1000px) {
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="akaihana-fitness"]::before {
+    content: "✦";
+    position: absolute; z-index: 3; left: 50%; top: 13px;
+    display: grid; place-items: center;
+    width: 27px; height: 27px; border: 1px solid #e8ba6e; border-radius: 50%;
+    transform: translate(-50%,-50%);
+    color: #ffe4a0; background: #1a0e06; box-shadow: 0 0 10px rgba(255,203,103,.42);
+    pointer-events: none;
+  }
+}
+
+/* The ring belongs to Fitness; the gallery title reads below the artwork's arc. */
+@media (min-width: 1000px) {
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) {
+    --ring-caption-top: clamp(410px, max(34vw,58svh), 930px);
+  }
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-content {
+    --main-fitness-top: clamp(110px, 12svh, 178px);
+  }
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-page-hero__copy {
+    position: absolute;
+    top: var(--ring-caption-top);
+    left: 48.5%;
+    transform: translateX(-50%);
+  }
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-tagline {
+    top: calc(var(--ring-caption-top) + clamp(132px, 11svh, 160px));
+  }
+}
+@media (min-width: 1000px) {
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-page-hero__inner {
+    position: static;
+  }
+}
+
+/* Lia's composition: title on the red moon, Fitness in the ensō. */
+@media (min-width: 1000px) {
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) {
+    --ring-caption-top: clamp(70px, 5.45vw, 165px);
+  }
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-content {
+    --main-fitness-top: clamp(105px, 7.25vw, 215px);
+    --left-portfolio-top: clamp(305px, min(29.69vw, 55svh), 810px);
+    --left-portfolio-height: clamp(170px, min(36svh,21vw), 501px);
+    --portfolio-label-height: clamp(65px, 6svh, 88px);
+  }
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-page-hero__copy {
+    left: max(145px, 15.92%);
+    width: min(27vw, 456px);
+    text-shadow: 0 1px 3px #140302, 0 0 7px #230504, 0 0 14px #230504;
+  }
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-page-hero__copy h2 {
+    color: #fff4db; font-weight: 700; -webkit-text-stroke: 1.75px #230503;
+    paint-order: stroke fill; font-size: clamp(2.1rem, 3.2vw, 4.1rem); letter-spacing: .045em;
+  }
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-page-hero__copy p,
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-tagline {
+    color: #fff0d6; font-weight: 700;
+    text-shadow: 0 1px 3px #180201, 0 0 5px #180201, 0 0 10px #180201;
+  }
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-page-hero__copy > p:not(.eyebrow) {
+    font-size: clamp(.85rem, 1.05vw, 1.42rem); line-height: 1.35;
+  }
+  .gallery-section:has(.gallery-grid[data-active-category="all"]) .gallery-tagline {
+    left: max(145px, 15.92%);
+    top: calc(var(--ring-caption-top) + clamp(115px, 6.05vw, 168px));
+    width: min(26vw, 470px);
+    font-size: clamp(.62rem, .82vw, 1.05rem);
+    letter-spacing: .14em;
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="akaihana-fitness"] {
+    left: 54.32%;
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="personalised-art"] {
+    left: 9.85%;
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="brand-design"] {
+    --brand-figure-height: clamp(105px, 9.38vw, 240px);
+    left: 33.43%;
+    top: calc(var(--left-portfolio-top) + var(--left-portfolio-height) - var(--brand-figure-height));
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="brand-design"] .art-card__figure {
+    height: var(--brand-figure-height);
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="brand-design"] .project-card__image {
+    object-position: center 25%;
+  }
+  .gallery-section .gallery-grid[data-active-category="all"] .art-card[data-cover="true"]:is([data-category="brand-design"],[data-category="personalised-art"]) .art-card__body {
+    height: var(--portfolio-label-height); min-height: var(--portfolio-label-height);
+  }
 }
