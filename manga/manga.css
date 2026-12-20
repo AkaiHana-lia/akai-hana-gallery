@@ -218,3 +218,28 @@ body:has(#cover:not([hidden])) footer{padding:18px 12px 22px}
  }
  #cover .intro{position:relative;z-index:1}
 }
+
+/* Put the chapter label above the art, leaving the dragon's tail clear. */
+@media(min-width:1000px){
+ #cover.chapter{
+   --panorama:clamp(0px,calc(100vw - 1100px),947px);
+   --cover-x:calc(var(--panorama) * -.0876451954);
+   --portrait:clamp(235px,min(32.5vw,calc((100svh - 290px) / 1.4525)),565px);
+   grid-template-areas:"heading" "art" "read";
+   padding-top:max(0px,calc(var(--panorama) * .0929250264 - 88px));
+ }
+ #cover .intro{display:contents}
+ #cover .cover-titles{
+   grid-area:heading;text-align:center;transform:translateX(var(--cover-x));
+   text-shadow:0 2px 12px #100b10,0 1px 5px #100b10;
+   padding:3px 4px 5px;
+ }
+ #cover .cover-titles h1{margin-bottom:5px}
+ #cover .intro .cover-titles h2{margin-bottom:0;font-size:clamp(1.2rem,1.63vw,1.8rem)}
+ #cover .cover-portrait{transform:translateX(var(--cover-x))}
+ #cover .chapter-picker{
+   grid-area:art;inset:0 calc(100% + var(--rail-gap)) auto auto;
+   transform:translate(calc(var(--panorama) * -.1298838437),calc(var(--panorama) * .0348468849));
+ }
+ #cover .intro .primary{grid-area:read;justify-self:center;transform:translateX(var(--cover-x));margin-top:5px}
+}
