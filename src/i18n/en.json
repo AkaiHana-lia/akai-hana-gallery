@@ -2458,28 +2458,28 @@
       },
       {
         "id": "WP-001",
-        "title": "Kitsune Sanctuary",
+        "title": "Golden Drake",
         "categoryId": "custom-creations",
         "familyId": "wallpapers",
         "category": "Wallpapers",
-        "collectionLabel": "WALLPAPER",
+        "collectionLabel": "Custom Discord theme",
         "layout": "feature",
-        "style": "Japanese landscape, white kitsune and sakura light",
-        "shortDescription": "A serene horizon where the kitsune spirit watches over the lake.",
-        "description": "A panoramic Japanese fantasy wallpaper featuring a white kitsune before Mount Fuji and a shrine among cherry blossoms.",
-        "includes": "High-resolution panoramic composition and a desktop-ready visual treatment.",
-        "uses": "Desktop backgrounds, digital headers and brand atmosphere.",
-        "examples": "Wallpaper, banner, digital cover.",
+        "style": "Black, red and gold",
+        "shortDescription": "You choose what goes in your Discord background, and I’ll turn it into a theme that feels like you and keeps the chat easy to read.",
+        "description": "Golden Drake is just one example. You choose what goes in your Discord background, and I’ll turn it into a theme that feels like you and keeps the chat easy to read.",
+        "includes": "A custom visual design based on your idea.",
+        "uses": "Unofficial desktop theme.",
+        "examples": "Golden Drake, a custom Discord theme.",
         "tags": [
-          "fantasy",
-          "kitsune",
-          "sakura"
+          "Discord",
+          "Golden Drake",
+          "Custom theme"
         ],
         "image": {
-          "src": "./assets/images/gallery/wallpaper-kitsune-sakura.jpg",
-          "width": 1672,
-          "height": 941,
-          "alt": "White kitsune beside a lake with Mount Fuji, a pagoda and cherry blossoms at sunset."
+          "src": "./assets/images/gallery/golden-drake-discord.webp",
+          "width": 1210,
+          "height": 715,
+          "alt": "Real screenshot of Akai Hana’s Info channel in Discord, framed by a dark dragon and a red moon."
         }
       },
       {
