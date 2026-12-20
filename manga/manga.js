@@ -1069,11 +1069,347 @@
       panel(389,1536,B('Un enorme relieve antiguo del dragón y el huargo domina la cámara.','An enormous ancient relief of the dragon and direwolf dominates the chamber.'))
     ]}
   ];
+  const chapterFive = [
+  {
+    "title": {
+      "es": "La piedra",
+      "en": "The Stone"
+    },
+    "panels": [
+      {
+        "y": 0,
+        "end": 402,
+        "alt": {
+          "es": "Kuno y el grupo llegan ante el mural; Nox toca la piedra.",
+          "en": "Kuno and the group reach the mural; Nox touches the stone."
+        },
+        "before": [],
+        "after": []
+      },
+      {
+        "y": 405,
+        "end": 744,
+        "alt": {
+          "es": "Nox siente dolor al tocar el mural.",
+          "en": "Nox feels pain as he touches the mural."
+        },
+        "before": [],
+        "after": [
+          {
+            "es": "Su memoria no podía recordarlo, pero todo su ser parecía reconocer aquel lugar.",
+            "en": "His mind could not remember it, yet his entire being seemed to recognise this place."
+          }
+        ]
+      },
+      {
+        "y": 747,
+        "end": 1536,
+        "alt": {
+          "es": "Nox cae de rodillas; Akai se acerca y Kuno lo observa.",
+          "en": "Nox falls to his knees; Akai approaches and Kuno watches him."
+        },
+        "before": [],
+        "after": [
+          {
+            "who": "nox",
+            "es": "¿Qué pasó aquí? Yo he estado aquí.",
+            "en": "What happened here? I’ve been here before."
+          },
+          {
+            "who": "akaiThought",
+            "es": "No soy la única que siente esto…",
+            "en": "I’m not the only one who feels this…"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": {
+      "es": "Algo viene",
+      "en": "Something Is Coming"
+    },
+    "panels": [
+      {
+        "y": 0,
+        "end": 449,
+        "alt": {
+          "es": "Nox se sujeta el pecho con dolor mientras Akai lo observa.",
+          "en": "Nox clutches his chest in pain as Akai watches him."
+        },
+        "before": [
+          {
+            "es": "El dolor de Nox se intensificó.",
+            "en": "Nox’s pain intensified."
+          }
+        ],
+        "after": []
+      },
+      {
+        "y": 451,
+        "end": 759,
+        "alt": {
+          "es": "Yui y Ren se aprietan la mano, asustados.",
+          "en": "Yui and Ren squeeze each other’s hands, frightened."
+        },
+        "before": [],
+        "after": [
+          {
+            "es": "Yui apretó dos veces la mano de Ren. Él le devolvió la señal.",
+            "en": "Yui squeezed Ren’s hand twice. He returned the signal."
+          }
+        ]
+      },
+      {
+        "y": 762,
+        "end": 1209,
+        "alt": {
+          "es": "Kuno protege a los hermanos; Akai está alerta y la Plateada permanece serena.",
+          "en": "Kuno protects the siblings; Akai is alert and the Silver Woman remains calm."
+        },
+        "before": [
+          {
+            "es": "Kuno se colocó delante de ellos. La Plateada permaneció extrañamente serena.",
+            "en": "Kuno positioned himself in front of them. The Silver Woman remained strangely calm."
+          }
+        ],
+        "after": [
+          {
+            "who": "akaiThought",
+            "es": "Algo va a pasar.",
+            "en": "Something’s about to happen."
+          }
+        ]
+      },
+      {
+        "y": 1212,
+        "end": 1536,
+        "alt": {
+          "es": "La tinta del dragón comienza a moverse en el pecho de Nox.",
+          "en": "The dragon ink begins to move on Nox’s chest."
+        },
+        "before": [],
+        "after": []
+      }
+    ]
+  },
+  {
+    "title": {
+      "es": "El mismo instante",
+      "en": "The Same Moment"
+    },
+    "panels": [
+      {
+        "y": 0,
+        "end": 1536,
+        "alt": {
+          "es": "El pequeño dragón emerge de Nox al mismo tiempo que la Plateada recibe un dardo; Akai se pone en alerta y Kuno protege a los niños.",
+          "en": "The little dragon emerges from Nox just as a dart strikes the Silver Woman; Akai becomes alert and Kuno protects the children."
+        },
+        "before": [],
+        "after": [
+          {
+            "who": "dragon",
+            "es": "¡Hola, Nox! ¡Hola a todos!",
+            "en": "Hi, Nox! Hi, everyone!"
+          },
+          {
+            "who": "silver",
+            "es": "No toques…",
+            "en": "Don’t touch…"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": {
+      "es": "Demasiado tarde",
+      "en": "Too Late"
+    },
+    "panels": [
+      {
+        "y": 0,
+        "end": 870,
+        "alt": {
+          "es": "Akai sostiene a la Plateada herida; Nox y el dragoncito permanecen cerca.",
+          "en": "Akai holds the injured Silver Woman; Nox and the little dragon remain nearby."
+        },
+        "before": [],
+        "after": [
+          {
+            "who": "nox",
+            "es": "Te conozco… Pero ¿por qué no consigo recordarte?",
+            "en": "I know you… But why can’t I remember you?"
+          },
+          {
+            "who": "silver",
+            "es": "Cuidado… No estamos solos.",
+            "en": "Careful… We’re not alone."
+          }
+        ]
+      },
+      {
+        "y": 873,
+        "end": 1233,
+        "alt": {
+          "es": "El dragoncito se queda callado, preocupado.",
+          "en": "The little dragon falls silent, worried."
+        },
+        "before": [],
+        "after": []
+      },
+      {
+        "y": 1238,
+        "end": 1536,
+        "alt": {
+          "es": "Un hilo de sangre llega a la pata del lobo tallado en la piedra.",
+          "en": "A trickle of blood reaches the paw of the wolf carved in stone."
+        },
+        "before": [],
+        "after": []
+      }
+    ]
+  },
+  {
+    "title": {
+      "es": "La silueta",
+      "en": "The Silhouette"
+    },
+    "panels": [
+      {
+        "y": 0,
+        "end": 567,
+        "alt": {
+          "es": "Nox se incorpora y mira hacia el pasillo; Akai continúa junto a la Plateada.",
+          "en": "Nox gets to his feet and looks towards the passage; Akai stays with the Silver Woman."
+        },
+        "before": [
+          {
+            "es": "Unos pasos rompieron el silencio.",
+            "en": "Footsteps broke the silence."
+          }
+        ],
+        "after": []
+      },
+      {
+        "y": 570,
+        "end": 929,
+        "alt": {
+          "es": "Una bota, una manga marfil y un broche partido aparecen fugazmente.",
+          "en": "A boot, an ivory sleeve and a broken clasp appear for a fleeting moment."
+        },
+        "before": [],
+        "after": [
+          {
+            "es": "Nox alcanzó a distinguir una figura antes de que desapareciera entre los pilares.",
+            "en": "Nox caught a glimpse of a figure before it vanished between the pillars."
+          }
+        ]
+      },
+      {
+        "y": 932,
+        "end": 1536,
+        "alt": {
+          "es": "Nox corre hacia el pasillo.",
+          "en": "Nox runs towards the passage."
+        },
+        "before": [],
+        "after": [
+          {
+            "es": "Sin pensárselo dos veces, salió tras ella.",
+            "en": "Without a second thought, he went after it."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": {
+      "es": "La inocencia herida",
+      "en": "Wounded Innocence"
+    },
+    "panels": [
+      {
+        "y": 0,
+        "end": 678,
+        "alt": {
+          "es": "Nox regresa; Kuno y los hermanos se acercan a la Plateada y al dragoncito.",
+          "en": "Nox returns; Kuno and the siblings gather near the Silver Woman and the little dragon."
+        },
+        "before": [],
+        "after": [
+          {
+            "who": "dragon",
+            "es": "Puedo salir de tu pecho, Nox, pero soy muy vulnerable en esta forma…",
+            "en": "I can leave your chest, Nox, but I’m very vulnerable in this form…"
+          }
+        ]
+      },
+      {
+        "y": 681,
+        "end": 1536,
+        "alt": {
+          "es": "La Plateada acaricia con ternura al dragoncito, que llora mientras Akai la sostiene.",
+          "en": "The Silver Woman gently strokes the tearful little dragon as Akai holds her."
+        },
+        "before": [],
+        "after": [
+          {
+            "who": "dragon",
+            "es": "Lo siento… No pude protegerla.",
+            "en": "I’m sorry… I couldn’t protect her."
+          },
+          {
+            "who": "akai",
+            "es": "No ha sido culpa tuya, pequeño.",
+            "en": "It wasn’t your fault, little one."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": {
+      "es": "Los que quedan",
+      "en": "Those Who Remain"
+    },
+    "panels": [
+      {
+        "y": 0,
+        "end": 1536,
+        "alt": {
+          "es": "La Plateada descansa junto al mural mientras Akai, Nox, los hermanos, Kuno y el pequeño dragón se alejan.",
+          "en": "The Silver Woman rests beside the mural as Akai, Nox, the siblings, Kuno and the little dragon walk away."
+        },
+        "before": [
+          {
+            "es": "Dejaron a la Plateada descansar junto al mural. Se llevaron consigo las preguntas que ella ya no podría responder.",
+            "en": "They left the Silver Woman to rest beside the mural, carrying with them the questions she could no longer answer."
+          }
+        ],
+        "after": [
+          {
+            "who": "akai",
+            "es": "Tenemos que encontrar a quien le hizo esto.",
+            "en": "We have to find whoever did this to her."
+          },
+          {
+            "who": "nox",
+            "es": "Y averiguar por qué.",
+            "en": "And find out why."
+          }
+        ]
+      }
+    ]
+  }
+];
   const chapters = {
     1:{title:B('El despertar','The Awakening'),heading:B('Capítulo 1 · El despertar','Chapter 1 · The Awakening'),lead:B('La montaña vuelve a llamar a Akai. Esta vez, la voz no viene de un sueño.','The mountain calls to Akai again. This time, the voice is not from a dream.'),meta:B('7 páginas · 22 viñetas · ES / EN','7 pages · 22 panels · ES / EN'),cover:'./chapter1/cover.webp',alt:B('Akai, guerrera de pétalos carmesí','Akai, warrior of crimson petals'),pages:chapterOne},
     2:{title:B('El eco de los olvidados','Echoes of the Forgotten'),heading:B('Capítulo 2 · El eco de los olvidados','Chapter 2 · Echoes of the Forgotten'),lead:B('En las profundidades de la ciudad perdida, Akai y Nox descubren que sus poderes guardan una conexión que trasciende sus recuerdos.','In the depths of the lost city, Akai and Nox discover a connection between their powers that reaches beyond their memories.'),meta:B('7 páginas · 21 viñetas · ES / EN','7 pages · 21 panels · ES / EN'),cover:'./chapter2/cover.webp',alt:B('Akai y Nox ante la ciudad olvidada','Akai and Nox before the forgotten city'),pages:chapterTwo},
     3:{title:B('Entre dos almas','Between Two Souls'),heading:B('Capítulo 3 · Entre dos almas','Chapter 3 · Between Two Souls'),lead:B("En una ciudad que parece recordarlos, Akai y Nox intentan comprender qué los une. Una presencia misteriosa rompe el silencio.","In a city that seems to remember them, Akai and Nox seek to understand what connects them. A mysterious presence breaks the silence."),meta:B('7 páginas · 22 viñetas · ES / EN','7 pages · 22 panels · ES / EN'),cover:'./chapter3/cover.webp',alt:B('Akai y Nox conversan ante la ciudad iluminada','Akai and Nox converse before the illuminated city'),pages:chapterThree},
-    4:{title:B('El guardián de los secretos','The Guardian of Secrets'),heading:B('Capítulo 4 · El guardián de los secretos','Chapter 4 · The Guardian of Secrets'),lead:B('Tras las puertas del santuario, el silencio guarda un secreto que ni Akai ni Nox podían imaginar.','Beyond the sanctuary doors, silence holds a secret neither Akai nor Nox could have imagined.'),meta:B('7 páginas · 18 viñetas · ES / EN','7 pages · 18 panels · ES / EN'),cover:'./chapter4/cover.webp',alt:B('La mujer plateada ante el santuario','The silver-haired woman before the sanctuary'),pages:chapterFour}
+    4:{title:B('El guardián de los secretos','The Guardian of Secrets'),heading:B('Capítulo 4 · El guardián de los secretos','Chapter 4 · The Guardian of Secrets'),lead:B('Tras las puertas del santuario, el silencio guarda un secreto que ni Akai ni Nox podían imaginar.','Beyond the sanctuary doors, silence holds a secret neither Akai nor Nox could have imagined.'),meta:B('7 páginas · 18 viñetas · ES / EN','7 pages · 18 panels · ES / EN'),cover:'./chapter4/cover.webp',alt:B('La mujer plateada ante el santuario','The silver-haired woman before the sanctuary'),pages:chapterFour},
+    5:{...{"title":{"es":"Ecos del pasado","en":"Echoes of the Past"},"heading":{"es":"Capítulo 5 · Ecos del pasado","en":"Chapter 5 · Echoes of the Past"},"lead":{"es":"En el corazón del santuario, los ecos del pasado despiertan nuevas preguntas para Akai y Nox.","en":"Deep within the sanctuary, echoes of the past awaken new questions for Akai and Nox."},"meta":{"es":"7 páginas · 17 viñetas · ES / EN","en":"7 pages · 17 panels · ES / EN"},"cover":"./chapter5/cover.webp","alt":{"es":"Kuno, el huargo de mirada dorada","en":"Kuno, the golden-eyed direwolf"}},pages:chapterFive}
   };
   const cover = document.querySelector('#cover');
   const reader = document.querySelector('#reader');
@@ -1084,7 +1420,7 @@
   const status = document.querySelector('#status');
   const pageError = document.querySelector('#page-error');
   const loaded = new Map();
-  const labels={akai:B('Akai','Akai'),nox:B('Nox','Nox'),stranger:B('Desconocido','Stranger'),voice:B('Voz desconocida','Unknown voice'),silver:B('Mujer plateada','Silver-haired woman'),boy:B('Muchacho','Boy'),girl:B('Niña','Girl'),ren:B('Ren','Ren'),yui:B('Yui','Yui'),noxQuiet:B('Nox (en voz baja)','Nox (quietly)')};
+  const labels={dragon:B('Dragoncito','Little dragon'),akaiThought:B('Akai (para sí)','Akai (to herself)'),akai:B('Akai','Akai'),nox:B('Nox','Nox'),stranger:B('Desconocido','Stranger'),voice:B('Voz desconocida','Unknown voice'),silver:B('Mujer plateada','Silver-haired woman'),boy:B('Muchacho','Boy'),girl:B('Niña','Girl'),ren:B('Ren','Ren'),yui:B('Yui','Yui'),noxQuiet:B('Nox (en voz baja)','Nox (quietly)')};
   let locale = new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'es';
   const chapterIds=Object.keys(chapters).map(Number).sort((a,b)=>a-b);
   const latestChapter=chapterIds.at(-1), stamp='akaihana:ultima-portada';
@@ -1119,7 +1455,7 @@
         narr=null;
         if(!speech){speech=document.createElement('div');speech.className='speech-group';container.append(speech)}
         const bubble=document.createElement('div');
-        bubble.className='speech '+(['stranger','noxQuiet'].includes(item.who)?'nox':item.who==='ren'?'boy':item.who==='yui'?'girl':item.who);
+        bubble.className='speech '+(['stranger','noxQuiet'].includes(item.who)?'nox':item.who==='ren'?'boy':item.who==='yui'?'girl':item.who==='dragon'?'boy':item.who==='akaiThought'?'akai':item.who);
         const label=document.createElement('span');label.className='speaker';localized(label,labels[item.who]);
         const text=document.createElement('p');localized(text,item);bubble.append(label,text);speech.append(bubble);
       }else{
