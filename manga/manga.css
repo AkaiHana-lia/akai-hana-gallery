@@ -243,3 +243,88 @@ body:has(#cover:not([hidden])) footer{padding:18px 12px 22px}
  }
  #cover .intro .primary{grid-area:read;justify-self:center;transform:translateX(var(--cover-x));margin-top:5px}
 }
+
+#cover #chapter-title{display:flex;align-items:center;justify-content:center;gap:.45em;color:#e3b978}
+#cover #chapter-title .magic-seal{color:#e2a789;border:1px solid #aa5844;background:#561f1f;border-radius:.15em;padding:.16em .18em;font:500 1.05em/1.05 "Noto Serif CJK JP","Yu Mincho",serif;text-transform:none;text-shadow:none}
+@media(min-width:1200px){
+ #cover .cover-titles{transform:none;position:relative}
+ #cover .cover-titles h2{transform:translateX(var(--cover-x))}
+ #cover #chapter-title{
+   --mark-width:clamp(94px,10vw,194px);
+   position:absolute;z-index:1;right:calc(100% + var(--rail-gap) + var(--rail) + var(--panorama) * .1298838437 + clamp(13px,1.8vw,40px));
+   top:calc(34px + var(--panorama) * .025);width:var(--mark-width);margin:0;padding:27px 0;
+   flex-direction:column;gap:14px;letter-spacing:-.045em;line-height:.96;font-family:Georgia,"Times New Roman",serif;
+   font-size:clamp(2rem,4.2vw,5.25rem);font-weight:500; text-transform:none;
+ }
+ #cover #chapter-title::before{
+   content:"";display:block;position:absolute;inset:-57px -22px -21px;z-index:-1;
+   background:url('./arena.svg') center / 100% 100% no-repeat;opacity:.8;
+ }
+ #cover #chapter-title .magic-name{
+   background:linear-gradient(170deg,#ffedb9 8%,#ecc37c 36%,#97602c 68%,#f3d48f 94%);
+   color:#e7bc78;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+   text-shadow:none;filter:drop-shadow(0 2px 2px #160a08) drop-shadow(0 0 8px #db92443d)
+ }
+ #cover #chapter-title .magic-seal{
+   font-size:clamp(1rem,1.7vw,1.8rem); transform:rotate(-5deg);
+   box-shadow:inset 0 0 0 2px #501b19,0 1px 5px #090506;
+ }
+}
+@media(min-width:1200px) and (prefers-reduced-motion:no-preference){
+ #cover #chapter-title::before{animation:sube-arena 8s ease-in-out infinite alternate}
+ @keyframes sube-arena{from{transform:translate(1px,4px);opacity:.69}to{transform:translate(-3px,-7px);opacity:.93}}
+}
+@media(min-width:1200px){
+ #cover #chapter-title{top:calc(21px + var(--panorama) * .022);gap:10px;padding-block:12px}
+ #cover #chapter-title .magic-name{
+    writing-mode:vertical-rl;text-orientation:upright;
+    font-size:clamp(2rem,min(4vw,6.8svh),4.4rem);line-height:1;
+    letter-spacing:-.23em;padding-block:8px;
+    background:linear-gradient(180deg,#fff1bc,#e8ba6e 68%,#f8d999);
+    -webkit-background-clip:text;background-clip:text;
+ }
+ #cover #chapter-title::before{inset:-28px -17px -18px;opacity:.95}
+}
+#cover #chapter-title .magic-letter{font-weight:inherit}
+@media(min-width:1200px){
+ #cover .cover-titles{display:contents}
+ #cover .intro .cover-titles h2{grid-area:heading;text-align:center;padding:3px 4px 5px;text-shadow:0 2px 12px #100b10}
+ #cover #chapter-title{
+   grid-area:art;inset:0 calc(100% + var(--rail-gap) + var(--rail) + var(--panorama) * .1298838437 + clamp(13px,1.8vw,40px)) auto auto;
+   height:var(--portrait-height);transform:translateY(calc(var(--panorama) * .0348468849));
+   justify-content:space-between;gap:0;padding:13px 0 15px;
+   font-size:clamp(2rem,min(4.5vw,7.8svh),5.4rem);line-height:.84;
+ }
+ #cover #chapter-title .magic-name{display:contents}
+ #cover #chapter-title .magic-letter{
+   background:linear-gradient(165deg,#fff1bc 10%,#e4b46a 59%,#9f652d 80%,#f8d999);
+   -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+   filter:drop-shadow(0 1px 3px #10060b) drop-shadow(0 0 7px #fbc0684d);
+ }
+ #cover #chapter-title::before{inset:-30px -15px -15px}
+}
+@media(min-width:1200px){
+ #cover #chapter-title{
+   right:calc(100% + var(--rail-gap) + var(--rail) + var(--panorama) * .1298838437 + clamp(6px,1vw,22px));
+   justify-content:center;
+   gap:clamp(2px,calc(var(--portrait-height) * .009),8px);
+   font-size:clamp(2rem,calc(var(--portrait-height) * .126),6.2rem);
+   line-height:.9;
+ }
+ #cover #chapter-title .magic-seal{margin-block:5px}
+}
+@media(min-width:1200px){
+}
+#cover #chapter-title .magic-seal{background:#0b0909;color:#f1ca83;border-color:#b4894d;box-shadow:inset 0 0 0 2px #1a140e,0 1px 5px #090506}
+#cover #chapter-title .magic-letter{text-transform:uppercase}
+@media(min-width:1200px){
+ #cover #chapter-title .magic-seal{
+   display:grid;place-items:center;
+   font-size:clamp(1.45rem,calc(var(--portrait-height) * .063),3.1rem);
+   margin-block:clamp(7px,calc(var(--portrait-height) * .02),17px);
+   width:1.55em;height:1.55em;flex:none;
+ }
+ #cover #chapter-title .magic-name:first-child .magic-letter{
+   transform:translateY(clamp(-13px,calc(var(--portrait-height) * -.014),-6px));
+ }
+}
