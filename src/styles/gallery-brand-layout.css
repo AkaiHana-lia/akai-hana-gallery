@@ -1,0 +1,62 @@
+#gallery .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="brand-design"]{
+    display:flex!important;align-items:center;width:clamp(295px,20vw,520px)!important;
+    height:96px!important;min-height:0!important;overflow:hidden;border-radius:20px!important;
+    padding:9px 16px;gap:14px;background:linear-gradient(112deg,#231815f0,#0d0a0ced)!important;
+    border:1px solid #d5ab64!important;box-shadow:0 10px 24px #0008,0 0 15px #e6ad422b!important;
+  }
+  #gallery .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="brand-design"] .art-card__figure{
+    flex:0 0 76px;height:76px!important;min-height:0!important;aspect-ratio:1!important;overflow:visible;margin:0;
+  }
+  #gallery .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="brand-design"] .art-card__media{
+    background:#100b0b url('/assets/logo/akai-hana-mark.svg') center/65px 65px no-repeat!important;
+    width:76px;height:76px!important;min-height:0!important;border-radius:13px;
+  }
+  #gallery .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="brand-design"] .project-card__image{opacity:0!important}
+  #gallery .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="brand-design"] .art-card__body{
+    flex:1;height:auto!important;min-height:0!important;min-width:0;background:transparent!important;
+    display:flex!important;justify-content:center;align-items:center;border:0!important;padding:0 9px 0 0!important;
+  }
+  #gallery .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="brand-design"] .art-card__body h3{
+    margin:0!important;color:#ffe4a0!important;font-size:clamp(22px,1.35vw,35px)!important;
+    letter-spacing:.12em!important;line-height:1!important;white-space:nowrap;
+    background:linear-gradient(#fff0bd,#eabb5d 67%,#d89b3b);background-clip:text;-webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;text-shadow:none!important;filter:drop-shadow(0 0 7px #f4ba4e66);
+  }
+  
+
+  #gallery .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="brand-design"]{overflow:visible!important}
+  #gallery .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="brand-design"] .gallery-brand-signature{
+    position:absolute;top:calc(100% + 32px);left:50%;transform:translateX(-50%) rotate(-3deg);
+    width:max-content;text-align:center;padding:0 20px 10px;color:#c9a771;
+    font:normal clamp(31px,2.1vw,53px)/1.1 "Brush Script MT","Segoe Script","URW Chancery L","Z003",cursive;
+    letter-spacing:.01em;text-shadow:0 2px 6px #140b07;
+  }
+  #gallery .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="brand-design"] .gallery-brand-signature img{display:block;width:clamp(230px,13.3vw,350px);height:auto;pointer-events:none}
+  #gallery .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="brand-design"] .gallery-brand-signature::after{
+    content:"";position:absolute;inset:23% -14px 0;pointer-events:none;opacity:.65;
+    background:radial-gradient(circle at 5% 72%,#c9a771 1px,transparent 2.4px),
+      radial-gradient(circle at 12% 87%,#99744c 1px,transparent 2px),
+      radial-gradient(circle at 91% 67%,#b9935f 1px,transparent 2px),
+      radial-gradient(circle at 95% 44%,#c9a771 1.4px,transparent 2.6px),
+      radial-gradient(circle at 99% 54%,#99744c .8px,transparent 1.9px);
+  }
+
+@media(min-width:1000px){
+ #gallery .gallery-grid[data-active-category="all"] .art-card[data-category="akaihana-fitness"][data-cover="true"]{left:54.6715625%;}
+ #gallery .gallery-grid[data-active-category="all"] .art-card[data-category="personalised-art"][data-cover="true"]{
+   left:8.2875%;top:calc(var(--left-portfolio-top) - 12.083333svh);
+   scale:1.16;transform-origin:top left;
+ }
+ #gallery .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="brand-design"]{left:33.976875%;top:min(65.972222svh,calc(100svh - 244px));}
+}
+@media(max-width:999px){
+ #gallery .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="brand-design"]{width:min(100%,520px)!important;position:relative;margin:0 auto 104px;}
+ #gallery .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="brand-design"] .gallery-brand-signature{top:calc(100% + 17px);}
+ #gallery .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="brand-design"] .gallery-brand-signature img{width:min(190px,60vw);}
+}
+@media(max-width:400px){
+ #gallery .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="brand-design"]{gap:8px;padding-inline:8px;}
+ #gallery .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="brand-design"] .art-card__figure{flex-basis:60px;}
+ #gallery .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="brand-design"] .art-card__media{width:60px;background-size:51px 51px!important;}
+ #gallery .gallery-grid[data-active-category="all"] .art-card[data-cover="true"][data-category="brand-design"] .art-card__body h3{font-size:clamp(15px,5.3vw,21px)!important;letter-spacing:.07em!important;}
+}
