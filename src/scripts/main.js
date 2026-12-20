@@ -68,7 +68,6 @@ let lightboxProjectId = null;
 let lastFocusedElement = null;
 let activeStoryId = null;
 let activeStoryFilter = "all";
-let visibleStoryCount = 24;
 let activePopCultureThemeId = window.AKAI_HANA_POP_CULTURE?.defaultTheme || "kitsune";
 let activePopCultureCategoryId = null;
 const popCulturePageSize = 16;
@@ -626,7 +625,10 @@ function renderStoryCard(story, index, options = {}) {
   }
 
   const cardImage = { ...story.cardImage, ...storyCardImages[story.id] };
-  card.append(renderStoryImage(cardImage, "story-card__image", index < 2), content);
+  const cover = renderStoryImage({ ...cardImage, src: undefined }, "story-card__image");
+  if (cardImage.src) cover.dataset.storyDeferredSrc = cardImage.src;
+  card.hidden = true;
+  card.append(cover, content);
   card.addEventListener("click", () => openStory(story.id));
   return card;
 }
@@ -655,7 +657,7 @@ function renderStories() {
   const collectionGrid = createElement("div", { className: "stories-library__grid" });
   collection.append(createElement("h3", { className: "stories-library__title", text: dictionary.stories?.collectionTitle || "The collection" }));
 
-  filteredStories.slice(0, visibleStoryCount).forEach((story, index) => {
+  filteredStories.forEach((story, index) => {
     collectionGrid.append(renderStoryCard(story, index));
   });
 
@@ -665,18 +667,6 @@ function renderStories() {
     collection.append(collectionGrid);
   }
 
-  if (filteredStories.length > visibleStoryCount) {
-    const loadMore = createElement("button", {
-      className: "stories-load-more",
-      text: dictionary.stories?.loadMore || "Load more stories",
-      attributes: { type: "button", "data-stories-load-more": "" }
-    });
-    loadMore.addEventListener("click", () => {
-      visibleStoryCount += 12;
-      renderStories();
-    });
-    collection.append(loadMore);
-  }
 
   collection.append(createElement("p", {
     className: "stories-library__closing",
@@ -2698,3 +2688,4 @@ function initHeroMicroDepth() {
 }
 
 initHeroMicroDepth();
+

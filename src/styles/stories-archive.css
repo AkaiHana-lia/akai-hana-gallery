@@ -1,0 +1,116 @@
+#stories .story-detail[data-ficha] .story-detail__hero{
+  position:relative;display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);
+  width:min(1130px,94%);min-height:0;height:auto;margin:22px auto 28px;border:1px solid #986d5280;
+  border-radius:17px;background:#1a1016;overflow:hidden;align-items:stretch;color:#ffefdd;
+  box-shadow:0 12px 45px #0007;
+}
+#stories .story-detail[data-ficha] .story-detail__hero-figure{
+  display:block;position:relative;inset:auto;width:auto;height:auto;min-height:360px;max-height:none;grid-column:auto;grid-row:auto;
+  margin:0;background:#100b11;transform:none;
+}
+#stories .story-detail[data-ficha] .story-detail__hero-image{
+  display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center!important;transform:none;
+}
+#stories .story-detail[data-ficha] .story-detail__hero-copy{
+  position:relative;display:block;inset:auto;width:auto;max-width:none;transform:none;
+  grid-column:auto;grid-row:auto;margin:0;padding:clamp(23px,3.8vw,52px);
+  align-self:center;text-align:left;background:none;
+}
+#stories .story-detail[data-ficha] .story-detail__hero-copy h1{font-size:clamp(2rem,4vw,4.4rem);line-height:1.04;margin:7px 0 14px;color:#ffe9cf}
+#stories .story-detail[data-ficha] .story-detail__lead{color:#ead3c2;line-height:1.55}
+#stories .story-quick-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+#stories .story-quick-tabs button{
+  min-height:44px;background:#281a20;border:1px solid #946e50;color:#ffe3bf;
+  border-radius:8px;padding:8px 14px;font-weight:650;cursor:pointer
+}
+#stories .story-quick-tabs button[aria-selected="true"]{background:#e8bc83;color:#251615;border-color:#ffe0ad}
+#stories .story-detail[data-ficha] [role=tabpanel][hidden]{display:none!important}
+#stories .story-detail[data-ficha] [role=tabpanel]{scroll-margin-top:100px}
+#stories .story-detail[data-ficha] .story-gallery__item a{display:block}
+#stories .story-detail[data-ficha] .story-gallery__image{object-fit:contain}
+@media(max-width:700px){
+ #stories .story-detail[data-ficha] .story-detail__hero{grid-template-columns:1fr;margin-top:8px}
+ #stories .story-detail[data-ficha] .story-detail__hero-figure{min-height:220px}
+}
+#stories .story-detail[data-ficha] .story-gallery__tattoo-first{order:-1;position:relative}
+#stories .story-gallery__tattoo-first figcaption{font-size:.84rem;padding:10px 12px;color:#edc58e;text-align:center;background:#1a1016}
+#stories .story-detail[data-ficha] .story-detail__hero-copy h1{max-width:none;text-wrap:balance}
+#stories .story-detail[data-ficha] .story-detail__hero-figure{overflow:hidden;isolation:isolate}
+#stories .story-detail[data-ficha] .story-detail__hero-figure::before{
+ content:"";position:absolute;inset:-18px;z-index:-1;background:var(--story-scene) center/cover no-repeat;
+ filter:blur(16px) brightness(.42);opacity:.85;
+}
+
+
+#stories:not(.is-reading){min-height:100svh;padding:var(--header-height) clamp(16px,4vw,85px) clamp(20px,4vh,58px);display:flex;align-items:flex-end}
+#stories:not(.is-reading)::before{inset:0;background:#100b10 url("../../assets/images/stories-background-oni-sakura.png") center center/contain no-repeat;opacity:1}
+#stories:not(.is-reading)::after{background:linear-gradient(180deg,transparent 30%,#100b1040 54%,#100b10c7 100%)}
+#stories:not(.is-reading) .stories-layout{width:min(1480px,100%);margin:0 auto;padding:0}
+#stories .stories-shelf .stories-library__section{gap:12px}
+#stories .stories-shelf .stories-library__title{margin:0;padding:0;border:0;text-align:left;text-transform:none;font:400 clamp(1.7rem,2.4vw,3rem)/1.07 Georgia,serif;color:#ffe8ce;letter-spacing:-.02em;text-shadow:0 2px 12px #160a0c}
+#stories .stories-shelf .stories-library__grid{width:100%;margin:0;gap:clamp(8px,1vw,18px);grid-template-columns:repeat(6,minmax(0,1fr))}
+#stories .stories-shelf .stories-library__grid>.story-card{opacity:1!important;transform:none!important;grid-column:auto;border:1px solid #c38d536e;border-radius:10px;height:clamp(122px,24.5svh,332px);aspect-ratio:auto}
+#stories .stories-shelf .story-card[hidden]{display:none!important}
+#stories .stories-shelf .story-card__title{font:400 clamp(1rem,1.3vw,1.4rem)/1.07 Georgia,serif;color:#fff4e2;letter-spacing:0;text-transform:none}
+#stories .stories-shelf .stories-library__closing{display:none}
+#stories .stories-shelf-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#stories .stories-shelf-controls{display:flex;align-items:center;gap:9px;min-width:0}
+#stories .stories-shelf-controls input{min-width:0;width:clamp(115px,20vw,250px);padding:8px 11px;background:#1f151dea;color:#fff2df;border:1px solid #8564477e;border-radius:7px;min-height:42px}
+#stories .stories-shelf-controls button{width:42px;height:42px;border-radius:50%;background:#170e15df;color:#ffe8bd;border:1px solid #bd8f577a;font-size:1.55rem;cursor:pointer}
+#stories .stories-shelf-controls button:disabled{opacity:.4;cursor:default}
+#stories .stories-shelf-controls input:focus,#stories .stories-shelf-controls button:focus-visible{outline:2px solid #e8bc83}
+#stories .stories-shelf-count{color:#eed0a6;font-size:.81rem;white-space:nowrap;min-width:55px;text-align:center;text-shadow:0 2px 4px #000}
+@media(max-width:700px){
+ #stories:not(.is-reading)::before{background-size:auto 100svh;background-position:60% center}
+ #stories:not(.is-reading){padding-bottom:30px}
+ #stories .stories-shelf .stories-library__grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ #stories .stories-shelf .story-card__content{padding:7px}
+}
+
+
+
+@media(min-width:701px){
+ #stories:not(.is-reading) .stories-layout{width:min(68vw,1510px);margin:0 auto 0 0;padding-top:clamp(210px,47svh,675px)}
+}
+@media(max-width:700px){
+ #stories:not(.is-reading) .stories-layout{padding-top:clamp(142px,31svh,300px)}
+}
+
+
+#stories .stories-shelf-toolbar{width:100%;display:grid;grid-template-columns: minmax(0,1fr) auto;gap:12px;align-items:end}
+#stories .stories-shelf-toolbar .stories-library__title{grid-column:1;grid-row:1;align-self:start;padding:20px 19px 0;z-index:1;pointer-events:none}
+#stories .stories-archive-menu{grid-column:1;grid-row:1;align-self:start;padding:clamp(54px,7.8svh,85px) 18px 14px;background:#170f18dc;border:1px solid #c38d536e;border-radius:15px;box-shadow:0 12px 35px #0e080b40;max-width:530px}
+#stories .stories-archive-menu input{display:block;width:100%;min-height:38px;padding:8px 11px;background:#2c1e28;color:#fff4e2;border:1px solid #c38d536e;border-radius:7px}
+#stories .stories-archive-index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px;max-height:clamp(83px,15svh,165px);overflow:auto;margin-top:8px;scrollbar-color:#b18458 #22161e;scrollbar-width:thin}
+#stories .stories-archive-index button{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px;background:transparent;color:#ffe9ce;text-align:left;border:0;border-bottom:1px solid #e8bc832a;padding:8px 5px;font:400 clamp(.82rem,1vw,1.08rem)/1.2 Georgia,serif;min-height:34px;cursor:pointer}
+#stories .stories-archive-index button span:nth-child(2){overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#stories .stories-archive-index button:hover{background:#e8bc831c}
+#stories .stories-archive-index button[hidden]{display:none}
+#stories .stories-archive-number{color:#e6ab70;font:700 .65rem/1 system-ui;letter-spacing:.1em}
+#stories .stories-archive-pages{display:flex;align-items:center;gap:10px;justify-content:center}
+#stories .stories-archive-pages button{width:42px;height:42px;border-radius:50%;background:#170e15df;color:#ffe8bd;border:1px solid #bd8f577a;font-size:1.55rem;cursor:pointer}
+#stories .stories-archive-pages button:disabled{opacity:.4;cursor:default}
+#stories .stories-archive-menu :focus-visible,#stories .stories-archive-pages button:focus-visible{outline:2px solid #e8bc83;outline-offset:-2px}
+@media(min-width:701px){#stories:not(.is-reading) .stories-layout{padding-top:clamp(55px,12svh,180px)} #stories .stories-archive-menu,#stories .stories-shelf-toolbar .stories-library__title{margin-left:clamp(88px,14vw,270px)} #stories .stories-archive-menu{max-width:min(440px,33vw)}}
+@media(max-width:700px){#stories .stories-shelf-toolbar{grid-template-columns:1fr}#stories .stories-archive-pages{justify-content:end}#stories .stories-archive-menu{padding:59px 15px 11px}#stories:not(.is-reading) .stories-layout{padding-top:clamp(70px,16svh,170px)}}
+
+
+#stories .stories-archive-index{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px 10px;max-height:clamp(115px,20svh,240px);padding-right:7px;overscroll-behavior:contain}
+#stories .stories-archive-index button{grid-template-columns:auto auto minmax(0,1fr) auto;gap:7px;min-height:0;padding:4px;color:#ffe9ce;font-size:clamp(1rem,1.38vw,1.55rem);border-radius:8px}
+#stories .stories-archive-index button span:nth-child(3){overflow-wrap:anywhere;line-height:1.04}
+#stories .stories-archive-thumb{display:block;width:clamp(29px,3vw,61px);aspect-ratio:2/3;object-fit:cover;border-radius:4px;background:#30212d}
+@media(min-width:701px){
+ #stories:not(.is-reading) .stories-layout{padding-top:72px}
+ #stories .stories-shelf-toolbar .stories-library__title,#stories .stories-archive-menu{margin-left:clamp(0px,7vw,185px)}
+ #stories .stories-shelf-toolbar{grid-template-columns:minmax(0,1fr) auto;position:relative;padding-bottom:38px} #stories .stories-archive-pages{position:absolute;right:0;bottom:-4px}
+ #stories .stories-archive-menu{width:min(57vw,1150px);max-width:100%;padding-top:clamp(60px,8.5svh,96px)}
+ #stories .stories-archive-index button span:nth-child(3){max-height:2.08em;overflow:hidden}
+}
+@media(min-width:1550px){#stories .stories-archive-index{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:700px){#stories .stories-archive-index{grid-template-columns:repeat(2,minmax(0,1fr));max-height:155px}#stories .stories-archive-index button{font-size:.91rem;gap:5px}#stories .stories-archive-index button span:last-child{display:none}#stories .stories-archive-index button{grid-template-columns:auto auto minmax(0,1fr)}}
+
+/* Approved placement, scaled from the 1363 × 936 desktop preview. */
+@media(min-width:701px){
+ #stories .stories-shelf-toolbar>.stories-library__title,#stories .stories-archive-menu{translate:min(9.6112vw, 260px) max(-1.3889svh, -21px)}
+ #stories .stories-library__grid,#stories .stories-archive-pages{translate:min(10.7117vw, 290px) max(-.3205svh, -6px)}
+}
