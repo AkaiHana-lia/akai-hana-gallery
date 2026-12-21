@@ -1409,7 +1409,374 @@
     2:{title:B('El eco de los olvidados','Echoes of the Forgotten'),heading:B('Capítulo 2 · El eco de los olvidados','Chapter 2 · Echoes of the Forgotten'),lead:B('En las profundidades de la ciudad perdida, Akai y Nox descubren que sus poderes guardan una conexión que trasciende sus recuerdos.','In the depths of the lost city, Akai and Nox discover a connection between their powers that reaches beyond their memories.'),meta:B('7 páginas · 21 viñetas · ES / EN','7 pages · 21 panels · ES / EN'),cover:'./chapter2/cover.webp',alt:B('Akai y Nox ante la ciudad olvidada','Akai and Nox before the forgotten city'),pages:chapterTwo},
     3:{title:B('Entre dos almas','Between Two Souls'),heading:B('Capítulo 3 · Entre dos almas','Chapter 3 · Between Two Souls'),lead:B("En una ciudad que parece recordarlos, Akai y Nox intentan comprender qué los une. Una presencia misteriosa rompe el silencio.","In a city that seems to remember them, Akai and Nox seek to understand what connects them. A mysterious presence breaks the silence."),meta:B('7 páginas · 22 viñetas · ES / EN','7 pages · 22 panels · ES / EN'),cover:'./chapter3/cover.webp',alt:B('Akai y Nox conversan ante la ciudad iluminada','Akai and Nox converse before the illuminated city'),pages:chapterThree},
     4:{title:B('El guardián de los secretos','The Guardian of Secrets'),heading:B('Capítulo 4 · El guardián de los secretos','Chapter 4 · The Guardian of Secrets'),lead:B('Tras las puertas del santuario, el silencio guarda un secreto que ni Akai ni Nox podían imaginar.','Beyond the sanctuary doors, silence holds a secret neither Akai nor Nox could have imagined.'),meta:B('7 páginas · 18 viñetas · ES / EN','7 pages · 18 panels · ES / EN'),cover:'./chapter4/cover.webp',alt:B('La mujer plateada ante el santuario','The silver-haired woman before the sanctuary'),pages:chapterFour},
-    5:{...{"title":{"es":"Ecos del pasado","en":"Echoes of the Past"},"heading":{"es":"Capítulo 5 · Ecos del pasado","en":"Chapter 5 · Echoes of the Past"},"lead":{"es":"En el corazón del santuario, los ecos del pasado despiertan nuevas preguntas para Akai y Nox.","en":"Deep within the sanctuary, echoes of the past awaken new questions for Akai and Nox."},"meta":{"es":"7 páginas · 17 viñetas · ES / EN","en":"7 pages · 17 panels · ES / EN"},"cover":"./chapter5/cover.webp","alt":{"es":"Kuno, el huargo de mirada dorada","en":"Kuno, the golden-eyed direwolf"}},pages:chapterFive}
+    5:{...{"title":{"es":"Ecos del pasado","en":"Echoes of the Past"},"heading":{"es":"Capítulo 5 · Ecos del pasado","en":"Chapter 5 · Echoes of the Past"},"lead":{"es":"En el corazón del santuario, los ecos del pasado despiertan nuevas preguntas para Akai y Nox.","en":"Deep within the sanctuary, echoes of the past awaken new questions for Akai and Nox."},"meta":{"es":"7 páginas · 17 viñetas · ES / EN","en":"7 pages · 17 panels · ES / EN"},"cover":"./chapter5/cover.webp","alt":{"es":"Kuno, el huargo de mirada dorada","en":"Kuno, the golden-eyed direwolf"}},pages:chapterFive},
+    6:{
+  "title": {
+    "es": "Alrededor de una mesa",
+    "en": "Around the Table"
+  },
+  "heading": {
+    "es": "Capítulo 6 · Alrededor de una mesa",
+    "en": "Chapter 6 · Around the Table"
+  },
+  "lead": {
+    "es": "",
+    "en": ""
+  },
+  "meta": {
+    "es": "7 páginas · ES / EN",
+    "en": "7 pages · ES / EN"
+  },
+  "cover": "./chapter6/cover.webp",
+  "alt": {
+    "es": "Ren, Yui y Kuno",
+    "en": "Ren, Yui and Kuno"
+  },
+  "pages": [
+    {
+      "title": {
+        "es": "El camino olvidado",
+        "en": "The Forgotten Path"
+      },
+      "panels": [
+        {
+          "y": 0,
+          "end": 1536,
+          "alt": {
+            "es": "El grupo entre las galerías de las catacumbas",
+            "en": "The group in the catacomb passages"
+          },
+          "before": [
+            {
+              "es": "La puerta de piedra se había cerrado antes de que Nox pudiera alcanzar al desconocido. Volver por aquel camino ya no era una opción.",
+              "en": "The stone door had closed before Nox could reach the stranger. Going back that way was no longer an option."
+            },
+            {
+              "es": "Kuno encontró otro acceso a las catacumbas. Avanzaba despacio, olfateando las losas y comprobando de vez en cuando que los pequeños seguían detrás de él.",
+              "en": "Kuno found another entrance to the catacombs. He moved slowly, sniffing the stone slabs and occasionally checking that the children were still behind him."
+            }
+          ],
+          "after": [
+            {
+              "es": "Al llegar a una bifurcación, Nox señaló el camino de la izquierda sin apenas detenerse.",
+              "en": "When they reached a fork, Nox pointed towards the passage on the left without so much as pausing."
+            },
+            {
+              "es": "Recordaba su vida. Recordaba el portal que había atravesado. Lo único que no conseguía comprender era por qué aquella ciudad le resultaba tan familiar.",
+              "en": "He remembered his life. He remembered crossing the portal. The only thing he couldn't understand was why this city felt so familiar."
+            },
+            {
+              "es": "¿Cómo sabes por dónde tenemos que ir?",
+              "en": "How do you know which way to go?",
+              "who": "akai"
+            },
+            {
+              "es": "No lo sé.",
+              "en": "I don't know.",
+              "who": "nox"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "La despensa",
+        "en": "The Pantry"
+      },
+      "panels": [
+        {
+          "y": 0,
+          "end": 1536,
+          "alt": {
+            "es": "El grupo sale por la trampilla a la despensa",
+            "en": "The group emerges through a trapdoor into the pantry"
+          },
+          "before": [
+            {
+              "es": "El rastro terminaba al pie de una escalera estrecha. Sobre sus cabezas encontraron una trampilla de madera.",
+              "en": "The trail ended at the foot of a narrow staircase. Above their heads, they found a wooden trapdoor."
+            },
+            {
+              "es": "El tirador estaba desgastado por el uso. Aquello no era una salida improvisada, sino un camino que alguien había recorrido muchas veces.",
+              "en": "Its handle was worn from use. This was no makeshift escape route, but a passage someone had travelled many times."
+            }
+          ],
+          "after": [
+            {
+              "es": "Al subir, encontraron estanterías llenas de recipientes, sacos de harina y vasijas de aceite. Habían llegado a una casa.",
+              "en": "Climbing through it, they found shelves filled with containers, sacks of flour and jars of oil. They had reached a house."
+            },
+            {
+              "es": "La casa de la mujer plateada.",
+              "en": "The Silver Woman's home."
+            },
+            {
+              "es": "Que el rastro terminara allí no significaba que el desconocido siguiera dentro. Pero alguien conocía aquel acceso, y necesitaban descubrir por qué.",
+              "en": "The trail ending there did not mean the stranger was still inside. But someone knew about that entrance, and they needed to find out why."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "El cuenco",
+        "en": "The Bowl"
+      },
+      "panels": [
+        {
+          "y": 0,
+          "end": 1536,
+          "alt": {
+            "es": "Akai y los demás comparten la cena",
+            "en": "Akai and the others share a meal"
+          },
+          "before": [
+            {
+              "es": "Después de comprobar las habitaciones, Akai reparó en el cansancio de los niños. Llevaban demasiado tiempo caminando, asustados y sin saber qué les esperaba.",
+              "en": "After checking the rooms, Akai noticed how exhausted the children were. They had been walking for far too long, frightened and unsure of what awaited them."
+            },
+            {
+              "es": "Decidió que las preguntas podían esperar unos minutos.",
+              "en": "She decided their questions could wait a few minutes."
+            },
+            {
+              "es": "Encontró arroz y algunos ingredientes en la despensa. Preparó algo sencillo y colocó un cuenco delante de cada uno, sin olvidarse de Kuno.",
+              "en": "She found rice and a few ingredients in the pantry. She prepared something simple and placed a bowl in front of everyone, making sure not to forget Kuno."
+            }
+          ],
+          "after": [
+            {
+              "es": "Yui la observó durante un rato.",
+              "en": "Yui watched her for a while."
+            },
+            {
+              "es": "Había algo en aquella mujer que hacía que, por primera vez desde su despertar, no sintiera la necesidad de estar constantemente alerta.",
+              "en": "There was something about this woman that, for the first time since waking, made her feel she didn't have to be constantly on guard."
+            },
+            {
+              "es": "¿Siempre cuidas así de la gente?",
+              "en": "Do you always take care of people like this?",
+              "who": "yui"
+            },
+            {
+              "es": "Antes era yo la que se olvidaba de comer. Una amiga me dejaba el cuenco al lado, sin preguntar.",
+              "en": "I used to be the one who forgot to eat. A friend would leave a bowl beside me, without asking.",
+              "who": "akai"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Un lugar a su lado",
+        "en": "A Place Beside Him"
+      },
+      "panels": [
+        {
+          "y": 0,
+          "end": 1536,
+          "alt": {
+            "es": "Akai, Nox y el dragoncito a la mesa",
+            "en": "Akai, Nox and the little dragon at the table"
+          },
+          "before": [
+            {
+              "es": "Akai había servido a todos, pero su propio cuenco seguía apartado.",
+              "en": "Akai had served everyone, but her own bowl remained untouched to one side."
+            },
+            {
+              "es": "Nox lo acercó hasta ella sin decir una palabra.",
+              "en": "Nox moved it closer to her without saying a word."
+            }
+          ],
+          "after": [
+            {
+              "es": "Akai levantó la mirada. Él continuó comiendo como si no hubiera hecho nada especial.",
+              "en": "Akai looked up. He carried on eating as though he had done nothing special."
+            },
+            {
+              "es": "El pequeño dragón, que hasta entonces apenas había levantado la cabeza, observaba su reflejo en el cuenco.",
+              "en": "The little dragon, who had barely lifted his head until then, stared at his reflection in the bowl."
+            },
+            {
+              "es": "Ojalá me hubiera quedado dentro.",
+              "en": "I wish I'd stayed inside.",
+              "who": "dragon"
+            },
+            {
+              "es": "Nox dejó sus palillos sobre la mesa y le hizo un hueco a su lado.",
+              "en": "Nox set his chopsticks down and made room beside him."
+            },
+            {
+              "es": "El pequeño se acercó.",
+              "en": "The little dragon moved closer."
+            },
+            {
+              "es": "No necesitaban decir nada más.",
+              "en": "Nothing more needed to be said."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "El uno para el otro",
+        "en": "There for Each Other"
+      },
+      "panels": [
+        {
+          "y": 0,
+          "end": 1536,
+          "alt": {
+            "es": "Ren y Yui juntos, con Kuno cerca",
+            "en": "Ren and Yui together, with Kuno nearby"
+          },
+          "before": [
+            {
+              "es": "Cuando Ren intentó levantar su cuenco, le tembló la mano. Yui se lo sujetó antes de que derramara el contenido.",
+              "en": "When Ren tried to lift his bowl, his hand trembled. Yui steadied it before he could spill anything."
+            },
+            {
+              "es": "Él no protestó. Tampoco intentó disimularlo ante ella.",
+              "en": "He didn't protest. Nor did he try to hide it from her."
+            },
+            {
+              "es": "Ren estaba acostumbrado a preocuparse por su hermana, pero Yui también había aprendido a cuidar de él.",
+              "en": "Ren was used to looking after his sister, but Yui had also learnt to look after him."
+            },
+            {
+              "es": "Más tarde, mientras registraban las habitaciones en busca de respuestas, Ren se detuvo junto a su hermana.",
+              "en": "Later, as they searched the rooms for answers, Ren stopped beside his sister."
+            }
+          ],
+          "after": [
+            {
+              "es": "¿Quieres que me quede contigo?",
+              "en": "Do you want me to stay with you?",
+              "who": "ren"
+            },
+            {
+              "es": "Yui asintió y le hizo sitio.",
+              "en": "Yui nodded and made room for him."
+            },
+            {
+              "es": "Kuno se acomodó junto a la puerta, vigilando el pasillo.",
+              "en": "Kuno settled beside the door, watching the hallway."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Lo que dejó escrito",
+        "en": "What She Left Written"
+      },
+      "panels": [
+        {
+          "y": 0,
+          "end": 1536,
+          "alt": {
+            "es": "El grupo se reúne en torno al cuaderno de la Plateada",
+            "en": "The group gathers around the Silver Woman’s notebook"
+          },
+          "before": [
+            {
+              "es": "Entre varios objetos cotidianos, Ren encontró un cuaderno.",
+              "en": "Among several everyday belongings, Ren found a notebook."
+            },
+            {
+              "es": "Sus páginas contenían listas de alimentos, cantidades de aceite y recordatorios para comprar velas. Los pequeños detalles de la vida de alguien que, incluso en aquella ciudad, había tenido que preocuparse por las cosas más sencillas.",
+              "en": "Its pages contained food lists, quantities of oil and reminders to buy candles. Small details from the life of someone who, even in this city, had needed to concern herself with the simplest things."
+            },
+            {
+              "es": "Hasta que una anotación llamó su atención.",
+              "en": "Until one entry caught his attention."
+            }
+          ],
+          "after": [
+            {
+              "es": "Han cerrado el paso del puente. Si vienen los del barrio bajo, que entren por la despensa.",
+              "en": "They've closed the passage across the bridge. If anyone comes from the lower district, let them in through the pantry.",
+              "mark": "NOTE"
+            },
+            {
+              "es": "Akai volvió a leer aquella frase.",
+              "en": "Akai read the sentence again."
+            },
+            {
+              "es": "La Plateada había abierto su propia casa a quienes ya no podían atravesar el puente. La trampilla no era simplemente una salida: había servido como acceso para aquella gente.",
+              "en": "The Silver Woman had opened her own home to those who could no longer cross the bridge. The trapdoor was more than an exit: it had served as an entrance for those people."
+            },
+            {
+              "es": "Y el hombre que la había atacado conocía ese mismo camino.",
+              "en": "And the man who had attacked her knew that very same route."
+            },
+            {
+              "es": "Aquello no les decía quién era ni por qué había querido silenciarla. Tampoco explicaba qué había provocado el apagón.",
+              "en": "It didn't tell them who he was or why he had wanted to silence her. Nor did it explain what had caused the blackout."
+            },
+            {
+              "es": "Pero, por primera vez, tenían un lugar concreto por el que empezar a buscar.",
+              "en": "But for the first time, they had a specific place to start looking."
+            },
+            {
+              "es": "El barrio bajo.",
+              "en": "The lower district.",
+              "mark": "EMPHASIS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Por otro camino",
+        "en": "Another Way"
+      },
+      "panels": [
+        {
+          "y": 0,
+          "end": 1536,
+          "alt": {
+            "es": "Nox señala el plano de la ciudad",
+            "en": "Nox points to the map of the city"
+          },
+          "before": [
+            {
+              "es": "Extendieron un antiguo plano de la ciudad sobre la mesa.",
+              "en": "They spread an old map of the city across the table."
+            },
+            {
+              "es": "Nox recorrió con la mirada sus calles y canales. Apenas tardó unos segundos en señalar el barrio bajo.",
+              "en": "Nox studied its streets and canals. It took him barely a few seconds to point towards the lower district."
+            }
+          ],
+          "after": [
+            {
+              "es": "Akai miró su dedo y después su rostro.",
+              "en": "Akai looked at his finger, then at his face."
+            },
+            {
+              "es": "Acabas de leer que cerraron el puente.",
+              "en": "You've just read that they closed the bridge.",
+              "who": "akai"
+            },
+            {
+              "es": "No he dicho que vayamos por el puente.",
+              "en": "I didn't say we were going across the bridge.",
+              "who": "nox"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
   };
   const cover = document.querySelector('#cover');
   const reader = document.querySelector('#reader');
@@ -1451,7 +1818,12 @@
   function renderText(container,items){
     let narr=null,speech=null;
     for(const item of items){
-      if(item.who){
+      if(item.mark==='NOTE'){
+        narr=null;speech=null;
+        const note=document.createElement('aside');note.className='edition-note';
+        const label=document.createElement('span');localized(label,B('Cuaderno de la Plateada · Día del apagón','The Silver Woman’s notebook · Day of the blackout'));
+        const quote=document.createElement('blockquote');localized(quote,item);note.append(label,quote);container.append(note);
+      }else if(item.who){
         narr=null;
         if(!speech){speech=document.createElement('div');speech.className='speech-group';container.append(speech)}
         const bubble=document.createElement('div');
@@ -1461,7 +1833,7 @@
       }else{
         speech=null;
         if(!narr){narr=document.createElement('div');narr.className='narration';container.append(narr)}
-        const text=document.createElement('p');localized(text,item);narr.append(text);
+        const text=document.createElement('p');if(item.mark==='EMPHASIS')text.className='edition-emphasis';localized(text,item);narr.append(text);
       }
     }
   }
@@ -1506,6 +1878,7 @@
   function render(){
     const {c,p}=readRoute(),en=locale==='en',pageLabel=en?'Page':'Página',route=c+':'+p;
     chapter=c;const active=chapters[c];pages=active.pages;
+    document.body.dataset.readerEdition=c===6?'illustrated':'';
     last=c;try {localStorage.setItem(stamp,String(c));} catch {}
     picker.setAttribute('aria-label',en?'Chapters':'Capítulos');
     cover.hidden=Boolean(p);reader.hidden=!p;

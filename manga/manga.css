@@ -328,3 +328,22 @@ body:has(#cover:not([hidden])) footer{padding:18px 12px 22px}
    transform:translateY(clamp(-13px,calc(var(--portrait-height) * -.014),-6px));
  }
 }
+
+/* Capítulo 6: edición intercalada aprobada. Solo afecta al lector de este capítulo. */
+body[data-reader-edition="illustrated"] #reader .sheet{background:linear-gradient(180deg,#1d1318,#170f13);border-color:#b58d5b55;border-radius:4px;}
+body[data-reader-edition="illustrated"] #reader .narration{max-width:63ch;margin-inline:auto;padding:21px clamp(16px,5vw,36px);background:none;color:#f2e5d6;text-align:left;border:0;font:clamp(1.05rem,2.1vw,1.19rem)/1.55 Georgia,serif;}
+body[data-reader-edition="illustrated"] #reader .panel-art{aspect-ratio:auto!important;background:transparent;overflow:visible;}
+body[data-reader-edition="illustrated"] #reader .panel-art img{position:static;width:auto;max-width:100%;height:auto;max-height:78vh;margin-inline:auto;outline:1px solid #aa794d55;}
+body[data-reader-edition="illustrated"] #reader .speech-group{display:block;max-width:57ch;margin:0 clamp(16px,5vw,36px) 20px;border-left:1px solid #ba8e59;padding:0 0 0 .86em;background:none;}
+body[data-reader-edition="illustrated"] #reader .speech{background:none;color:#fff0d6;border:0;border-radius:0;box-shadow:none;padding:0;max-width:none;}
+body[data-reader-edition="illustrated"] #reader .speech+.speech{margin-top:.7em}
+body[data-reader-edition="illustrated"] #reader .speaker{color:#e5be82;opacity:1;font-size:.67rem}
+body[data-reader-edition="illustrated"] #reader .speech p{font:clamp(1.05rem,2.1vw,1.19rem)/1.55 Georgia,serif}
+body[data-reader-edition="illustrated"] #reader .speech p::before{content:'«'}
+body[data-reader-edition="illustrated"] #reader .speech p::after{content:'»'}
+body[data-reader-edition="illustrated"] #reader .edition-note{margin:22px clamp(16px,5vw,36px) 0;padding:16px 14px 18px;border:1px solid #ac8459;border-radius:2px;background:#e8ce9e;color:#41281f;text-align:center;}
+body[data-reader-edition="illustrated"] #reader .edition-note span{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase}
+body[data-reader-edition="illustrated"] #reader .edition-note blockquote{margin:10px 0 0;font:italic 1.18rem/1.48 Georgia,serif;}
+body[data-reader-edition="illustrated"] #reader .edition-emphasis{font-style:italic;font-weight:bold;color:#e5be82;}
+body[data-reader-edition="illustrated"] #cover-lead:empty{display:none}
+@media(max-width:720px){body[data-reader-edition="illustrated"] #reader .panel-art img{width:100%;max-height:none;}}
