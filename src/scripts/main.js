@@ -436,6 +436,10 @@ function renderGallery() {
 
   dictionary.gallery.items.forEach((item) => {
     catalogById.set(item.id, item);
+    if (item.originalImage) {
+      const label = locale === "es" ? "Fondo original" : "Original wallpaper";
+      catalogById.set(item.id + "-ORIGINAL", {...item, id: item.id + "-ORIGINAL", title: item.title + " · " + label, image: item.originalImage, originalImage: null});
+    }
   });
 
   galleryItems.forEach((item, index) => {
@@ -555,6 +559,20 @@ function renderGallery() {
       createElement("p", { className: "gallery-family-index-only gallery-family-description", text: family?.description || "" }),
       familyButton
     );
+    if (item.originalImage) {
+      article.classList.add("discord-design-pair");
+      const label = locale === "es" ? "Fondo original" : "Original wallpaper";
+      figure.prepend(createElement("figcaption", {className:"discord-view-label",text:locale === "es" ? "Así se ve en Discord" : "How it looks in Discord"}));
+      const original = createElement("button", {
+        className:"discord-original-card", attributes:{type:"button","aria-label":locale === "es" ? "Ampliar fondo original de "+item.title : "Enlarge original wallpaper of "+item.title}
+      });
+      const caption = createElement("span",{className:"discord-original-caption"});
+      caption.append(createElement("span",{text:label}),createElement("span",{text:locale === "es" ? "Ampliar ↗" : "Enlarge ↗"}));
+      original.append(renderProjectImage({title:item.title,image:item.originalImage}), caption);
+      original.addEventListener("click",()=>openLightbox(item.id+"-ORIGINAL"));
+      style.textContent = item.style;
+      bodyContent.replaceChildren(title, style, original);
+    }
     article.append(figure, bodyContent);
     mountPoints.galleryGrid.append(article);
   });
@@ -1391,7 +1409,7 @@ function renderGalleryCategoryHeader(categoryId) {
     createElement("p", {
       text: family?.description
         || (categoryId === "custom-creations" ? dictionary.gallery.customCreations?.intro : "")
-        || (categoryId === "discord-themes" ? (locale === "es" ? "Dos ejemplos de Discord personalizado. Elige un tema para verlo a tamaño completo." : "Two custom Discord designs. Select a theme to see it full size.") : "")
+        || (categoryId === "discord-themes" ? (locale === "es" ? "Elige qué quieres ver en tu Discord. Estos son dos ejemplos; toca cualquier imagen para ampliarla." : "Choose what you want in your Discord. Here are two examples; select any image to enlarge it.") : "")
         || cover?.shortDescription
         || cover?.description
         || ""
@@ -1432,6 +1450,7 @@ function getLightboxItems() {
       .map((card) => card.dataset.projectId)
   );
   const visibleItems = dictionary.gallery.items.filter((item) => visibleProjectIds.has(item.id) && item.id !== "DC-THEMES");
+  if (activeFilter === "discord-themes") return visibleItems.flatMap(item => item.originalImage ? [item, catalogById.get(item.id+"-ORIGINAL")].filter(Boolean) : [item]);
   return visibleItems.length ? visibleItems : dictionary.gallery.items;
 }
 
@@ -1480,7 +1499,7 @@ function renderLightbox(item) {
   const comparisonFigure = lightboxImage?.closest(".lightbox__figure");
   comparisonFigure?.querySelector("[data-tattoo-comparison]")?.remove();
   comparisonFigure?.classList.toggle("lightbox__figure--tattoo-comparison", item.id === "TD-003");
-  comparisonFigure?.classList.toggle("lightbox__figure--discord-theme", ["WP-001", "WP-SAKURA"].includes(item.id));
+  comparisonFigure?.classList.toggle("lightbox__figure--discord-theme", ["WP-001", "WP-SAKURA", "WP-001-ORIGINAL", "WP-SAKURA-ORIGINAL"].includes(item.id));
   if (item.id === "TD-003" && comparisonFigure) {
     const es = locale === "es";
     const comparison = createElement("div", {

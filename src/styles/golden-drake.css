@@ -22,3 +22,29 @@
 /* The Discord collection is a single standard Personalizaciones card. */
 #gallery .gallery-grid[data-active-category="discord-themes"] {grid-template-columns:minmax(0,1fr);}
 #gallery [data-project-id="DC-THEMES"] .project-card__image {object-fit:contain!important;background:#141216;}
+
+#gallery .gallery-grid[data-active-category="discord-themes"] .discord-design-pair:not([hidden]) {
+  padding:clamp(14px,1.8vw,25px); gap:clamp(16px,2vw,28px); align-items:center;
+  border:1px solid #87683e; border-radius:20px; background:#121013;
+}
+#gallery .gallery-grid[data-active-category="discord-themes"] .discord-design-pair .art-card__figure {
+  display:grid; grid-template-rows:auto auto; gap:10px; height:auto!important; aspect-ratio:auto;
+}
+#gallery .discord-design-pair .discord-view-label {
+  color:#e4c990;font-size:.73rem;letter-spacing:.13em;text-transform:uppercase;
+}
+#gallery .gallery-grid[data-active-category="discord-themes"] .discord-design-pair .art-card__media {
+  height:auto!important; aspect-ratio:16/9; overflow:hidden; background:#080709; border-radius:8px;
+}
+#gallery .gallery-grid[data-active-category="discord-themes"] .discord-design-pair .art-card__body{
+  min-height:0;padding:16px 0;gap:12px;border:0;background:transparent;display:grid;align-content:center;
+}
+#gallery .discord-design-pair .art-card__body h3 {color:#f5e4c6;font-size:clamp(1.3rem,2vw,1.95rem);margin:0;text-align:left;}
+#gallery .discord-design-pair .art-card__body .project-card__style {font-size:.92rem;color:#c1aca3;margin:0;}
+#gallery .discord-design-pair .discord-original-card {display:block;width:100%;border:1px solid #957344;border-radius:12px;padding:8px;cursor:pointer;background:#0b090d;color:#e4c990;text-align:left;}
+#gallery .discord-design-pair .discord-original-card .project-card__image {display:block;aspect-ratio:1672/941;width:100%;height:auto;object-fit:contain!important;border-radius:5px;}
+#gallery .discord-design-pair .discord-original-caption {display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 3px 1px;font-size:.72rem;}
+@media (min-width:760px) {
+  #gallery .gallery-grid[data-active-category="discord-themes"] .discord-design-pair:not([hidden]) {grid-template-columns:minmax(0,1.75fr) minmax(270px,1fr);}
+  #gallery .gallery-grid[data-active-category="discord-themes"] .discord-design-pair .art-card__body {padding:16px 0 16px 22px; border-left:1px solid #413325;}
+}

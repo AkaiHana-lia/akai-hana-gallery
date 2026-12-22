@@ -448,6 +448,7 @@
         : "This is Sakura in the Akai Hana Discord. Choose what goes in your background, and I’ll turn it into a theme that gives the chat room to breathe.",
       uses: es ? "Diseño no oficial para escritorio." : "Unofficial desktop theme.",
       tags: ["Discord", "Sakura"],
+      originalImage: {src: "./assets/images/gallery/sakura-original.webp", width:1672, height:941, alt: es ? "Fondo original de Sakura" : "Original Sakura wallpaper"},
       image: {
         src: "./assets/images/gallery/sakura-discord-full.webp", width: 1293, height: 708,
         alt: es ? "Captura del canal Chat de Akai Hana en Discord con flores de cerezo y luna rosa."
@@ -466,7 +467,7 @@
     gallery.items = [
       fitness, personalCover, brand, { ...worldCover, overviewHidden: true },
       ...personalProjects, discordCover, brandLogo,
-      ...(drake ? [{...drake, category: "Discord Themes", categoryId: "discord-themes", isCover: false}] : []), sakura,
+      ...(drake ? [{...drake, category: "Discord Themes", categoryId: "discord-themes", isCover: false, originalImage: {src: "./assets/images/gallery/golden-drake-original.webp", width:1672, height:941, alt: es ? "Fondo original de Golden Drake" : "Original Golden Drake wallpaper"}}] : []), sakura,
       ...gallery.items.filter(item => item.categoryId === "brand-design" && item.id !== "BD-003" && item.id !== "TD-006"),
       ...worldProjects
     ].filter(Boolean);
