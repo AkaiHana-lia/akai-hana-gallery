@@ -18,3 +18,7 @@
   height:auto;
   object-fit:contain;
 }
+
+/* The Discord collection is a single standard Personalizaciones card. */
+#gallery .gallery-grid[data-active-category="discord-themes"] {grid-template-columns:minmax(0,1fr);}
+#gallery [data-project-id="DC-THEMES"] .project-card__image {object-fit:contain!important;background:#141216;}

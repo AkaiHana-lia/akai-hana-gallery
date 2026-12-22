@@ -444,7 +444,7 @@ function renderGallery() {
     const displayTitle = item.isCover ? categoryLabel : item.title;
     const isFitnessCover = item.isCover && item.categoryId === "akaihana-fitness";
     const fitnessCta = locale === "es" ? "Ver la app en acción" : "See the app in action";
-    const cardCta = isFitnessCover ? fitnessCta : item.isCover ? dictionary.gallery.openCategory : dictionary.actions.viewProject;
+    const cardCta = isFitnessCover ? fitnessCta : (item.isCover || item.id === "DC-THEMES") ? dictionary.gallery.openCategory : dictionary.actions.viewProject;
     const family = item.familyId ? getCustomCreationFamily(item.familyId) : null;
     const familyOrder = family ? getCustomCreationFamilies().findIndex((entry) => entry.id === family.id) : -1;
     const isFamilyCover = Boolean(family && family.coverItemId === item.id);
@@ -468,11 +468,14 @@ function renderGallery() {
       className: "art-card__media project-card__media",
       attributes: {
         type: "button",
-        "aria-label": item.isCover ? `${cardCta}: ${displayTitle}` : interpolate(dictionary.accessibility.openHighRes, { title: item.title })
+        "aria-label": (item.isCover || item.id === "DC-THEMES") ? `${cardCta}: ${displayTitle}` : interpolate(dictionary.accessibility.openHighRes, { title: item.title })
       }
     });
     const openItem = () => {
-      if (activeFilter === "custom-creations" && !activeGalleryFamily && isFamilyCover) {
+      if (item.id === "DC-THEMES") {
+        openGalleryCategory("discord-themes");
+        mountPoints.galleryCategoryHeader?.querySelector("button")?.focus({ preventScroll: true });
+      } else if (activeFilter === "custom-creations" && !activeGalleryFamily && isFamilyCover) {
         openGalleryFamily(item.familyId);
       } else if (item.isCover && activeFilter === "all") {
         openGalleryCategory(item.categoryId);
@@ -1356,7 +1359,7 @@ function renderGalleryCategoryHeader(categoryId) {
     className: "gallery-category-header__back",
     text: family
       ? dictionary.gallery.customCreations?.back
-      : categoryId === "world-symbols"
+      : (categoryId === "world-symbols" || categoryId === "discord-themes")
         ? (locale === "es" ? "Volver a Personalizaciones" : "Back to Personalised Art")
         : dictionary.gallery.backToOverview,
     attributes: { type: "button" }
@@ -1366,7 +1369,7 @@ function renderGalleryCategoryHeader(categoryId) {
       activeGalleryFamily = null;
       setFilter("custom-creations");
       mountPoints.galleryCategoryHeader?.scrollIntoView({ behavior: "smooth", block: "start" });
-    } else if (categoryId === "world-symbols") {
+    } else if (categoryId === "world-symbols" || categoryId === "discord-themes") {
       openGalleryCategory("personalised-art");
       mountPoints.galleryCategoryHeader?.querySelector("button")?.focus({ preventScroll: true });
     } else {
@@ -1388,6 +1391,7 @@ function renderGalleryCategoryHeader(categoryId) {
     createElement("p", {
       text: family?.description
         || (categoryId === "custom-creations" ? dictionary.gallery.customCreations?.intro : "")
+        || (categoryId === "discord-themes" ? (locale === "es" ? "Dos ejemplos de Discord personalizado. Elige un tema para verlo a tamaño completo." : "Two custom Discord designs. Select a theme to see it full size.") : "")
         || cover?.shortDescription
         || cover?.description
         || ""
@@ -1427,7 +1431,7 @@ function getLightboxItems() {
       .filter((card) => !card.hidden)
       .map((card) => card.dataset.projectId)
   );
-  const visibleItems = dictionary.gallery.items.filter((item) => visibleProjectIds.has(item.id));
+  const visibleItems = dictionary.gallery.items.filter((item) => visibleProjectIds.has(item.id) && item.id !== "DC-THEMES");
   return visibleItems.length ? visibleItems : dictionary.gallery.items;
 }
 

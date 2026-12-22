@@ -393,9 +393,10 @@
       { id: "akaihana-fitness", label: "AKAIHANA FITNESS" },
       { id: "personalised-art", label: customLabel },
       { id: "brand-design", label: "Brand Design" },
-      { id: "world-symbols", label: text.worldLabel }
+      { id: "world-symbols", label: text.worldLabel },
+      { id: "discord-themes", label: "Discord Themes" }
     ];
-    const examples = ["TD-003", "IL-002", "IL-001", "WP-001"];
+    const examples = ["TD-003", "IL-002", "IL-001"];
     const personalCoverArt = gallery.items.find(item => item.id === "WP-000");
     const brand = gallery.items.find(item => item.id === "TD-006");
     if (brand) {
@@ -436,7 +437,7 @@
       return project;
     });
     const sakura = {
-      id: "WP-SAKURA", title: "Sakura", category: customLabel, categoryId: "personalised-art",
+      id: "WP-SAKURA", title: "Sakura", category: "Discord Themes", categoryId: "discord-themes",
       layout: "feature", collectionLabel: es ? "Tema personalizado para Discord" : "Custom Discord theme",
       style: es ? "Flores de cerezo y luna rosa" : "Cherry blossoms and a pink moon",
       shortDescription: es
@@ -453,10 +454,19 @@
                 : "Screenshot of Akai Hana’s Chat channel in Discord with cherry blossoms and a pink moon."
       }
     };
+    const drake = gallery.items.find(item => item.id === "WP-001");
+    const discordCover = {
+      id: "DC-THEMES", title: "Discord Themes", category: customLabel, categoryId: "personalised-art",
+      layout: "standard", style: es ? "Temas personalizados" : "Custom themes",
+      shortDescription: es ? "Explora Golden Drake y Sakura." : "Explore Golden Drake and Sakura.",
+      description: es ? "Elige tu propio fondo para Discord." : "Choose your own Discord background.",
+      tags: ["Discord"], image: {...(drake?.image || sakura.image)}
+    };
     const fitness = gallery.items.find(item => item.id === "AF-000");
     gallery.items = [
       fitness, personalCover, brand, { ...worldCover, overviewHidden: true },
-      ...personalProjects, sakura, brandLogo,
+      ...personalProjects, discordCover, brandLogo,
+      ...(drake ? [{...drake, category: "Discord Themes", categoryId: "discord-themes", isCover: false}] : []), sakura,
       ...gallery.items.filter(item => item.categoryId === "brand-design" && item.id !== "BD-003" && item.id !== "TD-006"),
       ...worldProjects
     ].filter(Boolean);
