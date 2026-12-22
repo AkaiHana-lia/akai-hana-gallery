@@ -8,7 +8,7 @@
   #gallery .gallery-grid .art-card:is([data-project-id="WP-001"], [data-project-id="WP-SAKURA"]):not([hidden]) {grid-template-columns:minmax(0, 3.2fr) minmax(230px, 1fr);align-items:center;}
 }
 
-#gallery [data-project-id="WP-SAKURA"] .art-card__figure {aspect-ratio:907/708;}
+#gallery [data-project-id="WP-SAKURA"] .art-card__figure {aspect-ratio:1293/708;}
 .lightbox .lightbox__figure--discord-theme {
   display:grid;
   place-items:center;

@@ -448,7 +448,7 @@
       uses: es ? "Diseño no oficial para escritorio." : "Unofficial desktop theme.",
       tags: ["Discord", "Sakura"],
       image: {
-        src: "./assets/images/gallery/sakura-discord.webp", width: 907, height: 708,
+        src: "./assets/images/gallery/sakura-discord-full.webp", width: 1293, height: 708,
         alt: es ? "Captura del canal Chat de Akai Hana en Discord con flores de cerezo y luna rosa."
                 : "Screenshot of Akai Hana’s Chat channel in Discord with cherry blossoms and a pink moon."
       }
