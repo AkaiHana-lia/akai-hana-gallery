@@ -48,3 +48,7 @@
   #gallery .gallery-grid[data-active-category="discord-themes"] .discord-design-pair:not([hidden]) {grid-template-columns:minmax(0,1.75fr) minmax(270px,1fr);}
   #gallery .gallery-grid[data-active-category="discord-themes"] .discord-design-pair .art-card__body {padding:16px 0 16px 22px; border-left:1px solid #413325;}
 }
+
+#gallery .gallery-grid[data-active-category="discord-themes"] .discord-design-pair .art-card__body h3 {order:0;}
+#gallery .gallery-grid[data-active-category="discord-themes"] .discord-design-pair .art-card__body .project-card__style {order:1;}
+#gallery .gallery-grid[data-active-category="discord-themes"] .discord-design-pair .discord-original-card {order:2;}
