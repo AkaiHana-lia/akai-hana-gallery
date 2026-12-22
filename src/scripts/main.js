@@ -1476,6 +1476,7 @@ function renderLightbox(item) {
   const comparisonFigure = lightboxImage?.closest(".lightbox__figure");
   comparisonFigure?.querySelector("[data-tattoo-comparison]")?.remove();
   comparisonFigure?.classList.toggle("lightbox__figure--tattoo-comparison", item.id === "TD-003");
+  comparisonFigure?.classList.toggle("lightbox__figure--discord-theme", ["WP-001", "WP-SAKURA"].includes(item.id));
   if (item.id === "TD-003" && comparisonFigure) {
     const es = locale === "es";
     const comparison = createElement("div", {

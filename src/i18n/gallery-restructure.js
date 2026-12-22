@@ -435,10 +435,28 @@
       }
       return project;
     });
+    const sakura = {
+      id: "WP-SAKURA", title: "Sakura", category: customLabel, categoryId: "personalised-art",
+      layout: "feature", collectionLabel: es ? "Tema personalizado para Discord" : "Custom Discord theme",
+      style: es ? "Flores de cerezo y luna rosa" : "Cherry blossoms and a pink moon",
+      shortDescription: es
+        ? "Flores de cerezo y una luna rosa enmarcan el chat de Akai Hana."
+        : "Cherry blossoms and a pink moon frame the Akai Hana chat.",
+      description: es
+        ? "Así se ve Sakura en el Discord de Akai Hana. Tú eliges qué quieres ver de fondo y yo lo convierto en un tema que deje respirar el chat."
+        : "This is Sakura in the Akai Hana Discord. Choose what goes in your background, and I’ll turn it into a theme that gives the chat room to breathe.",
+      uses: es ? "Diseño no oficial para escritorio." : "Unofficial desktop theme.",
+      tags: ["Discord", "Sakura"],
+      image: {
+        src: "./assets/images/gallery/sakura-discord.webp", width: 907, height: 708,
+        alt: es ? "Captura del canal Chat de Akai Hana en Discord con flores de cerezo y luna rosa."
+                : "Screenshot of Akai Hana’s Chat channel in Discord with cherry blossoms and a pink moon."
+      }
+    };
     const fitness = gallery.items.find(item => item.id === "AF-000");
     gallery.items = [
       fitness, personalCover, brand, { ...worldCover, overviewHidden: true },
-      ...personalProjects, brandLogo,
+      ...personalProjects, sakura, brandLogo,
       ...gallery.items.filter(item => item.categoryId === "brand-design" && item.id !== "BD-003" && item.id !== "TD-006"),
       ...worldProjects
     ].filter(Boolean);
