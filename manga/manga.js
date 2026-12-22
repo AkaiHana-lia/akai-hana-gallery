@@ -1776,6 +1776,489 @@
       ]
     }
   ]
+},
+    7:{
+  "title": {
+    "es": "Lo que guarda la casa",
+    "en": "What the House Keeps"
+  },
+  "heading": {
+    "es": "Capítulo 7 · Lo que guarda la casa",
+    "en": "Chapter 7 · What the House Keeps"
+  },
+  "lead": {
+    "es": "",
+    "en": ""
+  },
+  "meta": {
+    "es": "7 páginas · ES / EN",
+    "en": "7 pages · ES / EN"
+  },
+  "cover": "./chapter7/cover.webp",
+  "alt": {
+    "es": "Akai, Kuno, Ren y Yui junto al estanque de koi",
+    "en": "Akai, Kuno, Ren and Yui by the koi pond"
+  },
+  "pages": [
+    {
+      "title": {
+        "es": "Un poco más",
+        "en": "A Little Longer"
+      },
+      "panels": [
+        {
+          "y": 0,
+          "end": 1536,
+          "alt": {
+            "es": "La familia en casa de la Plateada",
+            "en": "The group in the Silver Woman’s home"
+          },
+          "before": [
+            {
+              "es": "Aún tenían el mapa sobre la mesa. El barrio bajo les ofrecía una dirección, pero no sabían qué les esperaba al llegar.",
+              "en": "The map still lay on the table. The lower district gave them a direction, but they had no idea what awaited them there."
+            },
+            {
+              "es": "Akai miró alrededor. Hasta hacía poco, alguien había vivido allí. Había dejado alimentos en la despensa y notas entre las páginas de un cuaderno. La mujer que les había guiado por aquella ciudad había tenido una vida que ellos apenas conocían.",
+              "en": "Akai looked around. Until recently, someone had lived here. She had left food in the pantry and notes between the pages of a notebook. The woman who had guided them through the city had lived a life they barely knew."
+            }
+          ],
+          "after": [
+            {
+              "es": "Antes de salir, nos queda el jardín y las dependencias del fondo.",
+              "en": "Before we leave, we still have the garden and the rooms at the back to explore.",
+              "who": "akai"
+            },
+            {
+              "es": "¿Crees que nos dejó algo más?",
+              "en": "Do you think she left us something else?",
+              "who": "nox"
+            },
+            {
+              "es": "Creo que todavía no sabemos a quién hemos perdido.",
+              "en": "I think we still don’t know who we’ve lost.",
+              "who": "akai"
+            },
+            {
+              "es": "Nox dobló el plano y asintió. La salida podía esperar unas horas. Los niños también necesitaban descansar.",
+              "en": "Nox folded the map and nodded. Leaving could wait a few hours. The children needed some rest, too."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "El jardín",
+        "en": "The Garden"
+      },
+      "panels": [
+        {
+          "y": 0,
+          "end": 1536,
+          "alt": {
+            "es": "Los niños, Rogo y los koi en el jardín",
+            "en": "The children, Rogo and koi in the garden"
+          },
+          "before": [
+            {
+              "es": "Al otro lado de una puerta encontraron un jardín que había sobrevivido al silencio de la ciudad.",
+              "en": "On the other side of a door, they found a garden that had survived the city’s silence."
+            },
+            {
+              "es": "Ren cruzó primero el pequeño puente. Al notar que una tabla se movía, se apartó y señaló dónde podía pisar Yui.",
+              "en": "Ren crossed the little bridge first. When a board shifted beneath his feet, he stepped aside and showed Yui where to tread."
+            }
+          ],
+          "after": [
+            {
+              "es": "¡Mira, ese koi parece llevar una corona!",
+              "en": "Look! That koi looks as though it’s wearing a crown!",
+              "who": "yui"
+            },
+            {
+              "es": "Primero mira dónde pisas.",
+              "en": "Look where you’re going first.",
+              "who": "ren"
+            },
+            {
+              "es": "Yui le hizo caso y después le señaló el pez de nuevo. Esta vez, Ren también sonrió.",
+              "en": "Yui listened, then pointed out the fish again. This time, Ren smiled too."
+            },
+            {
+              "es": "Rogo se inclinó sobre el estanque, fascinado por los colores. Una carpa dio un coletazo y salpicó a Nox.",
+              "en": "Rogo leaned over the pond, fascinated by its colours. A carp flicked its tail and splashed Nox."
+            },
+            {
+              "es": "¡Eso no ha sido culpa mía!",
+              "en": "That wasn’t my fault!",
+              "who": "rogo"
+            },
+            {
+              "es": "Qué alivio.",
+              "en": "What a relief.",
+              "who": "nox"
+            },
+            {
+              "es": "Por primera vez desde que habían llegado a la casa, los pequeños se rieron sin mirar hacia la puerta.",
+              "en": "For the first time since arriving at the house, the children laughed without looking towards the door."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Lo que cuesta aprender",
+        "en": "The Cost of Learning"
+      },
+      "panels": [
+        {
+          "y": 0,
+          "end": 1536,
+          "alt": {
+            "es": "Akai enseña su tatuaje de koi a los niños",
+            "en": "Akai shows the children her koi tattoo"
+          },
+          "before": [],
+          "after": [
+            {
+              "es": "¡Tienes uno de esos peces dibujado en la piel!",
+              "en": "You have one of those fish drawn on your skin!",
+              "who": "yui"
+            },
+            {
+              "es": "Akai sonrió y se sentó junto a ella.",
+              "en": "Akai smiled and sat beside her."
+            },
+            {
+              "es": "El koi me recuerda que, aunque la corriente vaya en tu contra, siempre puedes seguir adelante.",
+              "en": "The koi reminds me that even when the current is against you, you can still keep going.",
+              "who": "akai"
+            },
+            {
+              "es": "¿Y las flores?",
+              "en": "And the flowers?",
+              "who": "ren"
+            },
+            {
+              "es": "Me demuestran que incluso después del invierno podemos volver a florecer.",
+              "en": "They show me that even after winter, we can bloom again.",
+              "who": "akai"
+            },
+            {
+              "es": "Ren observó entonces su katana.",
+              "en": "Ren then looked at her katana."
+            },
+            {
+              "es": "¿Quién te enseñó a luchar?",
+              "en": "Who taught you to fight?",
+              "who": "ren"
+            },
+            {
+              "es": "Alguien a quien jamás habrías imaginado empuñando una espada. Era tremendamente exigente. En invierno repetíamos el mismo movimiento hasta que me temblaban los brazos. Y al día siguiente, otra vez.",
+              "en": "Someone you’d never imagine wielding a sword. They were incredibly demanding. In winter, we practised the same movement until my arms shook. And the next day, we did it all over again.",
+              "who": "akai"
+            }
+          ]
+        },
+        {
+          "y": 0,
+          "end": 1536,
+          "art": "./chapter7/3-flashback.webp",
+          "alt": {
+            "es": "Akai entrenando en el invierno",
+            "en": "Akai training in winter"
+          },
+          "before": [],
+          "after": [
+            {
+              "es": "Aunque debo admitir que yo tampoco era una alumna fácil.",
+              "en": "Though I have to admit, I wasn’t an easy pupil either.",
+              "who": "akai"
+            },
+            {
+              "es": "Ren miró las manos de Akai como si acabara de descubrir que no siempre habían sabido empuñar una espada.",
+              "en": "Ren looked at Akai’s hands as though he had only just realised that they hadn’t always known how to wield a sword."
+            },
+            {
+              "es": "Eso último no me sorprende.",
+              "en": "That last part doesn’t surprise me.",
+              "who": "nox"
+            },
+            {
+              "es": "Akai le lanzó una mirada desafiante.",
+              "en": "Akai gave him a challenging look."
+            },
+            {
+              "es": "¿Quieres comprobar lo buena alumna que fui?",
+              "en": "Want to find out what a good pupil I was?",
+              "who": "akai"
+            },
+            {
+              "es": "Nox sonrió.",
+              "en": "Nox smiled."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Rogo",
+        "en": "Rogo"
+      },
+      "panels": [
+        {
+          "y": 0,
+          "end": 1536,
+          "alt": {
+            "es": "Nox recuerda el primer encuentro con Rogo",
+            "en": "Nox remembers first hearing Rogo"
+          },
+          "before": [
+            {
+              "es": "Yui miró al dragoncito y después a Nox.",
+              "en": "Yui looked at the little dragon, then at Nox."
+            }
+          ],
+          "after": [
+            {
+              "es": "¿Y cómo se llama?",
+              "en": "And what’s his name?",
+              "who": "yui"
+            },
+            {
+              "es": "Rogo.",
+              "en": "Rogo.",
+              "who": "nox"
+            },
+            {
+              "es": "¿Siempre ha estado contigo?",
+              "en": "Has he always been with you?",
+              "who": "ren"
+            },
+            {
+              "es": "Nox se quedó mirando el agua.",
+              "en": "Nox gazed at the water."
+            },
+            {
+              "es": "La primera vez que oí su voz, estaba solo en el valle del norte. Había encendido una hoguera. De repente, alguien me dijo: «Se te está quemando la bota».",
+              "en": "The first time I heard his voice, I was alone in the northern valley. I’d lit a fire. All of a sudden, someone said, “Your boot’s burning.”",
+              "who": "nox"
+            },
+            {
+              "es": "¡Y todavía no ha aprendido a escucharme!",
+              "en": "And he still hasn’t learnt to listen to me!",
+              "who": "rogo"
+            },
+            {
+              "es": "Aprendí a apreciar tus silencios.",
+              "en": "I’ve learnt to appreciate your silences.",
+              "who": "nox"
+            },
+            {
+              "es": "Rogo abrió mucho los ojos, indignado. Yui se echó a reír.",
+              "en": "Rogo’s eyes widened in outrage. Yui burst out laughing."
+            },
+            {
+              "es": "No había nadie más en el valle aquella noche. Nox recordaba con absoluta claridad lo extraño que le había resultado oír otra voz junto al fuego.",
+              "en": "There had been no one else in the valley that night. Nox remembered exactly how strange it had felt to hear another voice beside the fire."
+            },
+            {
+              "es": "Rogo se acomodó junto a Nox. Bajo aquella complicidad había una intimidad que ninguno de los niños había imaginado.",
+              "en": "Rogo settled beside Nox. Beneath their banter was a closeness neither child had imagined."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Lo que escondía",
+        "en": "What She Hid"
+      },
+      "panels": [
+        {
+          "y": 0,
+          "end": 1536,
+          "alt": {
+            "es": "Kuno y los niños descubren un escondite",
+            "en": "Kuno and the children discover a hiding place"
+          },
+          "before": [
+            {
+              "es": "Kuno llevaba un rato olfateando junto a una puerta estrecha del jardín. Entró y se detuvo frente a un estante cubierto de polvo.",
+              "en": "Kuno had been sniffing around a narrow door in the garden for some time. He went inside and stopped in front of a dusty shelf."
+            },
+            {
+              "es": "Ren se agachó. Debajo había un panel de madera ligeramente separado de los demás.",
+              "en": "Ren crouched. Beneath it, one wooden panel stood slightly apart from the others."
+            }
+          ],
+          "after": [
+            {
+              "es": "Esto no encaja.",
+              "en": "This doesn’t fit.",
+              "who": "ren"
+            },
+            {
+              "es": "Yui le sujetó el panel mientras él lo levantaba. Dentro encontraron un retrato envuelto con cuidado y, entre el marco y su respaldo, un papel doblado.",
+              "en": "Yui held the panel while he lifted it. Inside they found a carefully wrapped portrait and, between the frame and its backing, a folded sheet of paper."
+            },
+            {
+              "es": "¿Por qué querría alguien esconder un cuadro?",
+              "en": "Why would someone want to hide a painting?",
+              "who": "yui"
+            },
+            {
+              "es": "Ren no supo qué responder. Llevó ambos objetos al pabellón, donde los esperaban Akai y Nox.",
+              "en": "Ren had no answer. He carried both objects to the pavilion, where Akai and Nox were waiting."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "El desconocido",
+        "en": "The Unknown Man"
+      },
+      "panels": [
+        {
+          "y": 0,
+          "end": 1536,
+          "alt": {
+            "es": "El retrato y el plano oculto",
+            "en": "The portrait and the hidden map"
+          },
+          "before": [
+            {
+              "es": "En el retrato, varias personas posaban junto a una escalinata. Akai no reconoció ninguna de sus caras. Sin embargo, al detenerse en uno de los hombres, sintió el mismo desasosiego que la había acompañado en el santuario.",
+              "en": "In the portrait, several people posed beside a flight of steps. Akai recognised none of their faces. But when her gaze settled on one of the men, she felt the same unease that had accompanied her in the shrine."
+            }
+          ],
+          "after": [
+            {
+              "es": "No me gusta.",
+              "en": "I don’t like it.",
+              "who": "akai"
+            },
+            {
+              "es": "¿El cuadro?",
+              "en": "The painting?",
+              "who": "nox"
+            },
+            {
+              "es": "Él.",
+              "en": "Him.",
+              "who": "akai"
+            },
+            {
+              "es": "Nox volvió a observar al desconocido.",
+              "en": "Nox looked at the stranger again."
+            },
+            {
+              "es": "Curioso. Iba a decir exactamente lo mismo.",
+              "en": "Funny. I was about to say the very same thing.",
+              "who": "nox"
+            },
+            {
+              "es": "¿Lo conoces?",
+              "en": "Do you know him?",
+              "who": "akai"
+            },
+            {
+              "es": "No. Y eso es lo que me preocupa.",
+              "en": "No. And that’s what worries me.",
+              "who": "nox"
+            },
+            {
+              "es": "Ren desplegó el papel. Era un antiguo plano de las acequias que abastecían el jardín y las casas cercanas. Al compararlo con el mapa de la ciudad, encontraron una escalinata de servicio que desembocaba cerca del barrio bajo. Confirmaba la intuición de Nox: no hacía falta atravesar el puente cerrado.",
+              "en": "Ren unfolded the sheet. It was an old plan of the irrigation channels that supplied the garden and nearby houses. Comparing it with the city map, they found a service stairway that emerged near the lower district. It confirmed Nox’s hunch: they could avoid the closed bridge."
+            },
+            {
+              "es": "Por aquí. Podemos llegar por aquí.",
+              "en": "Here. We can get there this way.",
+              "who": "ren"
+            },
+            {
+              "es": "Kuno permaneció inmóvil frente al retrato. Rogo no hizo ningún comentario.",
+              "en": "Kuno remained motionless before the portrait. Rogo made no comment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Fuera del refugio",
+        "en": "Beyond the Shelter"
+      },
+      "panels": [
+        {
+          "y": 0,
+          "end": 1536,
+          "alt": {
+            "es": "El grupo abandona la casa",
+            "en": "The group leaves the house"
+          },
+          "before": [
+            {
+              "es": "Antes de abrir la puerta, Nox miró al dragoncito. Fuera de la casa no podían saber qué peligro les esperaba.",
+              "en": "Before opening the door, Nox looked at the little dragon. Beyond the house, they had no way of knowing what dangers awaited them."
+            },
+            {
+              "es": "Mejor quédate cerca.",
+              "en": "Best stay close.",
+              "who": "nox"
+            },
+            {
+              "es": "¿Vas a volver?",
+              "en": "Will you come back?",
+              "who": "yui"
+            },
+            {
+              "es": "¡¿Y perderme la próxima comida?!",
+              "en": "And miss the next meal?!",
+              "who": "rogo"
+            },
+            {
+              "es": "Rogo se despidió de los pequeños. Yui extendió la mano, pero él se adelantó, rozando suavemente sus dedos con el hocico.",
+              "en": "Rogo said goodbye to the children. Yui held out her hand, but he moved first, gently brushing her fingers with his snout."
+            },
+            {
+              "es": "Luego regresó al pecho de Nox. La figura del dragón volvió a marcarse sobre su piel.",
+              "en": "Then he returned to Nox’s chest. The image of the dragon appeared on his skin once more."
+            },
+            {
+              "es": "Nox apoyó la mano sobre ella un instante.",
+              "en": "Nox rested his hand over it for a moment."
+            }
+          ],
+          "after": [
+            {
+              "es": "Akai guardó el plano junto al cuaderno de la Plateada. Ahora sabían por dónde empezar, aunque desconocían qué relación guardaba aquel retrato con la mujer que los había llevado hasta allí.",
+              "en": "Akai tucked the plan away with the Silver Woman’s notebook. Now they knew where to begin, although they had no idea how the portrait was connected to the woman who had led them here."
+            },
+            {
+              "es": "Vamos. Y esta vez, que nadie se adelante.",
+              "en": "Come on. And this time, no one goes on ahead.",
+              "who": "akai"
+            },
+            {
+              "es": "Kuno cruzó el umbral.",
+              "en": "Kuno crossed the threshold."
+            },
+            {
+              "es": "Al otro lado, la ciudad seguía esperando.",
+              "en": "Beyond it, the city was still waiting."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
   };
   const cover = document.querySelector('#cover');
@@ -1787,7 +2270,7 @@
   const status = document.querySelector('#status');
   const pageError = document.querySelector('#page-error');
   const loaded = new Map();
-  const labels={dragon:B('Dragoncito','Little dragon'),akaiThought:B('Akai (para sí)','Akai (to herself)'),akai:B('Akai','Akai'),nox:B('Nox','Nox'),stranger:B('Desconocido','Stranger'),voice:B('Voz desconocida','Unknown voice'),silver:B('Mujer plateada','Silver-haired woman'),boy:B('Muchacho','Boy'),girl:B('Niña','Girl'),ren:B('Ren','Ren'),yui:B('Yui','Yui'),noxQuiet:B('Nox (en voz baja)','Nox (quietly)')};
+  const labels={rogo:B('Rogo','Rogo'),dragon:B('Dragoncito','Little dragon'),akaiThought:B('Akai (para sí)','Akai (to herself)'),akai:B('Akai','Akai'),nox:B('Nox','Nox'),stranger:B('Desconocido','Stranger'),voice:B('Voz desconocida','Unknown voice'),silver:B('Mujer plateada','Silver-haired woman'),boy:B('Muchacho','Boy'),girl:B('Niña','Girl'),ren:B('Ren','Ren'),yui:B('Yui','Yui'),noxQuiet:B('Nox (en voz baja)','Nox (quietly)')};
   let locale = new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'es';
   const chapterIds=Object.keys(chapters).map(Number).sort((a,b)=>a-b);
   const latestChapter=chapterIds.at(-1), stamp='akaihana:ultima-portada';
@@ -1827,7 +2310,7 @@
         narr=null;
         if(!speech){speech=document.createElement('div');speech.className='speech-group';container.append(speech)}
         const bubble=document.createElement('div');
-        bubble.className='speech '+(['stranger','noxQuiet'].includes(item.who)?'nox':item.who==='ren'?'boy':item.who==='yui'?'girl':item.who==='dragon'?'boy':item.who==='akaiThought'?'akai':item.who);
+        bubble.className='speech '+(['stranger','noxQuiet'].includes(item.who)?'nox':item.who==='ren'?'boy':item.who==='yui'?'girl':['dragon','rogo'].includes(item.who)?'boy':item.who==='akaiThought'?'akai':item.who);
         const label=document.createElement('span');label.className='speaker';localized(label,labels[item.who]);
         const text=document.createElement('p');localized(text,item);bubble.append(label,text);speech.append(bubble);
       }else{
@@ -1850,7 +2333,7 @@
       const height=data.end-data.y;
       art.style.aspectRatio='1024 / '+height;
       const image=document.createElement('img');image.width=1024;image.height=1536;
-      image.src=full(c,p);image.style.top=(-data.y/height*100)+'%';
+      image.src=data.art||full(c,p);image.style.top=(-data.y/height*100)+'%';
       image.dataset.altEs=data.alt.es;image.dataset.altEn=data.alt.en;image.alt=data.alt[locale];
       image.addEventListener('error',()=>{if(readRoute().c===c&&pageFromHash()===p)pageError.hidden=false});
       art.append(image);section.append(art);
@@ -1878,7 +2361,7 @@
   function render(){
     const {c,p}=readRoute(),en=locale==='en',pageLabel=en?'Page':'Página',route=c+':'+p;
     chapter=c;const active=chapters[c];pages=active.pages;
-    document.body.dataset.readerEdition=c===6?'illustrated':'';
+    document.body.dataset.readerEdition=(c===6||c===7)?'illustrated':'';
     last=c;try {localStorage.setItem(stamp,String(c));} catch {}
     picker.setAttribute('aria-label',en?'Chapters':'Capítulos');
     cover.hidden=Boolean(p);reader.hidden=!p;
