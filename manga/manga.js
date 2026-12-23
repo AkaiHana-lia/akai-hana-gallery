@@ -2259,6 +2259,345 @@
       ]
     }
   ]
+},
+    8:{
+  "title": {
+    "es": "Los que esperaban",
+    "en": "Those Who Waited"
+  },
+  "heading": {
+    "es": "Capítulo 8 · Los que esperaban",
+    "en": "Chapter 8 · Those Who Waited"
+  },
+  "lead": {
+    "es": "",
+    "en": ""
+  },
+  "meta": {
+    "es": "7 páginas · ES / EN",
+    "en": "7 pages · ES / EN"
+  },
+  "cover": "./chapter8/cover.webp",
+  "alt": {
+    "es": "Ren, Yui y Kuno junto a la acequia",
+    "en": "Ren, Yui and Kuno alongside the channel"
+  },
+  "pages": [
+    {
+      "title": {
+        "es": "La ruta",
+        "en": "The route"
+      },
+      "panels": [
+        {
+          "y": 0,
+          "end": 1536,
+          "alt": {
+            "es": "Nox guía al grupo junto a la acequia.",
+            "en": "Nox leads the group alongside the channel."
+          },
+          "before": [
+            {
+              "es": "El puente no era el único camino hacia el barrio bajo. El agua había encontrado otro mucho antes que ellos. Y la Plateada lo había dejado dibujado.",
+              "en": "The bridge was not the only way into the lower district. Water had found another long before they had, and the Silver Woman had left it drawn on a map."
+            }
+          ],
+          "after": [
+            {
+              "es": "Por aquí. Si seguimos la acequia, llegaremos a la escalinata de servicio.",
+              "en": "This way. If we follow the channel, we'll reach the service stairway.",
+              "who": "nox"
+            },
+            {
+              "es": "Sí, está justo al otro lado del puente.",
+              "en": "Yes, it's just on the other side of the bridge.",
+              "who": "ren"
+            },
+            {
+              "es": "La Plateada esperaba gente de ese barrio. Si alguien sabe quién la mató, quizá esté allí.",
+              "en": "The Silver Woman was expecting people from that district. If anyone knows who killed her, they might be there.",
+              "who": "nox"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Una ciudad que respira",
+        "en": "A city that breathes"
+      },
+      "panels": [
+        {
+          "y": 0,
+          "end": 1536,
+          "alt": {
+            "es": "Yui, el paño y el reflejo en el agua.",
+            "en": "Yui, the cloth and the reflection in the water."
+          },
+          "before": [
+            {
+              "es": "Habían visto demasiadas puertas cerradas como para esperar que alguien las abriera. Pero Yui dejó de mirar las puertas y empezó a mirar todo lo demás.",
+              "en": "They had seen too many closed doors to expect anyone to open them. But Yui stopped looking at the doors and started looking at everything else."
+            }
+          ],
+          "after": [
+            {
+              "es": "Eso no lleva ahí siglos, ¿verdad?",
+              "en": "That hasn't been there for centuries, has it?",
+              "who": "yui"
+            },
+            {
+              "es": "Entre los reflejos de la acequia, una figura pareció llevarse un dedo a los labios. Cuando Nox levantó la vista, solo encontró una contraventana cerrada.",
+              "en": "Among the reflections in the channel, a figure seemed to raise a finger to its lips. When Nox looked up, all he saw was a closed shutter."
+            },
+            {
+              "es": "Como aquella vez en el agua…",
+              "en": "Just like that time in the water…",
+              "who": "nox"
+            },
+            {
+              "es": "No sabemos qué significa. Sigamos juntos.",
+              "en": "We don't know what it means. Let's stay together.",
+              "who": "akai"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Lo que no pudo hacer",
+        "en": "What she couldn't do"
+      },
+      "panels": [
+        {
+          "y": 0,
+          "end": 1536,
+          "alt": {
+            "es": "Akai confía a Nox el recuerdo de su amiga.",
+            "en": "Akai confides in Nox about her friend."
+          },
+          "before": [
+            {
+              "es": "A Akai no le asustaba la posibilidad de tener que luchar. Le asustaba haber llegado tarde una vez más.",
+              "en": "Akai wasn't afraid of having to fight. She was afraid of being too late again."
+            }
+          ],
+          "after": [
+            {
+              "es": "Desde que salimos de la casa apenas has dicho nada.",
+              "en": "You've hardly said anything since we left the house.",
+              "who": "nox"
+            },
+            {
+              "es": "Hace tiempo perdí a una amiga. Por mucho que entrenara, no pude salvarla.",
+              "en": "I lost a friend a long time ago. No matter how hard I'd trained, I couldn't save her.",
+              "who": "akai"
+            },
+            {
+              "es": "Akai…",
+              "en": "Akai…",
+              "who": "nox"
+            },
+            {
+              "es": "Y ahora ni siquiera sé el nombre de la mujer que acabamos de perder.",
+              "en": "And now I don't even know the name of the woman we've just lost.",
+              "who": "akai"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "No dejar a nadie atrás",
+        "en": "Leaving no one behind"
+      },
+      "panels": [
+        {
+          "y": 0,
+          "end": 1536,
+          "alt": {
+            "es": "Kuno da un pequeño empujón a Ren y Yui sonríe.",
+            "en": "Kuno gently nudges Ren and Yui smiles."
+          },
+          "before": [
+            {
+              "es": "El canal se estrechó hasta obligarlos a pasar de uno en uno. Nox les indicó por dónde cruzar. Ren pasó con cuidado y se quedó esperando a su hermana. Kuno tampoco se movió hasta que los dos estuvieron juntos.",
+              "en": "The channel narrowed until they had to cross one at a time. Nox showed them the way across. Ren crossed carefully and stayed to wait for his sister. Kuno did not move either until the two were together."
+            }
+          ],
+          "after": [
+            {
+              "es": "Cuando Yui se despertaba asustada por las noches, Kuno se tumbaba a su lado hasta que volvía a dormirse. Después se quedaba vigilando la puerta.",
+              "en": "When Yui woke up frightened at night, Kuno would lie beside her until she fell asleep again. Then he'd stay by the door, keeping watch.",
+              "who": "ren"
+            },
+            {
+              "es": "¡Y también te cuidaba a ti!",
+              "en": "And he looked after you too!",
+              "who": "yui"
+            },
+            {
+              "es": "Ya… pero yo no tenía miedo.",
+              "en": "Yeah… but I wasn't scared.",
+              "who": "ren"
+            },
+            {
+              "es": "Kuno le dio un pequeño empujón con el hocico. Ren sonrió.",
+              "en": "Kuno gave him a gentle nudge with his nose. Ren smiled."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "El barrio bajo",
+        "en": "The lower district"
+      },
+      "panels": [
+        {
+          "y": 0,
+          "end": 1536,
+          "alt": {
+            "es": "El grupo ve una contraventana cerrarse en el barrio bajo.",
+            "en": "The group sees a shutter closing in the lower district."
+          },
+          "before": [
+            {
+              "es": "Al llegar al barrio, una contraventana se cerró de golpe. Después, nada.",
+              "en": "As they reached the district, a shutter snapped shut. Then, nothing."
+            }
+          ],
+          "after": [
+            {
+              "es": "Esperad. Hay miedo aquí. No es el mío.",
+              "en": "Wait. There's fear here. It's not mine.",
+              "who": "akai"
+            },
+            {
+              "es": "¿Nos están viendo?",
+              "en": "Are they watching us?",
+              "who": "nox"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "La voz",
+        "en": "The voice"
+      },
+      "panels": [
+        {
+          "y": 0,
+          "end": 1536,
+          "alt": {
+            "es": "Kuno ante la puerta cerrada, acompañado por el grupo.",
+            "en": "Kuno waits by the closed door, with the group."
+          },
+          "before": [
+            {
+              "es": "Kuno se sentó ante una de las puertas. Akai apartó la mano de la empuñadura y dio un paso atrás. No pensaba entrar por la fuerza.",
+              "en": "Kuno sat before one of the doors. Akai moved her hand away from the hilt and stepped back. She had no intention of forcing her way in."
+            }
+          ],
+          "after": [
+            {
+              "es": "¿De dónde venís?",
+              "en": "Where have you come from?",
+              "who": "voice",
+              "speaker": {
+                "es": "Voz",
+                "en": "Voice"
+              }
+            },
+            {
+              "es": "De la casa del jardín.",
+              "en": "The house with the garden.",
+              "who": "nox"
+            },
+            {
+              "es": "Silencio.",
+              "en": "Silence."
+            },
+            {
+              "es": "¿Dónde está ella?",
+              "en": "Where is she?",
+              "who": "voice",
+              "speaker": {
+                "es": "Voz",
+                "en": "Voice"
+              }
+            },
+            {
+              "es": "¿La Plateada?",
+              "en": "The Silver Woman?",
+              "who": "yui"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Los que esperaban",
+        "en": "Those who waited"
+      },
+      "panels": [
+        {
+          "y": 0,
+          "end": 1536,
+          "alt": {
+            "es": "Una puerta entreabierta deja pasar la luz.",
+            "en": "Warm light spills through a partly open door."
+          },
+          "before": [
+            {
+              "es": "Akai buscó las palabras y comprendió que no había ninguna que pudiera hacer aquello más fácil.",
+              "en": "Akai searched for the words and realised there were none that could make this any easier."
+            }
+          ],
+          "after": [
+            {
+              "es": "Lo siento. No volverá.",
+              "en": "I'm sorry. She won't be coming back.",
+              "who": "akai"
+            },
+            {
+              "es": "Pero… era ella quien nos traía lo que necesitábamos.",
+              "en": "But… she was the one who brought us what we needed.",
+              "who": "voice",
+              "speaker": {
+                "es": "Voz",
+                "en": "Voice"
+              }
+            },
+            {
+              "es": "La puerta se abrió un poco más.",
+              "en": "The door opened a little further."
+            },
+            {
+              "es": "Entrad. No podemos hablar de ella en la calle.",
+              "en": "Come inside. We can't talk about her out here.",
+              "who": "voice",
+              "speaker": {
+                "es": "Voz",
+                "en": "Voice"
+              }
+            },
+            {
+              "es": "La ciudad no estaba muerta. Había aprendido a esconder a los vivos.",
+              "en": "The city wasn't dead. It had learnt to hide the living."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
   };
   const cover = document.querySelector('#cover');
@@ -2311,7 +2650,7 @@
         if(!speech){speech=document.createElement('div');speech.className='speech-group';container.append(speech)}
         const bubble=document.createElement('div');
         bubble.className='speech '+(['stranger','noxQuiet'].includes(item.who)?'nox':item.who==='ren'?'boy':item.who==='yui'?'girl':['dragon','rogo'].includes(item.who)?'boy':item.who==='akaiThought'?'akai':item.who);
-        const label=document.createElement('span');label.className='speaker';localized(label,labels[item.who]);
+        const label=document.createElement('span');label.className='speaker';localized(label,item.speaker||labels[item.who]);
         const text=document.createElement('p');localized(text,item);bubble.append(label,text);speech.append(bubble);
       }else{
         speech=null;
@@ -2361,7 +2700,7 @@
   function render(){
     const {c,p}=readRoute(),en=locale==='en',pageLabel=en?'Page':'Página',route=c+':'+p;
     chapter=c;const active=chapters[c];pages=active.pages;
-    document.body.dataset.readerEdition=(c===6||c===7)?'illustrated':'';
+    document.body.dataset.readerEdition=(c===6||c===7||c===8)?'illustrated':'';
     last=c;try {localStorage.setItem(stamp,String(c));} catch {}
     picker.setAttribute('aria-label',en?'Chapters':'Capítulos');
     cover.hidden=Boolean(p);reader.hidden=!p;
