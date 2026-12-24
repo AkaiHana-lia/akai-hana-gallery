@@ -2598,6 +2598,406 @@
       ]
     }
   ]
+},
+    9:{
+  "title": {
+    "es": "La deuda de los vivos",
+    "en": "The Debt of the Living"
+  },
+  "pages": [
+    {
+      "title": {
+        "es": "Un lugar en la mesa",
+        "en": "A Place at the Table"
+      },
+      "panels": [
+        {
+          "y": 0,
+          "end": 1536,
+          "alt": {
+            "es": "El grupo entra en una sala de refugiados.",
+            "en": "The group enters the refugees’ room."
+          },
+          "before": [],
+          "after": [
+            {
+              "es": "Al otro lado de la puerta no había armas esperando, sino vidas que habían aprendido a sobrevivir juntas. Una mujer dejó una taza más sobre la mesa, como hacía cada vez que esperaba a la Plateada. Nadie se atrevió a retirarla.",
+              "en": "Beyond the door, no weapons lay in wait, only people who had learned to survive together. A woman set an extra cup on the table, as she always did when she was expecting the Silver Woman. No one dared take it away."
+            },
+            {
+              "es": "—Ella nunca dejaba a nadie fuera —dijo la mujer—. Vosotros tampoco os quedaréis fuera hoy.",
+              "en": "“She never left anyone outside,” the woman said. “And you won’t be left outside today either.”",
+              "who": "voice",
+              "speaker": {
+                "es": "Mujer",
+                "en": "Woman"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "El legado de la Plateada",
+        "en": "The Silver Woman’s Legacy"
+      },
+      "panels": [
+        {
+          "y": 0,
+          "end": 803,
+          "alt": {
+            "es": "La Plateada cruza la ciudad de noche.",
+            "en": "The Silver Woman walks through the city at night."
+          },
+          "before": [],
+          "after": [
+            {
+              "es": "«Cuando la ciudad quedó en silencio, ella fue la única que permaneció despierta. Recorrió sus calles durante mucho tiempo, hasta que encontró al primer despertado. Después llegaron otros. Algunos recordaban sus vidas perfectamente; otros solo querían volver a encontrar a sus familias.»",
+              "en": "“When the city fell silent, she was the only one who remained awake. She wandered its streets for a long time before finding the first person to awaken. Others followed. Some remembered their lives perfectly; others just wanted to find their families again.”"
+            }
+          ]
+        },
+        {
+          "y": 803,
+          "end": 1536,
+          "alt": {
+            "es": "La Plateada conversa con los refugiados.",
+            "en": "The Silver Woman speaks with survivors."
+          },
+          "before": [],
+          "after": [
+            {
+              "es": "—¿Y nunca intentó marcharse? —preguntó Nox.",
+              "en": "“Didn’t she ever try to leave?” Nox asked.",
+              "who": "nox"
+            },
+            {
+              "es": "—Pudo hacerlo. Pero cada vez que aparecía alguien más, decidía quedarse.",
+              "en": "“She could have. But every time someone else appeared, she chose to stay.”",
+              "who": "voice",
+              "speaker": {
+                "es": "Mujer",
+                "en": "Woman"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "El registro de los despertados",
+        "en": "The Register of the Awakened"
+      },
+      "panels": [
+        {
+          "y": 0,
+          "end": 872,
+          "alt": {
+            "es": "Nox y Akai examinan el registro.",
+            "en": "Nox and Akai examine the register."
+          },
+          "before": [],
+          "after": [
+            {
+              "es": "La Plateada había anotado los nombres, oficios, lugares donde aparecieron y los últimos recuerdos de cada persona. Nox comprendió que no todos habían perdido la memoria. Algunos, de hecho, recordaban demasiado bien.",
+              "en": "The Silver Woman had recorded each person’s name, occupation, where they had appeared, and their last memories. Nox realised that not everyone had lost their memory. Some, in fact, remembered all too well."
+            }
+          ]
+        },
+        {
+          "y": 872,
+          "end": 1536,
+          "alt": {
+            "es": "Dos vistas de la ciudad y sus canales.",
+            "en": "Two views of the city and its canals."
+          },
+          "before": [],
+          "after": [
+            {
+              "es": "—En esa calle había un canal. Pescaba allí desde niño —dijo el anciano.",
+              "en": "“There was a canal on that street. I’d fished there since I was a boy,” the old man said.",
+              "who": "voice",
+              "speaker": {
+                "es": "Anciano",
+                "en": "Elder"
+              }
+            },
+            {
+              "es": "—Imposible. Yo vivía al lado. Allí siempre hubo un jardín —respondió la mujer.",
+              "en": "“Impossible. I lived next door. There was always a garden there,” the woman replied.",
+              "who": "voice",
+              "speaker": {
+                "es": "Mujer",
+                "en": "Woman"
+              }
+            },
+            {
+              "es": "Nox comparó ambas anotaciones.",
+              "en": "Nox compared the two entries."
+            },
+            {
+              "es": "—Es el mismo lugar… pero no la misma ciudad.",
+              "en": "“It’s the same place… but not the same city.”",
+              "who": "nox"
+            },
+            {
+              "es": "Akai levantó la mirada.",
+              "en": "Akai looked up."
+            },
+            {
+              "es": "—¿Y si ninguno de los dos está equivocado?",
+              "en": "“What if neither of them is wrong?”",
+              "who": "akai"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Un lugar conocido",
+        "en": "A Familiar Place"
+      },
+      "panels": [
+        {
+          "y": 0,
+          "end": 768,
+          "alt": {
+            "es": "Yui se acerca a los niños sentados ante una mesa con pan.",
+            "en": "Yui approaches the children sitting at a table with bread."
+          },
+          "before": [],
+          "after": [
+            {
+              "es": "Un niño había apartado su trozo de pan para su hermana. Yui dejó junto a él el suyo.",
+              "en": "A boy had set aside his piece of bread for his sister. Yui placed her own beside it."
+            },
+            {
+              "es": "—Así tendréis uno cada uno.",
+              "en": "“That way, you’ll have one each.”",
+              "who": "yui"
+            },
+            {
+              "es": "Ren sonrió. Hacía tiempo que no veía a su hermana hablar con tanta tranquilidad.",
+              "en": "Ren smiled. It had been a long time since he’d heard his sister speak with such ease."
+            }
+          ]
+        },
+        {
+          "y": 768,
+          "end": 1536,
+          "alt": {
+            "es": "Kuno permanece ante un paso oscuro.",
+            "en": "Kuno stands by a dark passage."
+          },
+          "before": [],
+          "after": [
+            {
+              "es": "Mientras tanto, Kuno se detuvo frente a un corredor oscuro. No olfateaba buscando el camino. Permanecía inmóvil, como si supiera perfectamente qué había al otro lado.",
+              "en": "Meanwhile, Kuno stopped in front of a dark passage. He was not sniffing for a trail. He stood motionless, as though he knew exactly what lay on the other side."
+            },
+            {
+              "es": "—Yui… Nosotros nunca hemos estado aquí, ¿verdad?",
+              "en": "“Yui… We’ve never been here before, have we?”",
+              "who": "ren"
+            },
+            {
+              "es": "—Entonces, ¿cómo conoce Kuno este lugar?",
+              "en": "“Then how does Kuno know this place?”",
+              "who": "ren"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Los que aún faltan",
+        "en": "Those Still Missing"
+      },
+      "panels": [
+        {
+          "y": 0,
+          "end": 1536,
+          "alt": {
+            "es": "Akai observa los recuerdos que guarda una mujer.",
+            "en": "Akai examines memories kept by a woman."
+          },
+          "before": [],
+          "after": [
+            {
+              "es": "Al fondo del corredor encontraron una habitación repleta de pequeños objetos: juguetes, telas, peines y recuerdos. Cada uno llevaba una etiqueta. No eran tesoros, sino pertenencias de quienes todavía no habían regresado.",
+              "en": "At the end of the passage, they found a room full of small objects: toys, pieces of cloth, combs and keepsakes. Each bore a label. These were not treasures, but belongings of those who had yet to return."
+            },
+            {
+              "es": "—Ella guardaba lo que encontraba. No quería que nadie desapareciese dos veces —explicó la mujer, sosteniendo un caballo de madera.",
+              "en": "“She kept whatever she found. She didn’t want anyone to disappear twice,” the woman explained, holding a wooden horse.",
+              "who": "voice",
+              "speaker": {
+                "es": "Mujer",
+                "en": "Woman"
+              }
+            },
+            {
+              "es": "La luna de Akai se iluminó. El dolor de aquella mujer era profundo, pero bajo él seguía latiendo algo más: la esperanza.",
+              "en": "Akai’s crescent moon began to glow. The woman’s pain ran deep, but beneath it something else still stirred: hope."
+            },
+            {
+              "es": "—No sabemos qué les ocurrió. Pero no dejaremos de buscar respuestas.",
+              "en": "“We don’t know what happened to them. But we won’t stop looking for answers.”",
+              "who": "akai"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Dos caminos, una puerta",
+        "en": "Two Paths, One Door"
+      },
+      "panels": [
+        {
+          "y": 0,
+          "end": 989,
+          "alt": {
+            "es": "Nox y Ren examinan varios documentos.",
+            "en": "Nox and Ren examine several documents."
+          },
+          "before": [],
+          "after": [
+            {
+              "es": "Entre las anotaciones, Nox encontró dos testimonios de personas que habían despertado el mismo día, en lugares distintos de la ciudad. Ambos habían dibujado una puerta con el mismo símbolo tallado.",
+              "en": "Among the entries, Nox found two accounts from people who had awakened on the same day, in different parts of the city. Each had drawn a door bearing the same carved symbol."
+            }
+          ]
+        },
+        {
+          "y": 989,
+          "end": 1536,
+          "alt": {
+            "es": "Testimonios y plano antiguo.",
+            "en": "Written accounts and an old map."
+          },
+          "before": [],
+          "after": [
+            {
+              "es": "Ren desplegó el plano de las acequias.",
+              "en": "Ren unfolded the map of the waterways."
+            },
+            {
+              "es": "—Mira, Nox. Aquí y aquí… La Plateada había señalado los dos lugares y los había unido con un camino.",
+              "en": "“Look, Nox. Here and here… The Silver Woman marked both places and drew a path linking them.”",
+              "who": "ren"
+            },
+            {
+              "es": "Nox observó las marcas durante unos segundos.",
+              "en": "Nox studied the markings for a few seconds."
+            },
+            {
+              "es": "—Entonces no buscaba solamente a los desaparecidos. También intentaba descubrir cómo habían llegado hasta aquí.",
+              "en": "“So she wasn’t just looking for the missing. She was also trying to discover how they had ended up here.”",
+              "who": "nox"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Alguien los buscaba",
+        "en": "Someone Was Looking for Them"
+      },
+      "panels": [
+        {
+          "y": 0,
+          "end": 734,
+          "alt": {
+            "es": "Nox y la mujer discuten las anotaciones.",
+            "en": "Nox and the woman discuss the notes."
+          },
+          "before": [],
+          "after": [
+            {
+              "es": "La mujer contempló las anotaciones. Su expresión cambió.",
+              "en": "The woman studied the entries. Her expression changed."
+            },
+            {
+              "es": "—Hace unos días vino un desconocido. Preguntó por dos hermanos que viajaban acompañados de un huargo.",
+              "en": "“A stranger came here a few days ago. He asked about two siblings travelling with a dire wolf.”",
+              "who": "voice",
+              "speaker": {
+                "es": "Mujer",
+                "en": "Woman"
+              }
+            },
+            {
+              "es": "Nox dirigió la mirada hacia los niños y Akai.",
+              "en": "Nox looked towards the children and Akai."
+            },
+            {
+              "es": "—¿Conocía sus nombres?",
+              "en": "“Did he know their names?”",
+              "who": "nox"
+            },
+            {
+              "es": "—No los pronunció. Solo quería saber dónde habían aparecido.",
+              "en": "“He didn’t mention them. He only wanted to know where they had appeared.”",
+              "who": "voice",
+              "speaker": {
+                "es": "Mujer",
+                "en": "Woman"
+              }
+            }
+          ]
+        },
+        {
+          "y": 734,
+          "end": 1536,
+          "alt": {
+            "es": "Akai se arrodilla ante Yui con Ren y Kuno a su lado.",
+            "en": "Akai kneels before Yui with Ren and Kuno beside her."
+          },
+          "before": [],
+          "after": [
+            {
+              "es": "Ren posó la mano sobre el hombro de Yui. Akai se arrodilló para mirarla a los ojos. Kuno también dirigió su atención a ella.",
+              "en": "Ren rested his hand on Yui’s shoulder. Akai knelt to look her in the eyes. Kuno turned his attention to her as well."
+            },
+            {
+              "es": "—No estás sola, Yui.",
+              "en": "“You’re not alone, Yui.”",
+              "who": "akai"
+            },
+            {
+              "es": "Hasta entonces habían buscado respuestas. Ahora sabían que alguien los estaba buscando a ellos.",
+              "en": "Until then, they had been searching for answers. Now they knew someone was searching for them.",
+              "mark": "EMPHASIS"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "heading": {
+    "es": "Capítulo 9 · La deuda de los vivos",
+    "en": "Chapter 9 · The Debt of the Living"
+  },
+  "lead": {
+    "es": "",
+    "en": ""
+  },
+  "meta": {
+    "es": "7 páginas · 12 viñetas · ES / EN",
+    "en": "7 pages · 12 panels · ES / EN"
+  },
+  "cover": "./chapter9/cover.webp",
+  "alt": {
+    "es": "La Plateada sostiene una taza en la sala iluminada por faroles.",
+    "en": "The Silver Woman holds a cup in the lantern-lit room."
+  }
 }
   };
   const cover = document.querySelector('#cover');
@@ -2700,7 +3100,7 @@
   function render(){
     const {c,p}=readRoute(),en=locale==='en',pageLabel=en?'Page':'Página',route=c+':'+p;
     chapter=c;const active=chapters[c];pages=active.pages;
-    document.body.dataset.readerEdition=(c===6||c===7||c===8)?'illustrated':'';
+    document.body.dataset.readerEdition=(c===6||c===7||c===8||c===9)?'illustrated':'';
     last=c;try {localStorage.setItem(stamp,String(c));} catch {}
     picker.setAttribute('aria-label',en?'Chapters':'Capítulos');
     cover.hidden=Boolean(p);reader.hidden=!p;
