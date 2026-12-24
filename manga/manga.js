@@ -3073,6 +3073,21 @@
       art.style.aspectRatio='1024 / '+height;
       const image=document.createElement('img');image.width=1024;image.height=1536;
       image.src=data.art||full(c,p);image.style.top=(-data.y/height*100)+'%';
+      // Chapter 9 split pages use the same source art, clipped to their own panel.
+      // The illustrated reader uses static, full-height art for earlier chapters.
+      if(c===9&&height<1536){
+        art.classList.add('cap9-crop');
+        art.style.setProperty('aspect-ratio','1024 / '+height,'important');
+        art.style.overflow='hidden';
+        art.style.outline='1px solid #aa794d55';
+        image.style.position='absolute';
+        image.style.width='100%';
+        image.style.maxWidth='none';
+        image.style.maxHeight='none';
+        image.style.height='auto';
+        image.style.margin='0';
+        image.style.outline='none';
+      }
       image.dataset.altEs=data.alt.es;image.dataset.altEn=data.alt.en;image.alt=data.alt[locale];
       image.addEventListener('error',()=>{if(readRoute().c===c&&pageFromHash()===p)pageError.hidden=false});
       art.append(image);section.append(art);
