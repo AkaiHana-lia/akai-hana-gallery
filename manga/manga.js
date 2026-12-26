@@ -1106,12 +1106,50 @@
       panel(1009,1536,B("El emisario agotado conserva dos fragmentos, decide retirarse y Akai y Nox se miran sin hablar, fatigados e ilesos.","The exhausted emissary retains two shards, chooses to withdraw, and Akai and Nox exchange a silent look, tired but unhurt."),[],[])
     ]}
   ];
+
+  const chapterSix = [
+    {title:B("El silencio de la victoria","The Silence of Victory"),panels:[
+      panel(0,322,B("El santuario queda en silencio después del combate.","The sanctuary falls silent after the battle.")),
+      panel(328,824,B("Akai limpia su katana.","Akai cleans her katana."),[],[say("akai","Qué tipo más raro.","What a strange fellow."),say("nox","Nunca quiso matarnos.","He never meant to kill us."),say("akai","Pues podría haber avisado.","He could’ve said so.")]),
+      panel(831,1312,B("Nox sonríe.","Nox smiles."),[],[say("nox","¿Y habrías dejado que terminara de hablar?","Would you have let him finish talking?"),say("akai","No prometo nada.","No promises.")])
+    ]},
+    {title:B("Una ciudad que recuerda","A City That Remembers"),panels:[
+      panel(0,381,B("Akai y Nox exploran las calles de la ciudad.","Akai and Nox explore the city streets."),[B("En algún tiempo olvidado, aquellas calles habían estado llenas de vida.","In some forgotten time, those streets had been full of life.")]),
+      panel(386,798,B("Akai abre un compartimento oculto.","Akai opens a hidden compartment."),[],[say("nox","¿Cómo sabías que estaba ahí?","How did you know that was there?")]),
+      panel(805,1312,B("Dos cuencos con un koi y una luna.","Two bowls adorned with a koi and a moon."),[],[say("akai","No lo sabía.","I didn’t."),B("Akai no recordaba aquellas calles. Pero sus manos parecían haber estado allí antes.","Akai did not remember those streets. Yet her hands seemed to have been there before.")])
+    ]},
+    {title:B("El jardín de las promesas","The Garden of Promises"),panels:[
+      panel(0,547,B("El árbol ancestral y los cristales del jardín.","The ancient tree and the garden’s crystals.")),
+      panel(551,1312,B("Un cristal brilla sobre la mano de Akai.","A crystal glows above Akai’s hand."),[B("Los cristales guardaban algo más que luz. Al acercarse, Akai sintió la emoción de alguien a quien nunca había conocido.","The crystals held more than light. As Akai drew closer, she felt the emotion of someone she had never known.")],[say("voice","No tengas miedo. Volveré a buscarte.","Don’t be afraid. I’ll come back for you.")])
+    ]},
+    {title:B("Aquello que no debería regresar","What Should Not Return"),panels:[
+      panel(3,458,B("Akai y Nox sienten la resonancia.","Akai and Nox feel their resonance."),[],[say("akai","Alguien esperaba volver.","Someone hoped to return.")]),
+      panel(471,856,B("Las figuras del pasado regresan al jardín.","Figures from the past return to the garden.")),
+      panel(869,1309,B("Una flor blanca comienza a desvanecerse.","A white flower begins to disappear."),[B("Por un instante, el jardín recuperó las voces que había perdido. Pero mientras el pasado volvía, algo del presente empezaba a desaparecer.","For a moment, the garden regained the voices it had lost. But as the past returned, something in the present began to disappear.")],[say("nox","Akai... mira el suelo.","Akai... look at the ground.")])
+    ]},
+    {title:B("El precio de un recuerdo","The Price of a Memory"),panels:[
+      panel(1,302,B("Una mujer sostiene un cascabel.","A woman holds a bell.")),
+      panel(312,601,B("Akai reconoce el sonido del cascabel.","Akai recognises the sound of the bell."),[],[say("akai","Conozco ese sonido.","I know that sound.")]),
+      panel(611,901,B("Nox y Akai se enfrentan al peligro del recuerdo.","Nox and Akai confront the danger of remembering."),[],[say("akai","Espera... un poco más.","Wait... just a little longer."),say("nox","No sé qué estamos haciendo desaparecer.","I don’t know what we’re making disappear.")]),
+      panel(912,1312,B("Akai devuelve el cristal; la flor no regresa.","Akai returns the crystal; the flower does not return."),[B("Akai quería saber de dónde venía aquel sonido. Sin embargo, la flor ya no estaba. ¿Qué más podrían perder si continuaban?","Akai wanted to know where that sound came from. Yet the flower was gone. What else might they lose if they went on?")],[say("akai","Entonces todavía no.","Then not yet.")])
+    ]},
+    {title:B("Quiénes queremos ser","Who We Want to Be"),panels:[
+      panel(0,606,B("Akai y Nox contemplan la ciudad al anochecer.","Akai and Nox look out over the city at nightfall."),[],[say("akai","¿Y si no nos gusta descubrir quiénes éramos?","What if we don’t like finding out who we used to be?"),say("nox","Entonces tendremos que decidir quiénes queremos ser.","Then we’ll have to decide who we want to be.")]),
+      panel(613,1312,B("Akai ríe y Nox sonríe.","Akai laughs and Nox smiles."),[],[say("akai","¿Así de fácil?","Just like that?"),say("nox","No he dicho que sea fácil.","I never said it would be easy.")])
+    ]},
+    {title:B("La promesa olvidada","The Forgotten Promise"),panels:[
+      panel(0,486,B("Rogo, pequeño dragón negro y dorado, se posa sobre una raíz.","Rogo, the small black-and-gold dragon, rests on a root."),[],[say("nox","¿Qué has encontrado, pequeño?","What have you found, little one?")]),
+      panel(495,822,B("Dos cristales suspendidos, unidos por un hilo oscuro, se iluminan.","Two suspended crystals linked by a dark thread begin to glow."),[],[{...say("nox","Si alguna vez vuelvo a este lugar, no me permitas recordar.","If I ever return to this place, don’t let me remember."),speaker:B("Voz de Nox","Nox’s voice")}]),
+      panel(830,1312,B("Nox mira con miedo y desconcierto.","Nox looks frightened and bewildered."),[],[{...say("akai","Aunque vuelvas a pedírmelo. Te lo prometo.","Even if you ask me to. I promise."),speaker:B("Voz de Akai","Akai’s voice")}])
+    ]}
+  ];
   const chapters = {
     1:{title:B('El despertar','The Awakening'),heading:B('Capítulo 1 · El despertar','Chapter 1 · The Awakening'),lead:B('La montaña vuelve a llamar a Akai. Esta vez, la voz no viene de un sueño.','The mountain calls to Akai again. This time, the voice is not from a dream.'),meta:B('7 páginas · 22 viñetas · ES / EN','7 pages · 22 panels · ES / EN'),cover:'./chapter1/cover.webp',alt:B('Akai, guerrera de pétalos carmesí','Akai, warrior of crimson petals'),pages:chapterOne},
     2:{title:B('El eco de los olvidados','Echoes of the Forgotten'),heading:B('Capítulo 2 · El eco de los olvidados','Chapter 2 · Echoes of the Forgotten'),lead:B('En las profundidades de la ciudad perdida, Akai y Nox descubren que sus poderes guardan una conexión que trasciende sus recuerdos.','In the depths of the lost city, Akai and Nox discover a connection between their powers that reaches beyond their memories.'),meta:B('7 páginas · 21 viñetas · ES / EN','7 pages · 21 panels · ES / EN'),cover:'./chapter2/cover.webp',alt:B('Akai y Nox ante la ciudad olvidada','Akai and Nox before the forgotten city'),pages:chapterTwo},
     3:{title:B('Entre dos almas','Between Two Souls'),heading:B('Capítulo 3 · Entre dos almas','Chapter 3 · Between Two Souls'),lead:B("En una ciudad que parece recordarlos, Akai y Nox intentan comprender qué los une. Una presencia misteriosa rompe el silencio.","In a city that seems to remember them, Akai and Nox seek to understand what connects them. A mysterious presence breaks the silence."),meta:B('7 páginas · 22 viñetas · ES / EN','7 pages · 22 panels · ES / EN'),cover:'./chapter3/cover.webp',alt:B('Akai y Nox conversan ante la ciudad iluminada','Akai and Nox converse before the illuminated city'),pages:chapterThree},
     4:{title:B('El guardián de los secretos','The Guardian of Secrets'),heading:B('Capítulo 4 · El guardián de los secretos','Chapter 4 · The Guardian of Secrets'),lead:B('Tras las puertas del santuario, el silencio guarda un secreto que ni Akai ni Nox podían imaginar.','Beyond the sanctuary doors, silence holds a secret neither Akai nor Nox could have imagined.'),meta:B('7 páginas · 18 viñetas · ES / EN','7 pages · 18 panels · ES / EN'),cover:'./chapter4/cover.webp',alt:B('La mujer plateada ante el santuario','The silver-haired woman before the sanctuary'),pages:chapterFour},
-    5:{title:B("El devorador de luz","The Light Eater"),heading:B("Capítulo 5 · El devorador de luz","Chapter 5 · The Light Eater"),lead:B("Hay victorias que no le pertenecen a quien empuña la espada.","Some victories do not belong to the one who wields the sword."),meta:B("7 páginas · 21 viñetas · ES / EN","7 pages · 21 panels · ES / EN"),cover:'./chapter5/cover.webp',alt:B("Akai y Nox ante el emisario enmascarado","Akai and Nox facing the masked emissary"),pages:chapterFive}
+    5:{title:B("El devorador de luz","The Light Eater"),heading:B("Capítulo 5 · El devorador de luz","Chapter 5 · The Light Eater"),lead:B("Hay victorias que no le pertenecen a quien empuña la espada.","Some victories do not belong to the one who wields the sword."),meta:B("7 páginas · 21 viñetas · ES / EN","7 pages · 21 panels · ES / EN"),cover:'./chapter5/cover.webp',alt:B("Akai y Nox ante el emisario enmascarado","Akai and Nox facing the masked emissary"),pages:chapterFive},
+    6:{title:B('Lo que el alma no olvida','What the Soul Never Forgets'),heading:B('Capítulo 6 · Lo que el alma no olvida','Chapter 6 · What the Soul Never Forgets'),lead:B('Hay lugares que recuerdan lo que nosotros hemos olvidado.','Some places remember what we have forgotten.'),meta:B('7 páginas · 23 viñetas · ES / EN','7 pages · 23 panels · ES / EN'),cover:'./chapter6/cover.webp',alt:B('El jardín de las promesas, con cristales, flores blancas y peces koi','The garden of promises, with crystals, white flowers and koi'),pages:chapterSix}
   };
   const cover = document.querySelector('#cover');
   const reader = document.querySelector('#reader');
@@ -1183,8 +1221,8 @@
       renderText(section,data.before);
       const art=document.createElement('div');art.className='panel-art';
       const height=data.end-data.y;
-      art.style.aspectRatio='1024 / '+height;
-      const image=document.createElement('img');image.width=1024;image.height=1536;
+      art.style.aspectRatio=(c===6?1199:1024)+' / '+height;
+      const image=document.createElement('img');image.width=c===6?1199:1024;image.height=c===6?1312:1536;
       image.src=data.art||full(c,p);image.style.top=(-data.y/height*100)+'%';
       // Chapter 9 split pages use the same source art, clipped to their own panel.
       // The illustrated reader uses static, full-height art for earlier chapters.
