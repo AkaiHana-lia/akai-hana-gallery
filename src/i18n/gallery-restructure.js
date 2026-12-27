@@ -387,8 +387,8 @@
     const es = locale === "es";
     const customLabel = es ? "Personalizaciones" : "Personalised Art";
     const customDescription = es
-      ? "Conviértete en un personaje, recupera una foto antigua o imagina cómo ampliar un tatuaje que ya llevas."
-      : "Become a character, restore an old photo, or imagine how to extend a tattoo you already wear.";
+      ? "Conviértete en protagonista de tu propio universo, recupera recuerdos y crea arte a tu medida."
+      : "Become the star of your own universe, restore memories and create bespoke art.";
     dictionary.categories = [
       { id: "akaihana-fitness", label: "AKAIHANA FITNESS" },
       { id: "personalised-art", label: customLabel },
@@ -396,7 +396,7 @@
       { id: "world-symbols", label: text.worldLabel },
       { id: "discord-themes", label: "Discord Themes" }
     ];
-    const examples = ["TD-003", "IL-002", "IL-001"];
+    const examples = ["IL-002", "IL-001"];
     const personalCoverArt = gallery.items.find(item => item.id === "WP-000");
     const brand = gallery.items.find(item => item.id === "TD-006");
     if (brand) {
@@ -409,7 +409,7 @@
       id: "PE-000", title: customLabel, category: customLabel, categoryId: "personalised-art", isCover: true,
       style: es ? "Personajes, recuerdos y arte a medida" : "Characters, memories and bespoke artwork",
       shortDescription: customDescription, description: customDescription,
-      tags: [], image: { ...personalCoverArt.image }
+      tags: [], image: {src: "./assets/personalisation/mirrors.webp", width: 941, height: 1672, alt: es ? "Akai Hana, alta costura cinematográfica" : "Akai Hana, cinematic haute couture"}
     };
     const brandLogo = {
       id: "BD-LOGO", title: es ? "El logo de AKAIHANA" : "The AKAIHANA Logo",

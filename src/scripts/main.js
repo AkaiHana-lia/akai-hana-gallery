@@ -1318,6 +1318,7 @@ function setFilter(categoryId) {
   const countTemplate = visibleCount === 1 ? dictionary.gallery.countOne : dictionary.gallery.countMany;
   if (galleryCount && countTemplate) galleryCount.textContent = interpolate(countTemplate, { count: visibleCount });
   renderGalleryCategoryHeader(categoryId);
+  renderCinemaShowcase(categoryId);
   const isFitness = categoryId === "akaihana-fitness";
   const showcase = document.querySelector("[data-fitness-showcase]");
   if (showcase) {
@@ -1753,7 +1754,7 @@ function getCurrentPage() {
   const hash = window.location.hash.replace("#", "");
 
   if (!hash || hash === "home") return "home";
-  if (hash === "gallery") return "gallery";
+  if (hash === "gallery" || hash === "cinema-exhibition") return "gallery";
   if (hash === "stories") return "stories";
   if (hash === "pop-culture") return "pop-culture";
   if (["services-contact", "custom-design-form"].includes(hash)) return "services-contact";
@@ -1764,6 +1765,7 @@ function applyPageRoute() {
   const currentPage = getCurrentPage();
   const targetId = window.location.hash.replace("#", "") || "home";
   const target = document.getElementById(targetId);
+  if (targetId === "cinema-exhibition" && activeFilter !== "personalised-art") setFilter("personalised-art");
 
   body.dataset.page = currentPage;
 
@@ -2713,3 +2715,23 @@ function initHeroMicroDepth() {
 
 initHeroMicroDepth();
 
+
+function renderCinemaShowcase(categoryId) {
+  const section = document.querySelector("[data-cinema-showcase]");
+  if (!section) return;
+  const dialog = section.querySelector("dialog");
+  section.hidden = categoryId !== "personalised-art";
+  if (section.hidden && dialog.open) dialog.close();
+  section.querySelectorAll("[data-es]").forEach(el => {el.textContent = el.dataset[locale === "en" ? "en" : "es"];});
+  if (!section.dataset.bound) {
+    section.dataset.bound = "true";
+    const image = dialog.querySelector("img");
+    section.querySelectorAll("[data-full]").forEach(button => button.addEventListener("click", () => {
+      image.src = button.dataset.full;
+      image.alt = button.querySelector("img").alt;
+      dialog.showModal();
+    }));
+    dialog.querySelector("[data-cinema-close]").addEventListener("click", () => dialog.close());
+    dialog.addEventListener("click", event => {if (event.target === dialog) dialog.close();});
+  }
+}
