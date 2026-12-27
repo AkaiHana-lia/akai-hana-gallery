@@ -392,11 +392,11 @@
     dictionary.categories = [
       { id: "akaihana-fitness", label: "AKAIHANA FITNESS" },
       { id: "personalised-art", label: customLabel },
+      { id: "illustrations", label: es ? "Ilustraciones" : "Illustrations" },
       { id: "brand-design", label: "Brand Design" },
       { id: "world-symbols", label: text.worldLabel },
       { id: "discord-themes", label: "Discord Themes" }
     ];
-    const examples = ["IL-002", "IL-001"];
     const personalCoverArt = gallery.items.find(item => item.id === "WP-000");
     const brand = gallery.items.find(item => item.id === "TD-006");
     if (brand) {
@@ -420,22 +420,14 @@
       tags: ["AKAIHANA"],
       image: { src: "./assets/logo/akai-hana-logo.svg", alt: "AKAIHANA Studio", width: 900, height: 520 }
     };
-    const personalProjects = examples.map(id => gallery.items.find(item => item.id === id)).filter(Boolean).map(item => {
-      const project = { ...item, category: customLabel, categoryId: "personalised-art", isCover: false };
-      if (item.id === "TD-003") {
-        project.style = es ? "Propuesta para ampliar un tatuaje existente" : "Concept for extending an existing tattoo";
-        project.shortDescription = es
-          ? "Cloud ya está tatuado. El chocobo, Bahamut y el fondo son una propuesta de ampliación."
-          : "Cloud is already tattooed. The chocobo, Bahamut and background are proposed additions.";
-        project.description = es
-          ? "Lia imaginó cómo ampliar su tatuaje de Cloud sin perder el diseño que ya lleva. La imagen muestra un montaje, no la ampliación ejecutada."
-          : "Lia imagined how to extend her Cloud tattoo without losing the design she already wears. The image is a mock-up, not a finished tattoo.";
-        project.includes = project.shortDescription;
-        project.uses = es ? "Referencia visual para conversar con un tatuador." : "A visual reference to discuss with a tattoo artist.";
-        project.examples = es ? "Simulación de la ampliación." : "Mock-up of the proposed extension.";
-      }
-      return project;
-    });
+    const illustrationLabel = es ? "Ilustraciones" : "Illustrations";
+    const illustrationProjects = gallery.items.filter(item => ["anime","illustrations","wallpapers"].includes(item.categoryId) && !["WP-000","WP-001"].includes(item.id)).map(item => ({...item, category: illustrationLabel, categoryId: "illustrations", isCover: false}));
+    const illustrationCover = {
+      id:"ILLUSTRATIONS-000", title:illustrationLabel, category:illustrationLabel, categoryId:"illustrations", isCover:true, overviewHidden:true,
+      style:es ? "Anime, cuadros y fondos de pantalla" : "Anime, framed artwork and wallpapers",
+      shortDescription:es ? "Una colección de ilustraciones y fondos de pantalla." : "A collection of illustrations and wallpapers.",
+      tags:[], image:{...gallery.items.find(item => item.id === "IL-002").image}
+    };
     const sakura = {
       id: "WP-SAKURA", title: "Sakura", category: "Discord Themes", categoryId: "discord-themes",
       layout: "feature", collectionLabel: es ? "Tema personalizado para Discord" : "Custom Discord theme",
@@ -466,7 +458,7 @@
     const fitness = gallery.items.find(item => item.id === "AF-000");
     gallery.items = [
       fitness, personalCover, brand, { ...worldCover, overviewHidden: true },
-      ...personalProjects, discordCover, brandLogo,
+      illustrationCover, ...illustrationProjects, discordCover, brandLogo,
       ...(drake ? [{...drake, category: "Discord Themes", categoryId: "discord-themes", isCover: false, originalImage: {src: "./assets/images/gallery/golden-drake-original.webp", width:1672, height:941, alt: es ? "Fondo original de Golden Drake" : "Original Golden Drake wallpaper"}}] : []), sakura,
       ...gallery.items.filter(item => item.categoryId === "brand-design" && item.id !== "BD-003" && item.id !== "TD-006"),
       ...worldProjects

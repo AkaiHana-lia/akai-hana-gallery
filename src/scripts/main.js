@@ -1378,7 +1378,7 @@ function renderGalleryCategoryHeader(categoryId) {
     className: "gallery-category-header__back",
     text: family
       ? dictionary.gallery.customCreations?.back
-      : (categoryId === "world-symbols" || categoryId === "discord-themes")
+      : (categoryId === "world-symbols" || categoryId === "discord-themes" || categoryId === "illustrations")
         ? (locale === "es" ? "Volver a Personalizaciones" : "Back to Personalised Art")
         : dictionary.gallery.backToOverview,
     attributes: { type: "button" }
@@ -1388,7 +1388,7 @@ function renderGalleryCategoryHeader(categoryId) {
       activeGalleryFamily = null;
       setFilter("custom-creations");
       mountPoints.galleryCategoryHeader?.scrollIntoView({ behavior: "smooth", block: "start" });
-    } else if (categoryId === "world-symbols" || categoryId === "discord-themes") {
+    } else if (categoryId === "world-symbols" || categoryId === "discord-themes" || categoryId === "illustrations") {
       openGalleryCategory("personalised-art");
       mountPoints.galleryCategoryHeader?.querySelector("button")?.focus({ preventScroll: true });
     } else {
@@ -2726,6 +2726,7 @@ function renderCinemaShowcase(categoryId) {
   if (!section.dataset.bound) {
     section.dataset.bound = "true";
     const image = dialog.querySelector("img");
+    section.querySelector("[data-open-illustrations]")?.addEventListener("click", () => openGalleryCategory("illustrations"));
     section.querySelectorAll("[data-full]").forEach(button => button.addEventListener("click", () => {
       image.src = button.dataset.full;
       image.alt = button.querySelector("img").alt;
