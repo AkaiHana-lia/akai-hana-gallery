@@ -409,7 +409,7 @@
       id: "PE-000", title: customLabel, category: customLabel, categoryId: "personalised-art", isCover: true,
       style: es ? "Personajes, recuerdos y arte a medida" : "Characters, memories and bespoke artwork",
       shortDescription: customDescription, description: customDescription,
-      tags: [], image: {src: "./assets/personalisation/mirrors.webp", width: 941, height: 1672, alt: es ? "Akai Hana, alta costura cinematográfica" : "Akai Hana, cinematic haute couture"}
+      tags: [], image: { ...personalCoverArt.image }
     };
     const brandLogo = {
       id: "BD-LOGO", title: es ? "El logo de AKAIHANA" : "The AKAIHANA Logo",
