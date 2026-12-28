@@ -1,0 +1,50 @@
+[data-illustration-magazine][hidden]{display:none!important}
+[data-illustration-magazine]{--ink:#221c1d;--paper:#f5eee4;--gold:#b79a65;color:#f5eee4;max-width:1180px;margin:0 auto 2rem;font-family:system-ui,sans-serif}
+.mag-top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0 16px;border-bottom:1px solid #82653d;margin-bottom:16px}
+.mag-kicker{letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#c4aa7b;margin:0}
+.mag-top h2{font-family:Georgia,serif;font-weight:400;font-size:clamp(23px,3vw,34px);line-height:1.15;margin:5px 0}
+.mag-meta{font-size:13px;color:#c4aa7b;margin:0}
+.mag-book{isolation:isolate;position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-radius:4px;overflow:hidden;background:var(--paper);box-shadow:0 12px 35px #0009,0 0 0 1px #b79a6570;border-bottom:6px solid #b2a28b;border-right:3px solid #b2a28b}
+.mag-book:not(.mag-cover):not(.mag-single)::after{content:"";position:absolute;inset:0 auto 0 50%;width:18px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,#20150e26 46%,#120c0740 50%,#fff8 55%,transparent);pointer-events:none}
+.mag-page{min-width:0;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:13px;padding:clamp(14px,2.4vw,27px);aspect-ratio:0.80;color:var(--ink);background:linear-gradient(95deg,#eee4d6,#faf5ed 38%,#f4ede3);overflow:hidden}
+.mag-page-top{display:flex;justify-content:space-between;align-items:center;gap:6px;color:#7a6252;font-size:11px;letter-spacing:.11em;text-transform:uppercase;border-bottom:1px solid #b8a58d;padding-bottom:8px}
+.mag-img{height:100%;width:100%;min-height:0;min-width:0;padding:0;border:0;background:transparent;cursor:zoom-in;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.mag-img img{width:100%;height:100%;object-fit:contain;display:block}
+.mag-caption{display:flex;justify-content:space-between;gap:10px;align-items:end;border-top:1px solid #b8a58d;padding-top:10px}
+.mag-caption h3{margin:0;color:#3a2526;font-size:clamp(17px,2.4vw,24px);font-weight:400;font-family:Georgia,serif;line-height:1.15}
+.mag-caption small{font-size:11px;color:#876846}
+.mag-book.mag-cover{grid-template-columns:1.1fr 1fr;min-height:0;background:#150c0e;border-bottom-color:#6e4931}
+.mag-cover-image{width:100%;height:100%;min-height:0;object-fit:contain;display:block;background:#080809}
+.mag-cover-visual{display:flex;align-items:center;background:#080809;margin:0;min-width:0;min-height:0;overflow:hidden}
+.mag-cover-copy{padding:clamp(22px,4vw,58px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;color:#f6eadb;border:1px solid #9a76493b;background:radial-gradient(ellipse at 70% 20%,#3b1821,#150c0e 70%)}
+.mag-cover-copy img{max-width:150px;width:62%;height:auto;margin:0 0 24px}
+.mag-cover-copy h3{font-family:Georgia,serif;font-weight:400;line-height:1.02;font-size:clamp(38px,5.6vw,78px);margin:14px 0 12px;color:#f2e4d0;letter-spacing:-.045em}
+.mag-cover-copy p{font-size:14px;color:#c6ac83;margin:0 0 23px}
+.mag-cover-copy .mag-button{margin-top:5px;background:#d6be8f;color:#281719;border-color:#d6be8f}
+.mag-controls{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:16px 0 0}
+.mag-button{cursor:pointer;min-height:44px;padding:10px 15px;border:1px solid #a68b60;border-radius:4px;font:inherit;font-size:14px;color:#ead8bd;background:#201318;text-align:center;transition:background .15s}
+.mag-button:disabled{opacity:.42;cursor:default}
+.mag-button:not(:disabled):hover{background:#53303b}
+.mag-button:focus-visible,.mag-img:focus-visible{outline:2px solid #d5aa64;outline-offset:3px}
+.mag-current{font-size:13px;text-align:center;color:#e3cda9;font-variant-numeric:tabular-nums}
+.mag-progress{height:2px;background:#624c392d;margin:13px 0 0}
+.mag-progress span{display:block;height:100%;background:#c9a46c;transition:width .25s}
+.mag-book.mag-single{grid-template-columns:1fr;max-width:620px;margin-inline:auto}
+.mag-book.mag-enter{animation:mag-enter .22s ease-out}
+@keyframes mag-enter{from{opacity:.55;transform:perspective(1400px) rotateY(-2deg)}to{opacity:1;transform:none}}
+.mag-modal{background:#170d10;color:#f3e5d4;border:1px solid #a68b60;border-radius:6px;width:min(760px,94vw);max-height:88dvh;padding:20px;box-shadow:0 15px 70px #000b}
+.mag-modal::backdrop{background:#090507d9}
+.mag-modal-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 18px}
+.mag-modal h3{font:400 25px Georgia,serif;margin:0}
+.mag-index-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.mag-index-list button{display:flex;align-items:center;gap:10px;text-align:left;background:#25191d;border:1px solid #71563b;padding:8px;color:#f3e5d4;cursor:pointer;min-height:44px;font:inherit;font-size:14px}
+.mag-index-list button:hover{background:#4b2932}.mag-index-list span{color:#c6aa80;font-size:12px;min-width:25px}
+.mag-zoom{width:min(1100px,96vw);padding:10px}.mag-zoom img{width:100%;max-height:76dvh;object-fit:contain;display:block}.mag-zoom .mag-modal-top{margin:0 0 8px}
+@media(min-width:740px){.mag-book.mag-cover{max-height:650px}.mag-cover-visual{aspect-ratio:1/1}}
+@media(max-width:739px){.mag-book,.mag-book.mag-cover{grid-template-columns:1fr}.mag-book{max-width:520px;margin-inline:auto}.mag-book.mag-cover{max-width:520px}.mag-cover-visual{aspect-ratio:1.5}.mag-cover-copy{align-items:center;text-align:center;padding:24px 18px}.mag-cover-copy img{max-width:94px;margin:0 0 3px}.mag-cover-copy h3{font-size:41px;margin:9px 0}.mag-cover-copy p{margin:0 0 9px}.mag-page{aspect-ratio:0.83;max-height:72dvh;padding:14px}.mag-top{padding:5px 0 10px;margin-bottom:12px}.mag-top .mag-kicker{font-size:10px}.mag-top h2{font-size:23px}.mag-top .mag-meta{font-size:11px}.mag-controls{gap:7px;margin-top:12px}.mag-button{font-size:13px;padding:9px 12px}.mag-current{font-size:12px}.mag-index-list{grid-template-columns:1fr}.mag-book:not(.mag-cover):not(.mag-single)::after{display:none}}
+@media(prefers-reduced-motion:reduce){.mag-book.mag-enter{animation:none}.mag-progress span{transition:none}}
+@media(min-width:740px){.mag-page{max-height:min(680px,64dvh)}.mag-book.mag-cover{max-height:60dvh}.mag-cover-visual{aspect-ratio:auto;min-height:min(520px,60dvh)}}
+.gallery-category-header:has(+ [data-cinema-showcase][hidden] + [data-illustration-magazine]:not([hidden])) .gallery-category-header__copy{display:none}
+[data-illustration-magazine] .mag-page{width:100%;box-sizing:border-box}
+[data-illustration-magazine] .mag-top h2{max-width:none;letter-spacing:normal;text-transform:none}
+[data-illustration-magazine] .mag-caption h3{max-width:none;letter-spacing:normal;text-transform:none}

@@ -1319,12 +1319,18 @@ function setFilter(categoryId) {
   if (galleryCount && countTemplate) galleryCount.textContent = interpolate(countTemplate, { count: visibleCount });
   renderGalleryCategoryHeader(categoryId);
   renderCinemaShowcase(categoryId);
+  const magazine = document.querySelector("[data-illustration-magazine]");
+  const isMagazine = categoryId === "illustrations" && magazine && typeof window.AKAIHANA_MAGAZINE === "function";
+  if (magazine) {
+    magazine.hidden = !isMagazine;
+    if (isMagazine) window.AKAIHANA_MAGAZINE(magazine, dictionary.gallery.items.filter(item => item.categoryId === "illustrations" && !item.isCover), locale);
+  }
   const isFitness = categoryId === "akaihana-fitness";
   const showcase = document.querySelector("[data-fitness-showcase]");
   if (showcase) {
     showcase.hidden = !isFitness;
     if (!isFitness) showcase.querySelector("video")?.pause();
-    if (mountPoints.galleryGrid) mountPoints.galleryGrid.hidden = isFitness || ["cinema-art","custom-software"].includes(categoryId);
+    if (mountPoints.galleryGrid) mountPoints.galleryGrid.hidden = isFitness || isMagazine || ["cinema-art","custom-software"].includes(categoryId);
     if (galleryCount) galleryCount.hidden = isFitness || dictionary.gallery.hideDuplicateFilters || (Array.isArray(dictionary.gallery.featuredIds) && dictionary.gallery.featuredIds.length > 0);
     document.querySelectorAll(".gallery-section .gallery-notice, .gallery-section .gallery-tagline, .gallery-section .gallery-cta").forEach(element => {
       element.setAttribute("data-fitness-hidden", "");
