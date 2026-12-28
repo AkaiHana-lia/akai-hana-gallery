@@ -438,15 +438,15 @@
     const cinemaCard = sectionCard("PE-CINEMA", es ? "Arte cinematográfico" : "Cinematic Art",
       es ? "Retratos personalizados, cine y moda" : "Personalised portraits, cinema and fashion",
       es ? "Tu historia en un universo que admiras." : "Your story in a world you admire.",
-      {src:"./assets/personalisation/mirrors.webp",width:941,height:1672,alt:"Akai Hana"}, "cinema-art");
+      {src:"./assets/personalisation/card-cinema.webp",width:1672,height:941,alt:"Akai Hana"}, "cinema-art");
     const softwareCard = sectionCard("PE-SOFTWARE", es ? "Programación personalizada" : "Custom Software",
       es ? "Software de gestión a medida" : "Bespoke business software",
       es ? "Soluciones adaptadas a tu actividad." : "Software tailored to your business.",
-      {src:es?"./assets/personalisation/software-es.webp":"./assets/personalisation/software-en.webp",width:1122,height:1402,alt:es?"Gestión Autónomo AKAIHANA":"AKAIHANA Business Management"}, "custom-software");
+      {src:"./assets/personalisation/card-software.webp",width:1672,height:941,alt:es?"Gestión Autónomo AKAIHANA · imagen ilustrativa":"AKAIHANA Business Management · illustrative image"}, "custom-software");
     const illustrationCard = sectionCard("PE-ILLUSTRATIONS", illustrationLabel,
       es ? "Anime, cuadros y fondos de pantalla" : "Anime, framed artwork and wallpapers",
       es ? "Todas nuestras ilustraciones en una colección." : "All our illustrations in one collection.",
-      {...illustrationCover.image}, "illustrations");
+      {...gallery.items.find(item => item.id === "WP-004").image}, "illustrations");
     const sakura = {
       id: "WP-SAKURA", title: "Sakura", category: "Discord Themes", categoryId: "discord-themes",
       layout: "feature", collectionLabel: es ? "Tema personalizado para Discord" : "Custom Discord theme",
