@@ -472,7 +472,7 @@
       layout: "standard", style: es ? "Temas personalizados" : "Custom themes",
       shortDescription: es ? "Explora Golden Drake y Sakura." : "Explore Golden Drake and Sakura.",
       description: es ? "Elige tu propio fondo para Discord." : "Choose your own Discord background.",
-      tags: ["Discord"], targetCategory: "discord-themes", image: {...(drake?.image || sakura.image)}
+      tags: ["Discord"], targetCategory: "discord-themes", image: {...sakura.image}
     };
     const fitness = gallery.items.find(item => item.id === "AF-000");
     gallery.items = [
