@@ -392,6 +392,8 @@
     dictionary.categories = [
       { id: "akaihana-fitness", label: "AKAIHANA FITNESS" },
       { id: "personalised-art", label: customLabel },
+      { id: "cinema-art", label: es ? "Arte cinematográfico" : "Cinematic Art" },
+      { id: "custom-software", label: es ? "Programación personalizada" : "Custom Software" },
       { id: "illustrations", label: es ? "Ilustraciones" : "Illustrations" },
       { id: "brand-design", label: "Brand Design" },
       { id: "world-symbols", label: text.worldLabel },
@@ -428,6 +430,23 @@
       shortDescription:es ? "Una colección de ilustraciones y fondos de pantalla." : "A collection of illustrations and wallpapers.",
       tags:[], image:{...gallery.items.find(item => item.id === "IL-002").image}
     };
+    const sectionCard = (id, label, style, shortDescription, image, targetCategory) => ({
+      id, title: label, category: customLabel, categoryId: "personalised-art",
+      layout: "standard", style, shortDescription, description: shortDescription,
+      tags: [], image, targetCategory
+    });
+    const cinemaCard = sectionCard("PE-CINEMA", es ? "Arte cinematográfico" : "Cinematic Art",
+      es ? "Retratos personalizados, cine y moda" : "Personalised portraits, cinema and fashion",
+      es ? "Tu historia en un universo que admiras." : "Your story in a world you admire.",
+      {src:"./assets/personalisation/mirrors.webp",width:941,height:1672,alt:"Akai Hana"}, "cinema-art");
+    const softwareCard = sectionCard("PE-SOFTWARE", es ? "Programación personalizada" : "Custom Software",
+      es ? "Software de gestión a medida" : "Bespoke business software",
+      es ? "Soluciones adaptadas a tu actividad." : "Software tailored to your business.",
+      {src:es?"./assets/personalisation/software-es.webp":"./assets/personalisation/software-en.webp",width:1122,height:1402,alt:es?"Gestión Autónomo AKAIHANA":"AKAIHANA Business Management"}, "custom-software");
+    const illustrationCard = sectionCard("PE-ILLUSTRATIONS", illustrationLabel,
+      es ? "Anime, cuadros y fondos de pantalla" : "Anime, framed artwork and wallpapers",
+      es ? "Todas nuestras ilustraciones en una colección." : "All our illustrations in one collection.",
+      {...illustrationCover.image}, "illustrations");
     const sakura = {
       id: "WP-SAKURA", title: "Sakura", category: "Discord Themes", categoryId: "discord-themes",
       layout: "feature", collectionLabel: es ? "Tema personalizado para Discord" : "Custom Discord theme",
@@ -453,12 +472,12 @@
       layout: "standard", style: es ? "Temas personalizados" : "Custom themes",
       shortDescription: es ? "Explora Golden Drake y Sakura." : "Explore Golden Drake and Sakura.",
       description: es ? "Elige tu propio fondo para Discord." : "Choose your own Discord background.",
-      tags: ["Discord"], image: {...(drake?.image || sakura.image)}
+      tags: ["Discord"], targetCategory: "discord-themes", image: {...(drake?.image || sakura.image)}
     };
     const fitness = gallery.items.find(item => item.id === "AF-000");
     gallery.items = [
       fitness, personalCover, brand, { ...worldCover, overviewHidden: true },
-      illustrationCover, ...illustrationProjects, discordCover, brandLogo,
+      cinemaCard, softwareCard, illustrationCard, discordCover, illustrationCover, ...illustrationProjects, brandLogo,
       ...(drake ? [{...drake, category: "Discord Themes", categoryId: "discord-themes", isCover: false, originalImage: {src: "./assets/images/gallery/golden-drake-original.webp", width:1672, height:941, alt: es ? "Fondo original de Golden Drake" : "Original Golden Drake wallpaper"}}] : []), sakura,
       ...gallery.items.filter(item => item.categoryId === "brand-design" && item.id !== "BD-003" && item.id !== "TD-006"),
       ...worldProjects

@@ -448,7 +448,7 @@ function renderGallery() {
     const displayTitle = item.isCover ? categoryLabel : item.title;
     const isFitnessCover = item.isCover && item.categoryId === "akaihana-fitness";
     const fitnessCta = locale === "es" ? "Ver la app en acción" : "See the app in action";
-    const cardCta = isFitnessCover ? fitnessCta : (item.isCover || item.id === "DC-THEMES") ? dictionary.gallery.openCategory : dictionary.actions.viewProject;
+    const cardCta = isFitnessCover ? fitnessCta : (item.isCover || item.targetCategory) ? dictionary.gallery.openCategory : dictionary.actions.viewProject;
     const family = item.familyId ? getCustomCreationFamily(item.familyId) : null;
     const familyOrder = family ? getCustomCreationFamilies().findIndex((entry) => entry.id === family.id) : -1;
     const isFamilyCover = Boolean(family && family.coverItemId === item.id);
@@ -472,12 +472,12 @@ function renderGallery() {
       className: "art-card__media project-card__media",
       attributes: {
         type: "button",
-        "aria-label": (item.isCover || item.id === "DC-THEMES") ? `${cardCta}: ${displayTitle}` : interpolate(dictionary.accessibility.openHighRes, { title: item.title })
+        "aria-label": (item.isCover || item.targetCategory) ? `${cardCta}: ${displayTitle}` : interpolate(dictionary.accessibility.openHighRes, { title: item.title })
       }
     });
     const openItem = () => {
-      if (item.id === "DC-THEMES") {
-        openGalleryCategory("discord-themes");
+      if (item.targetCategory) {
+        openGalleryCategory(item.targetCategory);
         mountPoints.galleryCategoryHeader?.querySelector("button")?.focus({ preventScroll: true });
       } else if (activeFilter === "custom-creations" && !activeGalleryFamily && isFamilyCover) {
         openGalleryFamily(item.familyId);
@@ -1324,7 +1324,7 @@ function setFilter(categoryId) {
   if (showcase) {
     showcase.hidden = !isFitness;
     if (!isFitness) showcase.querySelector("video")?.pause();
-    if (mountPoints.galleryGrid) mountPoints.galleryGrid.hidden = isFitness;
+    if (mountPoints.galleryGrid) mountPoints.galleryGrid.hidden = isFitness || ["cinema-art","custom-software"].includes(categoryId);
     if (galleryCount) galleryCount.hidden = isFitness || dictionary.gallery.hideDuplicateFilters || (Array.isArray(dictionary.gallery.featuredIds) && dictionary.gallery.featuredIds.length > 0);
     document.querySelectorAll(".gallery-section .gallery-notice, .gallery-section .gallery-tagline, .gallery-section .gallery-cta").forEach(element => {
       element.setAttribute("data-fitness-hidden", "");
@@ -1338,6 +1338,9 @@ function isCompactCollection(categoryId) {
 }
 
 function openGalleryCategory(categoryId) {
+  if (window.location.hash === "#cinema-exhibition" && categoryId !== "cinema-art") {
+    window.history.replaceState({}, "", "#gallery");
+  }
   activeGalleryFamily = null;
   setFilter(categoryId);
   const target = isCompactCollection(categoryId) && window.matchMedia("(min-width: 1000px)").matches
@@ -1378,7 +1381,7 @@ function renderGalleryCategoryHeader(categoryId) {
     className: "gallery-category-header__back",
     text: family
       ? dictionary.gallery.customCreations?.back
-      : (categoryId === "world-symbols" || categoryId === "discord-themes" || categoryId === "illustrations")
+      : (["world-symbols","discord-themes","illustrations","cinema-art","custom-software"].includes(categoryId))
         ? (locale === "es" ? "Volver a Personalizaciones" : "Back to Personalised Art")
         : dictionary.gallery.backToOverview,
     attributes: { type: "button" }
@@ -1388,7 +1391,7 @@ function renderGalleryCategoryHeader(categoryId) {
       activeGalleryFamily = null;
       setFilter("custom-creations");
       mountPoints.galleryCategoryHeader?.scrollIntoView({ behavior: "smooth", block: "start" });
-    } else if (categoryId === "world-symbols" || categoryId === "discord-themes" || categoryId === "illustrations") {
+    } else if (["world-symbols","discord-themes","illustrations","cinema-art","custom-software"].includes(categoryId)) {
       openGalleryCategory("personalised-art");
       mountPoints.galleryCategoryHeader?.querySelector("button")?.focus({ preventScroll: true });
     } else {
@@ -1765,7 +1768,7 @@ function applyPageRoute() {
   const currentPage = getCurrentPage();
   const targetId = window.location.hash.replace("#", "") || "home";
   const target = document.getElementById(targetId);
-  if (targetId === "cinema-exhibition" && activeFilter !== "personalised-art") setFilter("personalised-art");
+  if (targetId === "cinema-exhibition" && activeFilter !== "cinema-art") setFilter("cinema-art");
 
   body.dataset.page = currentPage;
 
@@ -2720,13 +2723,18 @@ function renderCinemaShowcase(categoryId) {
   const section = document.querySelector("[data-cinema-showcase]");
   if (!section) return;
   const dialog = section.querySelector("dialog");
-  section.hidden = categoryId !== "personalised-art";
+  section.hidden = !["cinema-art","custom-software"].includes(categoryId);
+  section.querySelector("[data-cinema-content]").hidden = categoryId !== "cinema-art";
+  section.querySelector("[data-software-content]").hidden = categoryId !== "custom-software";
   if (section.hidden && dialog.open) dialog.close();
   section.querySelectorAll("[data-es]").forEach(el => {el.textContent = el.dataset[locale === "en" ? "en" : "es"];});
   if (!section.dataset.bound) {
     section.dataset.bound = "true";
     const image = dialog.querySelector("img");
-    section.querySelector("[data-open-illustrations]")?.addEventListener("click", () => openGalleryCategory("illustrations"));
+    section.querySelector('a[href="#cinema-exhibition"]')?.addEventListener("click", event => {
+      event.preventDefault();
+      document.getElementById("cinema-exhibition")?.scrollIntoView({behavior:"smooth",block:"start"});
+    });
     section.querySelectorAll("[data-full]").forEach(button => button.addEventListener("click", () => {
       image.src = button.dataset.full;
       image.alt = button.querySelector("img").alt;
